@@ -1,5 +1,5 @@
 {
-  "as_of": "1:55 PM CT, Saturday, November 28, 2026",
+  "as_of": "2:00 PM CT, Saturday, November 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "177,697 customers out",
+      "affected": "181,401 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:55 PM CT",
+      "updated": "2:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "35,048 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "1:55 PM CT"
     },
     {
       "lat": 40.9133,
@@ -32,11 +20,23 @@
       "place": "Pennsylvania",
       "region": "United States",
       "cause": "",
-      "affected": "33,083 customers out",
+      "affected": "34,990 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/pennsylvania",
-      "updated": "2:01 PM CT"
+      "source": "https://massoutage.com/pennsylvania",
+      "updated": "2:00 PM CT"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "34,981 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 38.3566,
@@ -68,11 +68,11 @@
       "place": "Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "11,856 customers out",
+      "affected": "11,849 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/virginia",
-      "updated": "1:55 PM CT"
+      "source": "https://poweroutage.us/area/state/virginia",
+      "updated": "2:01 PM CT"
     },
     {
       "lat": 50.45,
