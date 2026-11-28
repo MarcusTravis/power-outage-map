@@ -1,5 +1,5 @@
 {
-  "as_of": "2:00 PM CT, Saturday, November 28, 2026",
+  "as_of": "3:01 PM CT, Saturday, November 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "181,401 customers out",
+      "affected": "183,403 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "2:00 PM CT",
+      "updated": "3:01 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
-      "region": "United States",
-      "cause": "",
-      "affected": "34,990 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/pennsylvania",
-      "updated": "2:00 PM CT"
     },
     {
       "lat": 42.9538,
@@ -32,11 +20,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "34,981 customers out",
+      "affected": "34,564 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "2:00 PM CT"
+      "updated": "3:01 PM CT"
+    },
+    {
+      "lat": 40.9133,
+      "lon": -77.8467,
+      "place": "Pennsylvania",
+      "region": "United States",
+      "cause": "",
+      "affected": "33,083 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/pennsylvania",
+      "updated": "2:01 PM CT"
     },
     {
       "lat": 38.3566,
