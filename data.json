@@ -1,5 +1,5 @@
 {
-  "as_of": "4:00 PM CT, Sunday, November 29, 2026",
+  "as_of": "5:00 PM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "181,771 customers out",
+      "affected": "181,386 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:00 PM CT",
+      "updated": "5:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,35 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,474 customers out",
+      "affected": "31,897 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "4:00 PM CT"
-    },
-    {
-      "lat": 35.858,
-      "lon": -86.3505,
-      "place": "Tennessee",
-      "region": "United States",
-      "cause": "",
-      "affected": "22,164 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/tennessee",
-      "updated": "4:00 PM CT"
-    },
-    {
-      "lat": 32.7364,
-      "lon": -89.6678,
-      "place": "Mississippi",
-      "region": "United States",
-      "cause": "",
-      "affected": "17,647 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/mississippi",
-      "updated": "4:00 PM CT"
+      "updated": "5:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -72,6 +48,30 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/louisiana",
+      "updated": "2:02 PM CT"
+    },
+    {
+      "lat": 32.7364,
+      "lon": -89.6678,
+      "place": "Mississippi",
+      "region": "United States",
+      "cause": "",
+      "affected": "14,993 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/mississippi",
+      "updated": "5:00 PM CT"
+    },
+    {
+      "lat": 35.858,
+      "lon": -86.3505,
+      "place": "Tennessee",
+      "region": "United States",
+      "cause": "",
+      "affected": "13,992 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/tennessee",
       "updated": "2:02 PM CT"
     },
     {
