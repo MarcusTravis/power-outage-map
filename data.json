@@ -1,5 +1,5 @@
 {
-  "as_of": "1:55 PM CT, Sunday, November 29, 2026",
+  "as_of": "2:00 PM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "163,702 customers out",
+      "affected": "165,988 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:55 PM CT",
+      "updated": "2:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -24,7 +24,7 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:55 PM CT"
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -32,11 +32,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "15,173 customers out",
+      "affected": "15,893 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/texas",
-      "updated": "2:02 PM CT"
+      "source": "https://massoutage.com/texas",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 31.0689,
@@ -44,11 +44,11 @@
       "place": "Louisiana",
       "region": "United States",
       "cause": "",
-      "affected": "15,111 customers out",
+      "affected": "15,493 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/louisiana",
-      "updated": "2:02 PM CT"
+      "source": "https://massoutage.com/louisiana",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 35.858,
@@ -56,11 +56,11 @@
       "place": "Tennessee",
       "region": "United States",
       "cause": "",
-      "affected": "14,421 customers out",
+      "affected": "14,534 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/tennessee",
-      "updated": "1:55 PM CT"
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 32.7364,
@@ -68,11 +68,11 @@
       "place": "Mississippi",
       "region": "United States",
       "cause": "",
-      "affected": "13,039 customers out",
+      "affected": "12,773 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/mississippi",
-      "updated": "1:55 PM CT"
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 50.45,
