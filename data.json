@@ -1,5 +1,5 @@
 {
-  "as_of": "3:00 PM CT, Sunday, November 29, 2026",
+  "as_of": "4:00 PM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "183,503 customers out",
+      "affected": "181,771 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "3:00 PM CT",
+      "updated": "4:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,577 customers out",
+      "affected": "31,474 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "3:00 PM CT"
+      "updated": "4:00 PM CT"
     },
     {
       "lat": 35.858,
@@ -32,11 +32,23 @@
       "place": "Tennessee",
       "region": "United States",
       "cause": "",
-      "affected": "23,625 customers out",
+      "affected": "22,164 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/tennessee",
-      "updated": "3:00 PM CT"
+      "updated": "4:00 PM CT"
+    },
+    {
+      "lat": 32.7364,
+      "lon": -89.6678,
+      "place": "Mississippi",
+      "region": "United States",
+      "cause": "",
+      "affected": "17,647 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/mississippi",
+      "updated": "4:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/louisiana",
       "updated": "2:02 PM CT"
-    },
-    {
-      "lat": 32.7364,
-      "lon": -89.6678,
-      "place": "Mississippi",
-      "region": "United States",
-      "cause": "",
-      "affected": "13,342 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/mississippi",
-      "updated": "3:00 PM CT"
     },
     {
       "lat": 50.45,
