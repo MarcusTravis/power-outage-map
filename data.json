@@ -1,5 +1,5 @@
 {
-  "as_of": "7:00 AM CT, Sunday, November 29, 2026",
+  "as_of": "8:00 AM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "141,532 customers out",
+      "affected": "132,366 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:00 AM CT",
+      "updated": "8:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "33,519 customers out",
+      "affected": "32,540 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:00 AM CT"
+      "updated": "8:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -32,11 +32,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "22,616 customers out",
+      "affected": "16,693 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "7:00 AM CT"
+      "updated": "8:00 AM CT"
     },
     {
       "lat": 40.9133,
@@ -56,11 +56,11 @@
       "place": "Missouri",
       "region": "United States",
       "cause": "",
-      "affected": "10,033 customers out",
+      "affected": "10,009 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/missouri",
-      "updated": "7:00 AM CT"
+      "updated": "8:00 AM CT"
     },
     {
       "lat": 39.055,
