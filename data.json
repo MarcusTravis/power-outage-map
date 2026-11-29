@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 AM CT, Sunday, November 29, 2026",
+  "as_of": "11:00 AM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "133,643 customers out",
+      "affected": "135,396 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 AM CT",
+      "updated": "11:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "32,016 customers out",
+      "affected": "32,281 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "10:00 AM CT"
+      "updated": "11:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -32,11 +32,23 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "16,299 customers out",
+      "affected": "12,964 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "10:00 AM CT"
+      "updated": "11:00 AM CT"
+    },
+    {
+      "lat": 31.0689,
+      "lon": -91.9968,
+      "place": "Louisiana",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,568 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/louisiana",
+      "updated": "11:00 AM CT"
     },
     {
       "lat": 40.9133,
@@ -49,18 +61,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/pennsylvania",
       "updated": "2:01 AM CT"
-    },
-    {
-      "lat": 31.0689,
-      "lon": -91.9968,
-      "place": "Louisiana",
-      "region": "United States",
-      "cause": "",
-      "affected": "10,519 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/louisiana",
-      "updated": "10:00 AM CT"
     },
     {
       "lat": 38.3566,
