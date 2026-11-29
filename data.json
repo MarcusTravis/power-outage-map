@@ -1,5 +1,5 @@
 {
-  "as_of": "7:40 PM CT, Saturday, November 28, 2026",
+  "as_of": "10:00 PM CT, Saturday, November 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "180,653 customers out",
+      "affected": "176,550 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:40 PM CT",
+      "updated": "10:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,878 customers out",
+      "affected": "31,907 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:40 PM CT"
+      "updated": "10:00 PM CT"
     },
     {
       "lat": 38.3566,
