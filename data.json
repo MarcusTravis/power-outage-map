@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 AM CT, Sunday, November 29, 2026",
+  "as_of": "3:40 AM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "179,442 customers out",
+      "affected": "110,013 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 AM CT",
+      "updated": "3:40 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
-      "region": "United States",
-      "cause": "",
-      "affected": "33,083 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/pennsylvania",
-      "updated": "2:01 PM CT"
     },
     {
       "lat": 42.9538,
@@ -32,11 +20,35 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,770 customers out",
+      "affected": "31,733 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:00 AM CT"
+      "updated": "3:40 AM CT"
+    },
+    {
+      "lat": 31.1761,
+      "lon": -99.3453,
+      "place": "Texas",
+      "region": "United States",
+      "cause": "",
+      "affected": "16,490 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/texas",
+      "updated": "3:40 AM CT"
+    },
+    {
+      "lat": 40.9133,
+      "lon": -77.8467,
+      "place": "Pennsylvania",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,017 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/pennsylvania",
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 38.3566,
@@ -44,11 +56,11 @@
       "place": "Missouri",
       "region": "United States",
       "cause": "",
-      "affected": "26,546 customers out",
+      "affected": "8,907 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/missouri",
-      "updated": "2:01 PM CT"
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 39.055,
@@ -56,23 +68,11 @@
       "place": "Maryland",
       "region": "United States",
       "cause": "",
-      "affected": "17,673 customers out",
+      "affected": "8,257 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/maryland",
-      "updated": "2:01 PM CT"
-    },
-    {
-      "lat": 37.4316,
-      "lon": -78.6569,
-      "place": "Virginia",
-      "region": "United States",
-      "cause": "",
-      "affected": "11,849 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/virginia",
-      "updated": "2:01 PM CT"
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 50.45,
