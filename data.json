@@ -1,5 +1,5 @@
 {
-  "as_of": "7:55 AM CT, Monday, November 30, 2026",
+  "as_of": "9:00 AM CT, Monday, November 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "144,136 customers out",
+      "affected": "161,309 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:55 AM CT",
+      "updated": "9:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "32,152 customers out",
+      "affected": "34,858 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:55 AM CT"
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 33.8361,
@@ -44,23 +44,11 @@
       "place": "Oregon",
       "region": "United States",
       "cause": "",
-      "affected": "11,857 customers out",
+      "affected": "19,803 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/oregon",
-      "updated": "7:55 AM CT"
-    },
-    {
-      "lat": 40.2862,
-      "lon": -82.7937,
-      "place": "Ohio",
-      "region": "United States",
-      "cause": "",
-      "affected": "6,263 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/ohio",
-      "updated": "7:55 AM CT"
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 40.9133,
@@ -68,11 +56,23 @@
       "place": "Pennsylvania",
       "region": "United States",
       "cause": "",
-      "affected": "5,916 customers out",
+      "affected": "7,070 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/pennsylvania",
-      "updated": "7:55 AM CT"
+      "updated": "9:00 AM CT"
+    },
+    {
+      "lat": 37.4316,
+      "lon": -78.6569,
+      "place": "Virginia",
+      "region": "United States",
+      "cause": "",
+      "affected": "6,663 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/virginia",
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 50.45,
