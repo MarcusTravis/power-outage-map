@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 AM CT, Monday, November 30, 2026",
+  "as_of": "4:00 AM CT, Monday, November 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "190,534 customers out",
+      "affected": "121,330 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 AM CT",
+      "updated": "4:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,47 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "32,052 customers out",
+      "affected": "33,563 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:00 AM CT"
-    },
-    {
-      "lat": 31.1761,
-      "lon": -99.3453,
-      "place": "Texas",
-      "region": "United States",
-      "cause": "",
-      "affected": "15,173 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/texas",
-      "updated": "2:02 PM CT"
-    },
-    {
-      "lat": 31.0689,
-      "lon": -91.9968,
-      "place": "Louisiana",
-      "region": "United States",
-      "cause": "",
-      "affected": "15,111 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/louisiana",
-      "updated": "2:02 PM CT"
-    },
-    {
-      "lat": 35.858,
-      "lon": -86.3505,
-      "place": "Tennessee",
-      "region": "United States",
-      "cause": "",
-      "affected": "13,992 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/tennessee",
-      "updated": "2:02 PM CT"
+      "updated": "4:00 AM CT"
     },
     {
       "lat": 33.8361,
@@ -68,11 +32,47 @@
       "place": "South Carolina",
       "region": "United States",
       "cause": "",
-      "affected": "13,546 customers out",
+      "affected": "22,171 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/south-carolina",
-      "updated": "1:00 AM CT"
+      "source": "https://poweroutage.us/area/state/south%20carolina",
+      "updated": "2:08 AM CT"
+    },
+    {
+      "lat": 40.2862,
+      "lon": -82.7937,
+      "place": "Ohio",
+      "region": "United States",
+      "cause": "",
+      "affected": "6,487 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/ohio",
+      "updated": "4:00 AM CT"
+    },
+    {
+      "lat": 18.338,
+      "lon": -64.894,
+      "place": "U.S. Virgin Islands",
+      "region": "United States",
+      "cause": "",
+      "affected": "5,311 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/virgin%20islands",
+      "updated": "2:08 AM CT"
+    },
+    {
+      "lat": 32.7794,
+      "lon": -86.8287,
+      "place": "Alabama",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,565 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/alabama",
+      "updated": "2:08 AM CT"
     },
     {
       "lat": 50.45,
