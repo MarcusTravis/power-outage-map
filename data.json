@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 PM CT, Sunday, November 29, 2026",
+  "as_of": "7:00 PM CT, Sunday, November 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "177,477 customers out",
+      "affected": "182,338 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:55 PM CT",
+      "updated": "7:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,539 customers out",
+      "affected": "31,510 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "5:55 PM CT"
+      "updated": "7:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -51,6 +51,18 @@
       "updated": "2:02 PM CT"
     },
     {
+      "lat": 32.7794,
+      "lon": -86.8287,
+      "place": "Alabama",
+      "region": "United States",
+      "cause": "",
+      "affected": "14,161 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/alabama",
+      "updated": "7:00 PM CT"
+    },
+    {
       "lat": 35.858,
       "lon": -86.3505,
       "place": "Tennessee",
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/tennessee",
       "updated": "2:02 PM CT"
-    },
-    {
-      "lat": 32.7794,
-      "lon": -86.8287,
-      "place": "Alabama",
-      "region": "United States",
-      "cause": "",
-      "affected": "12,401 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/alabama",
-      "updated": "5:55 PM CT"
     },
     {
       "lat": 50.45,
