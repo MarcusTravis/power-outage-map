@@ -1,5 +1,5 @@
 {
-  "as_of": "6:35 PM CT, Monday, November 30, 2026",
+  "as_of": "7:20 PM CT, Monday, November 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "195,224 customers out",
+      "affected": "197,881 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:35 PM CT",
+      "updated": "7:20 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "33,219 customers out",
+      "affected": "32,781 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "6:35 PM CT"
+      "updated": "7:20 PM CT"
     },
     {
       "lat": 47.3826,
@@ -44,11 +44,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "17,705 customers out",
+      "affected": "16,981 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/washington",
-      "updated": "6:35 PM CT"
+      "updated": "7:20 PM CT"
     },
     {
       "lat": 18.338,
