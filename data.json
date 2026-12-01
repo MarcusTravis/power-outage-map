@@ -1,5 +1,5 @@
 {
-  "as_of": "7:20 PM CT, Monday, November 30, 2026",
+  "as_of": "8:20 PM CT, Monday, November 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "197,881 customers out",
+      "affected": "186,816 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:20 PM CT",
+      "updated": "8:20 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,23 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "32,781 customers out",
+      "affected": "31,900 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:20 PM CT"
-    },
-    {
-      "lat": 47.3826,
-      "lon": -120.4472,
-      "place": "Washington",
-      "region": "United States",
-      "cause": "",
-      "affected": "16,981 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/washington",
-      "updated": "7:20 PM CT"
+      "updated": "8:20 PM CT"
     },
     {
       "lat": 18.338,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/pennsylvania",
       "updated": "2:02 PM CT"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "10,843 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "8:20 PM CT"
     },
     {
       "lat": 50.45,
