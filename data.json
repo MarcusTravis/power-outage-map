@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 PM CT, Monday, November 30, 2026",
+  "as_of": "11:00 PM CT, Monday, November 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "174,897 customers out",
+      "affected": "169,375 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 PM CT",
+      "updated": "11:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,999 customers out",
+      "affected": "32,166 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "10:00 PM CT"
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 18.338,
@@ -63,16 +63,16 @@
       "updated": "2:02 PM CT"
     },
     {
-      "lat": 47.3826,
-      "lon": -120.4472,
-      "place": "Washington",
+      "lat": 40.1907,
+      "lon": -74.6728,
+      "place": "New Jersey",
       "region": "United States",
       "cause": "",
-      "affected": "8,806 customers out",
+      "affected": "7,195 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/washington",
-      "updated": "10:00 PM CT"
+      "source": "https://poweroutage.us/area/state/new%20jersey",
+      "updated": "2:02 PM CT"
     },
     {
       "lat": 50.45,
