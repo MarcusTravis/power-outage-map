@@ -1,5 +1,5 @@
 {
-  "as_of": "12:20 AM CT, Wednesday, December 2, 2026",
+  "as_of": "1:15 AM CT, Wednesday, December 2, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "161,522 customers out",
+      "affected": "161,577 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:20 AM CT",
+      "updated": "1:15 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,636 customers out",
+      "affected": "31,609 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "12:20 AM CT"
+      "updated": "1:15 AM CT"
     },
     {
       "lat": 34.2744,
@@ -44,11 +44,11 @@
       "place": "Arizona",
       "region": "United States",
       "cause": "",
-      "affected": "13,075 customers out",
+      "affected": "13,937 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/arizona",
-      "updated": "12:20 AM CT"
+      "updated": "1:15 AM CT"
     },
     {
       "lat": 18.338,
@@ -68,11 +68,11 @@
       "place": "New Jersey",
       "region": "United States",
       "cause": "",
-      "affected": "7,955 customers out",
+      "affected": "7,945 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-jersey",
-      "updated": "12:20 AM CT"
+      "updated": "1:15 AM CT"
     },
     {
       "lat": 50.45,
