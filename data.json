@@ -1,5 +1,5 @@
 {
-  "as_of": "7:55 PM CT, Tuesday, December 1, 2026",
+  "as_of": "9:00 PM CT, Tuesday, December 1, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "146,599 customers out",
+      "affected": "145,598 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:55 PM CT",
+      "updated": "9:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "33,284 customers out",
+      "affected": "31,551 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:55 PM CT"
+      "updated": "9:00 PM CT"
     },
     {
       "lat": 18.338,
