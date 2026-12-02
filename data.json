@@ -1,5 +1,5 @@
 {
-  "as_of": "1:15 AM CT, Wednesday, December 2, 2026",
+  "as_of": "4:20 AM CT, Wednesday, December 2, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "161,577 customers out",
+      "affected": "90,729 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:15 AM CT",
+      "updated": "4:20 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
-      "region": "United States",
-      "cause": "",
-      "affected": "53,886 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:03 PM CT"
     },
     {
       "lat": 42.9538,
@@ -32,11 +20,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,609 customers out",
+      "affected": "31,518 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:15 AM CT"
+      "updated": "4:20 AM CT"
+    },
+    {
+      "lat": 37.1661,
+      "lon": -119.4494,
+      "place": "California",
+      "region": "United States",
+      "cause": "",
+      "affected": "17,790 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/california",
+      "updated": "2:00 AM CT"
     },
     {
       "lat": 34.2744,
@@ -44,23 +44,11 @@
       "place": "Arizona",
       "region": "United States",
       "cause": "",
-      "affected": "13,937 customers out",
+      "affected": "9,867 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/arizona",
-      "updated": "1:15 AM CT"
-    },
-    {
-      "lat": 18.338,
-      "lon": -64.894,
-      "place": "U.S. Virgin Islands",
-      "region": "United States",
-      "cause": "",
-      "affected": "11,211 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/virgin%20islands",
-      "updated": "2:03 PM CT"
+      "source": "https://poweroutage.us/area/state/arizona",
+      "updated": "2:00 AM CT"
     },
     {
       "lat": 40.1907,
@@ -68,11 +56,23 @@
       "place": "New Jersey",
       "region": "United States",
       "cause": "",
-      "affected": "7,945 customers out",
+      "affected": "7,952 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/new-jersey",
-      "updated": "1:15 AM CT"
+      "source": "https://poweroutage.us/area/state/new%20jersey",
+      "updated": "2:00 AM CT"
+    },
+    {
+      "lat": 18.338,
+      "lon": -64.894,
+      "place": "U.S. Virgin Islands",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,277 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/virgin%20islands",
+      "updated": "2:00 AM CT"
     },
     {
       "lat": 50.45,
