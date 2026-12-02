@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 PM CT, Wednesday, December 2, 2026",
+  "as_of": "1:00 PM CT, Wednesday, December 2, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "121,820 customers out",
+      "affected": "116,365 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "1:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "32,402 customers out",
+      "affected": "31,765 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:00 AM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -51,18 +51,6 @@
       "updated": "2:00 AM CT"
     },
     {
-      "lat": 46.2807,
-      "lon": -94.3053,
-      "place": "Minnesota",
-      "region": "United States",
-      "cause": "",
-      "affected": "9,243 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/minnesota",
-      "updated": "11:00 AM CT"
-    },
-    {
       "lat": 40.1907,
       "lon": -74.6728,
       "place": "New Jersey",
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/new%20jersey",
       "updated": "2:00 AM CT"
+    },
+    {
+      "lat": 46.2807,
+      "lon": -94.3053,
+      "place": "Minnesota",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,656 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/minnesota",
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 50.45,
