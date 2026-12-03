@@ -1,5 +1,5 @@
 {
-  "as_of": "11:50 AM CT, Thursday, December 3, 2026",
+  "as_of": "1:00 PM CT, Thursday, December 3, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "101,305 customers out",
+      "affected": "97,858 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:50 AM CT",
+      "updated": "1:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,988 customers out",
+      "affected": "31,692 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:50 AM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -32,11 +32,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "16,325 customers out",
+      "affected": "11,321 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "11:50 AM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -44,11 +44,11 @@
       "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "8,002 customers out",
+      "affected": "8,961 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/california",
-      "updated": "11:50 AM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 18.338,
@@ -63,16 +63,16 @@
       "updated": "2:01 AM CT"
     },
     {
-      "lat": 38.9972,
-      "lon": -105.5478,
-      "place": "Colorado",
+      "lat": 40.0417,
+      "lon": -89.1965,
+      "place": "Illinois",
       "region": "United States",
       "cause": "",
-      "affected": "4,186 customers out",
+      "affected": "2,939 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/colorado",
-      "updated": "11:50 AM CT"
+      "source": "https://massoutage.com/illinois",
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 50.45,
