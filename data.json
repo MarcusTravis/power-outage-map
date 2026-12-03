@@ -1,5 +1,5 @@
 {
-  "as_of": "7:00 AM CT, Thursday, December 3, 2026",
+  "as_of": "10:00 AM CT, Thursday, December 3, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "101,188 customers out",
+      "affected": "94,826 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:00 AM CT",
+      "updated": "10:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,23 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,511 customers out",
+      "affected": "32,932 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:00 AM CT"
-    },
-    {
-      "lat": 39.055,
-      "lon": -76.7909,
-      "place": "Maryland",
-      "region": "United States",
-      "cause": "",
-      "affected": "28,755 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/maryland",
-      "updated": "7:00 AM CT"
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -44,11 +32,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "7,149 customers out",
+      "affected": "10,024 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "7:00 AM CT"
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:01 AM CT"
+    },
+    {
+      "lat": 31.0689,
+      "lon": -91.9968,
+      "place": "Louisiana",
+      "region": "United States",
+      "cause": "",
+      "affected": "3,488 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/louisiana",
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 50.45,
