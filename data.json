@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 AM CT, Friday, December 4, 2026",
+  "as_of": "10:00 AM CT, Friday, December 4, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "97,144 customers out",
+      "affected": "95,002 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 AM CT",
+      "updated": "10:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "37,752 customers out",
+      "affected": "37,646 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "9:00 AM CT"
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 18.338,
@@ -37,18 +37,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:06 AM CT"
-    },
-    {
-      "lat": 32.7794,
-      "lon": -86.8287,
-      "place": "Alabama",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,222 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/alabama",
-      "updated": "9:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
       "updated": "2:06 AM CT"
+    },
+    {
+      "lat": 32.7794,
+      "lon": -86.8287,
+      "place": "Alabama",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,171 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/alabama",
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 50.45,
