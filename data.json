@@ -1,5 +1,5 @@
 {
-  "as_of": "11:40 AM CT, Friday, December 4, 2026",
+  "as_of": "12:40 PM CT, Friday, December 4, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "100,270 customers out",
+      "affected": "93,752 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:40 AM CT",
+      "updated": "12:40 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "37,625 customers out",
+      "affected": "37,590 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:40 AM CT"
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 18.338,
@@ -37,18 +37,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:06 AM CT"
-    },
-    {
-      "lat": 32.6469,
-      "lon": -83.4426,
-      "place": "Georgia",
-      "region": "United States",
-      "cause": "",
-      "affected": "4,762 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/georgia",
-      "updated": "11:40 AM CT"
     },
     {
       "lat": 37.1661,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
       "updated": "2:06 AM CT"
+    },
+    {
+      "lat": 32.6469,
+      "lon": -83.4426,
+      "place": "Georgia",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,246 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/georgia",
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 50.45,
