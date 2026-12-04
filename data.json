@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 PM CT, Thursday, December 3, 2026",
+  "as_of": "8:45 PM CT, Thursday, December 3, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "130,325 customers out",
+      "affected": "104,744 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:00 PM CT",
+      "updated": "8:45 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,23 +20,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "31,551 customers out",
+      "affected": "37,545 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "4:00 PM CT"
-    },
-    {
-      "lat": 38.9972,
-      "lon": -105.5478,
-      "place": "Colorado",
-      "region": "United States",
-      "cause": "",
-      "affected": "18,987 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/colorado",
-      "updated": "4:00 PM CT"
+      "updated": "8:45 PM CT"
     },
     {
       "lat": 31.1761,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:01 PM CT"
+    },
+    {
+      "lat": 38.3566,
+      "lon": -92.458,
+      "place": "Missouri",
+      "region": "United States",
+      "cause": "",
+      "affected": "3,991 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/missouri",
+      "updated": "8:45 PM CT"
     },
     {
       "lat": 50.45,
