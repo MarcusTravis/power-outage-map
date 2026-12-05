@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Friday, December 4, 2026",
+  "as_of": "11:55 PM CT, Friday, December 4, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,23 +80,23 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Russian attacks on energy infrastructure; Ukrenergo hourly outage schedules in most regions plus industrial capacity limits",
-      "affected": "Most regions on hourly schedules (0.5–3 queues for Sat, Dec 5, per Ukrenergo); no official nationwide customer count",
+      "affected": "Most regions on all-day hourly schedules (0.5–3 queues on Sat, Dec 5, per Ukrenergo); no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.ukrinform.ua/rubric-economy/4191859-vid-05-do-3-cerg-ak-diatimut-grafiki-vidklucenna-svitla-u-subotu.html",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "source": "https://kyiv.news/energy/vidkliuchennia-svitla-5-hrudnia-tsilodobovo/",
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 48.45,
       "lon": 35.04,
-      "place": "Dnipro, Dniprovskyi and Samar districts",
+      "place": "Dnipro, Dniprovskyi, Samar and Pavlohrad districts",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Grid failure after repeated Russian strikes on DTEK facilities; emergency outages across the oblast (DTEK, Ukrenergo)",
-      "affected": "City of Dnipro and two surrounding districts lost power Dec 4; no official customer count",
+      "cause": "Power deficit after massive Russian strikes on DTEK facilities; emergency outages ordered by Ukrenergo (DTEK)",
+      "affected": "Emergency outages imposed then lifted on the evening of Dec 4; DTEK says supply returns where restrictions applied only after Ukrenergo lifts them; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://english.nv.ua/nation/blackout-hits-dnipro-and-parts-of-dnipropetrovsk-oblast-after-grid-accident-50665099.html",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "source": "https://my.ua/news/cluster/2026-12-05-v-dnepre-otmenili-ekstrennye-otkliucheniia-pochemu-svet-vernetsia-ne-vsem",
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 47.1,
@@ -108,7 +108,7 @@
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
       "source": "https://ria.ru/20261204/donetsk-2136170507.html",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 44.952,
@@ -116,11 +116,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power capacity deficit and system-operator consumption restrictions (Krymenergo via RIA Novosti Crimea)",
-      "affected": "Many towns and villages cut for 3–6 hours at a time on Dec 4; no official customer count",
+      "affected": "Outages of roughly 3–9 hours on Sat, Dec 5 (Krymenergo); no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261204/defitsit-moschnosti-gde-v-krymu-net-sveta-vecherom-v-pyatnitsu-1161649674.html",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "source": "https://crimea.ria.ru/20261205/energosistema-kryma-obstanovka-na-5-dekabrya-1161657164.html",
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 23.113,
@@ -132,7 +132,7 @@
       "start": "",
       "etr": "",
       "source": "http://www.cubadebate.cu/noticias/2026/12/04/la-une-pronostica-una-afectacion-de-1625-mw-en-horario-pico-de-este-viernes/",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 35.689,
@@ -144,19 +144,19 @@
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
       "source": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 36.191,
       "lon": 44.009,
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
-      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting ~2,800 MW of generation; Dana Gas says repairs ongoing",
+      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting ~2,800 MW of generation; output reportedly partly resumed but electricity officials say gas flow is not yet enough to extend supply hours",
       "affected": "Region-wide reduced supply hours; no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
-      "source": "https://www.rudaw.net/english/categories/kurdistan/1080433",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
+      "updated": "11:55 PM CT, Dec 4, 2026"
     },
     {
       "lat": 19.616,
@@ -168,7 +168,19 @@
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "5:54 PM CT, Dec 4, 2026"
+      "updated": "11:55 PM CT, Dec 4, 2026"
+    },
+    {
+      "lat": 10.654,
+      "lon": -71.64,
+      "place": "Maracaibo (Zulia) and Lara state",
+      "region": "Venezuela",
+      "cause": "Generation shortfall; Corpoelec rationing continues amid heat (AP, Radar de la Energía)",
+      "affected": "Prolonged daily cuts in Maracaibo; a citizen group reported 18 cuts in Lara on Dec 3; no official customer count",
+      "start": "",
+      "etr": "",
+      "source": "https://electroenergygroup.com/zulia-lara-cortes-prolongados-diciembre/",
+      "updated": "11:55 PM CT, Dec 4, 2026"
     }
   ]
 }
