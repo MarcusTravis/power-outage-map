@@ -1,5 +1,5 @@
 {
-  "as_of": "4:00 PM CT, Saturday, December 5, 2026",
+  "as_of": "5:55 PM CT, Saturday, December 5, 2026",
   "outages": [
     {
       "lat": null,
@@ -79,12 +79,12 @@
       "lon": 30.524,
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
-      "cause": "Russian attacks on energy infrastructure; Ukrenergo hourly outage schedules in most regions plus industrial capacity limits",
-      "affected": "All-day hourly schedules in most regions on Sat, Dec 5 (0.5–3 queues, Ukrenergo); Kyiv outages average 9.3 hours, 7.5–11.5 hours by group; shelling cut some consumers in Dnipropetrovsk, Zhytomyr, Kirovohrad, Odesa, Poltava and Kharkiv regions (Energy Ministry); no official nationwide customer count",
+      "cause": "Russian attacks on energy infrastructure (massive Dec 5 attack hit 13 regions, incl. Kaniv HPP); Ukrenergo hourly outage schedules plus industrial capacity limits",
+      "affected": "Round-the-clock hourly outage schedules for all consumers in most regions on Sun, Dec 6 (1–3 queues, Ukrenergo), meaning roughly 4–12 hours without power; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://sud.ua/en/news/ukraine/379519-vidkliuchennia-svitla-v-kyievi-5-hrudnia-skilky-hodyn-ne-bude-elektroenerhii-ta-de-pereviryty-aktualni-hrafiky-po-oblastiakh",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "https://www.ukrinform.ua/rubric-economy/4192107-grafiki-vidklucenna-svitla-u-nedilu-cilodobovo-diatimut-u-bilsosti-oblastej.html",
+      "updated": "5:55 PM CT, Dec 5, 2026"
     },
     {
       "lat": 48.45,
@@ -116,11 +116,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power capacity deficit and system-operator consumption restrictions (Krymenergo via RIA Novosti Crimea)",
-      "affected": "Outages of roughly 3–9 hours on Sat, Dec 5 in Dzhankoi, Armyansk, parts of Yevpatoria, Krasnoperekopsk and Simferopol; restrictions lifted and power restored in Sevastopol (RIA Novosti Crimea); no official customer count",
+      "affected": "Outages of up to about 6–9 hours on Sat, Dec 5 across parts of Crimea (Krymenergo); Sevastopol reintroduced temporary supply restrictions Saturday afternoon, saying incoming power is insufficient to follow outage schedules (Sevastopolenergo); no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261205/ogranicheniya-v-energosisteme-kryma--gde-ne-sveta-s-utra-v-subbotu-1161658951.html",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "https://crimea.ria.ru/20261205/v-sevastopole-elektroenergii-nedostatochno-dlya-podachi-po-grafikam-1161660669.html",
+      "updated": "5:55 PM CT, Dec 5, 2026"
     },
     {
       "lat": 23.113,
