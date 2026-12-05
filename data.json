@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 AM CT, Saturday, December 5, 2026",
+  "as_of": "11:55 AM CT, Saturday, December 5, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Russian attacks on energy infrastructure; Ukrenergo hourly outage schedules in most regions plus industrial capacity limits",
-      "affected": "All-day hourly schedules in most regions on Sat, Dec 5 (0.5–3 queues, Ukrenergo); Kyiv groups 7.5–11.5 hours off; shelling cut some consumers in Dnipropetrovsk, Zhytomyr, Kirovohrad, Odesa, Poltava and Kharkiv regions (Energy Ministry); no official nationwide customer count",
+      "affected": "All-day hourly schedules in most regions on Sat, Dec 5 (0.5–3 queues, Ukrenergo); Kyiv outages average 9.3 hours, 7.5–11.5 hours by group; shelling cut some consumers in Dnipropetrovsk, Zhytomyr, Kirovohrad, Odesa, Poltava and Kharkiv regions (Energy Ministry); no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://unn.ua/en/news/due-to-russian-attacks-parts-of-six-regions-are-without-power-where-outages-are-in-effect",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "source": "https://sud.ua/en/news/ukraine/379519-vidkliuchennia-svitla-v-kyievi-5-hrudnia-skilky-hodyn-ne-bude-elektroenerhii-ta-de-pereviryty-aktualni-hrafiky-po-oblastiakh",
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 48.45,
@@ -95,8 +95,8 @@
       "affected": "Emergency outages lifted; DTEK says the region is returning to hourly outage schedules (Dec 5), with some consumers still cut by shelling; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://unn.ua/en/news/due-to-russian-attacks-parts-of-six-regions-are-without-power-where-outages-are-in-effect",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "source": "https://en.interfax.com.ua/news/general/1247650.html",
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 47.1,
@@ -116,23 +116,23 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power capacity deficit and system-operator consumption restrictions (Krymenergo via RIA Novosti Crimea)",
-      "affected": "Outages of roughly 3–9 hours on Sat, Dec 5 (Krymenergo); no official customer count",
+      "affected": "Outages of roughly 3–9 hours on Sat, Dec 5 in Dzhankoi, Armyansk, parts of Yevpatoria, Krasnoperekopsk and Simferopol; restrictions lifted and power restored in Sevastopol (RIA Novosti Crimea); no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261205/energosistema-kryma-obstanovka-na-5-dekabrya-1161657164.html",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://crimea.ria.ru/20261205/ogranicheniya-v-energosisteme-kryma--gde-ne-sveta-s-utra-v-subbotu-1161658951.html",
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 23.113,
       "lon": -82.367,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation deficit: plant breakdowns (Mariel 8, Santa Cruz 1, Felton 2), maintenance, and 458 MW thermal limitations (UNE)",
-      "affected": "UNE forecast 1,625 MW affected at Friday peak (1,732 MW max Thursday); Havana: 86 circuits and 201 MW affected by deficit at 3:29 AM Cuba time Dec 5 (Empresa Eléctrica de La Habana via CiberCuba)",
+      "cause": "Generation deficit: plant breakdowns (Mariel 8, Santa Cruz 1, Felton 2, Renté 6), maintenance, and 458 MW thermal limitations (UNE)",
+      "affected": "UNE forecasts 1,680 MW affected at Saturday peak (1,640 MW max Friday); 1,115 MW affected at 6:00 AM Cuba time Dec 5, with service affected all 24 hours Friday",
       "start": "",
       "etr": "",
-      "source": "https://www.cibercuba.com/apagones/",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "source": "http://www.cubadebate.cu/noticias/2026/12/05/une-se-preve-una-afectacion-de-1680-mw-en-el-horario-pico/",
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 35.689,
@@ -144,7 +144,7 @@
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
       "source": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 36.191,
@@ -152,11 +152,11 @@
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
       "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting ~2,800 MW of generation; output reportedly partly resumed but electricity officials say gas flow is not yet enough to extend supply hours",
-      "affected": "Region-wide reduced supply hours; no official customer count",
+      "affected": "Region-wide public supply of about six hours a day; Khor Mor reportedly back at only 50–60% capacity; no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
       "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 19.616,
@@ -168,7 +168,7 @@
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "5:50 AM CT, Dec 5, 2026"
+      "updated": "11:55 AM CT, Dec 5, 2026"
     },
     {
       "lat": 10.654,
@@ -176,11 +176,11 @@
       "place": "Maracaibo (Zulia) and Lara state",
       "region": "Venezuela",
       "cause": "Generation shortfall; Corpoelec rationing continues amid heat (AP, Radar de la Energía)",
-      "affected": "Prolonged daily cuts in Maracaibo; a citizen group reported 18 cuts in Lara on Dec 3; no official customer count",
+      "affected": "Prolonged near-daily cuts in Maracaibo amid extreme heat; Corpoelec maintenance at El Tablazo substation caused additional interruptions in Maracaibo, San Francisco and nearby municipalities on Dec 5; a citizen group reported 18 cuts in Lara on Dec 3; no official customer count",
       "start": "",
       "etr": "",
-      "source": "https://electroenergygroup.com/zulia-lara-cortes-prolongados-diciembre/",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://panorama.onl/ciudad/maracaibo-enfrenta-apagones-mas-largos-en-pleno-calor-extremo-20261204-2130.html",
+      "updated": "11:55 AM CT, Dec 5, 2026"
     }
   ]
 }
