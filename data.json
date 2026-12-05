@@ -1,5 +1,5 @@
 {
-  "as_of": "3:55 AM CT, Saturday, December 5, 2026",
+  "as_of": "5:50 AM CT, Saturday, December 5, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Russian attacks on energy infrastructure; Ukrenergo hourly outage schedules in most regions plus industrial capacity limits",
-      "affected": "Most regions on all-day hourly schedules (0.5–3 queues on Sat, Dec 5, per Ukrenergo); no official nationwide customer count",
+      "affected": "All-day hourly schedules in most regions on Sat, Dec 5 (0.5–3 queues, Ukrenergo); Kyiv groups 7.5–11.5 hours off; shelling cut some consumers in Dnipropetrovsk, Zhytomyr, Kirovohrad, Odesa, Poltava and Kharkiv regions (Energy Ministry); no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://kyiv.news/energy/vidkliuchennia-svitla-5-hrudnia-tsilodobovo/",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://unn.ua/en/news/due-to-russian-attacks-parts-of-six-regions-are-without-power-where-outages-are-in-effect",
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro, Dniprovskyi, Samar and Pavlohrad districts",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Power deficit after massive Russian strikes on DTEK facilities; emergency outages ordered by Ukrenergo (DTEK)",
-      "affected": "Emergency outages imposed then lifted on the evening of Dec 4; DTEK says supply returns where restrictions applied only after Ukrenergo lifts them; no official customer count",
+      "affected": "Emergency outages lifted; DTEK says the region is returning to hourly outage schedules (Dec 5), with some consumers still cut by shelling; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://my.ua/news/cluster/2026-12-05-v-dnepre-otmenili-ekstrennye-otkliucheniia-pochemu-svet-vernetsia-ne-vsem",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://unn.ua/en/news/due-to-russian-attacks-parts-of-six-regions-are-without-power-where-outages-are-in-effect",
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 47.1,
@@ -128,11 +128,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation deficit: plant breakdowns (Mariel 8, Santa Cruz 1, Felton 2), maintenance, and 458 MW thermal limitations (UNE)",
-      "affected": "UNE forecast 1,625 MW affected at Friday peak; 1,732 MW max on Thursday",
+      "affected": "UNE forecast 1,625 MW affected at Friday peak (1,732 MW max Thursday); Havana: 86 circuits and 201 MW affected by deficit at 3:29 AM Cuba time Dec 5 (Empresa Eléctrica de La Habana via CiberCuba)",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/04/la-une-pronostica-una-afectacion-de-1625-mw-en-horario-pico-de-este-viernes/",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://www.cibercuba.com/apagones/",
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 35.689,
@@ -144,7 +144,7 @@
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
       "source": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 36.191,
@@ -156,7 +156,7 @@
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
       "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 19.616,
@@ -168,7 +168,7 @@
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "updated": "5:50 AM CT, Dec 5, 2026"
     },
     {
       "lat": 10.654,
