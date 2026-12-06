@@ -1,5 +1,5 @@
 {
-  "as_of": "6:21 PM CT, Saturday, December 5, 2026",
+  "as_of": "7:00 PM CT, Saturday, December 5, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "57,344 customers out",
+      "affected": "61,860 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:21 PM CT",
+      "updated": "7:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -48,7 +48,19 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/california",
-      "updated": "6:21 PM CT"
+      "updated": "7:00 PM CT"
+    },
+    {
+      "lat": 35.5889,
+      "lon": -97.4943,
+      "place": "Oklahoma",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,726 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/oklahoma",
+      "updated": "7:00 PM CT"
     },
     {
       "lat": 42.9538,
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/new%20york",
-      "updated": "2:02 PM CT"
-    },
-    {
-      "lat": 42.9957,
-      "lon": -107.5512,
-      "place": "Wyoming",
-      "region": "United States",
-      "cause": "",
-      "affected": "3,520 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/wyoming",
       "updated": "2:02 PM CT"
     },
     {
