@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 PM CT, Sunday, December 6, 2026",
+  "as_of": "4:00 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,36 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "79,646 customers out",
+      "affected": "100,878 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 PM CT",
+      "updated": "4:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
-      "lat": 34.8938,
-      "lon": -92.4426,
-      "place": "Arkansas",
+      "lat": 32.7794,
+      "lon": -86.8287,
+      "place": "Alabama",
       "region": "United States",
       "cause": "",
-      "affected": "13,122 customers out",
+      "affected": "25,208 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/arkansas",
-      "updated": "2:03 AM CT"
-    },
-    {
-      "lat": 35.858,
-      "lon": -86.3505,
-      "place": "Tennessee",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,069 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/tennessee",
-      "updated": "1:00 PM CT"
+      "source": "https://poweroutage.us/area/state/alabama",
+      "updated": "2:09 PM CT"
     },
     {
       "lat": 32.7364,
@@ -44,35 +32,47 @@
       "place": "Mississippi",
       "region": "United States",
       "cause": "",
-      "affected": "7,228 customers out",
+      "affected": "10,244 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/mississippi",
-      "updated": "1:00 PM CT"
+      "source": "https://poweroutage.us/area/state/mississippi",
+      "updated": "2:09 PM CT"
     },
     {
-      "lat": 38.3566,
-      "lon": -92.458,
-      "place": "Missouri",
+      "lat": 35.858,
+      "lon": -86.3505,
+      "place": "Tennessee",
       "region": "United States",
       "cause": "",
-      "affected": "5,649 customers out",
+      "affected": "8,783 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/missouri",
-      "updated": "2:03 AM CT"
+      "source": "https://poweroutage.us/area/state/tennessee",
+      "updated": "2:09 PM CT"
     },
     {
-      "lat": 39.895,
-      "lon": -86.2706,
-      "place": "Indiana",
+      "lat": 31.1761,
+      "lon": -99.3453,
+      "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "5,489 customers out",
+      "affected": "6,938 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/indiana",
-      "updated": "2:03 AM CT"
+      "source": "https://poweroutage.us/area/state/texas",
+      "updated": "2:09 PM CT"
+    },
+    {
+      "lat": 37.1661,
+      "lon": -119.4494,
+      "place": "California",
+      "region": "United States",
+      "cause": "",
+      "affected": "5,392 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/california",
+      "updated": "4:00 PM CT"
     },
     {
       "lat": 50.45,
