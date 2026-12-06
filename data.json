@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Sunday, December 6, 2026",
+  "as_of": "11:56 AM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -79,24 +79,24 @@
       "lon": 30.524,
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
-      "cause": "Russian attacks on energy infrastructure (massive Dec 5 attack hit 13 regions, incl. Kaniv HPP); Ukrenergo hourly outage schedules plus industrial capacity limits",
-      "affected": "Round-the-clock hourly outage schedules for all consumers in most regions on Sun, Dec 6 (1–3 queues, Ukrenergo), meaning roughly 4–12 hours without power; no official nationwide customer count",
+      "cause": "Consequences of Russian attacks on the energy system (Ukrenergo); massive Dec 5 attack hit 13 regions",
+      "affected": "Round-the-clock hourly outage schedules for all consumer categories (1–3 queues) in most regions on Sun, Dec 6, plus capacity limits for industry (Ukrenergo); roughly 4–12 hours without power; Zaporizhzhia schedules about 7.5–12.5 hours off; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.ukrinform.ua/rubric-economy/4192107-grafiki-vidklucenna-svitla-u-nedilu-cilodobovo-diatimut-u-bilsosti-oblastej.html",
-      "updated": "5:55 PM CT, Dec 5, 2026"
+      "source": "https://tg.me/ukrenergo/5716",
+      "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
       "lat": 48.45,
       "lon": 35.04,
-      "place": "Dnipro and Dnipropetrovsk region (incl. Nikopol)",
+      "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions (Suspilne)",
-      "affected": "Hourly outage schedules for all consumer categories in effect around the clock on Dec 6 (CEK queues mostly 3.5-7 hours off); emergency outages introduced in part of Nikopol; no official customer count",
+      "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions",
+      "affected": "Round-the-clock stabilization outages for CEK customers in Dnipro on Dec 6, up to about 7 hours without power depending on queue; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://suspilne.media/dnipro/1461799-na-dnipropetrovsini-6-grudna-diatimut-pogodinni-grafiki-vidklucen-svitla/",
-      "updated": "11:09 PM CT, Dec 5, 2026"
+      "source": "https://www.056.ua/news/4188946/do-7-godin-bez-svitla-u-dnipri-opriludnili-grafiki-vidklucen-na-6-grudna",
+      "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
       "lat": 47.1,
@@ -115,24 +115,24 @@
       "lon": 34.102,
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
-      "cause": "Power capacity deficit, grid overload and system-operator consumption restrictions (Sevastopolenergo; Krymenergo via RIA Novosti Crimea)",
-      "affected": "Sevastopolenergo says incoming power is not enough to supply residents on the planned \"2 on, 6 off\" schedule on Dec 6; loads are cut on dispatcher orders without advance notice, with outages of roughly 4-8 hours (critical facilities supplied); supply also cut in Yevpatoria, Feodosia and several districts; no official customer count",
+      "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
+      "affected": "As of 4:00 PM local time Dec 6, at least 5 cities and 8 districts partly without power, over 130 settlements cut (incl. Yevpatoria, Simferopol, Alushta, Feodosia, Yalta area, 44 settlements in Dzhankoi district); Sevastopol on \"2 on, 6 off\" schedule with 4–8 hour outages; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://www.vesti.ru/ns/sevastopolehnergo-ehlektroehnergii-nedostatochno-dlya-ee-podachi-po-grafikam",
-      "updated": "12:54 AM CT, Dec 6, 2026"
+      "source": "https://crimea.ria.ru/20261206/bolee-130-naselennykh-punktov-kryma-ostayutsya-bez-sveta-1161681167.html",
+      "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
       "lat": 23.113,
       "lon": -82.367,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation deficit: plant breakdowns (Mariel 8, Santa Cruz 1, Felton 2, Renté 6), maintenance, and 458 MW thermal limitations (UNE)",
-      "affected": "UNE forecasts 1,680 MW affected at Saturday peak (1,640 MW max Friday); 1,115 MW affected at 6:00 AM Cuba time Dec 5, with service affected all 24 hours Friday",
+      "cause": "Generation deficit: breakdowns (Santa Cruz 1, Felton 2, Renté 6), maintenance (Nuevitas 5, Renté 5) and 612 MW thermal limitations (UNE)",
+      "affected": "UNE forecasts 1,708 MW affected at Sunday peak (1,172 MW available vs 2,850 MW demand); 995 MW affected at 6:00 AM Cuba time Dec 6; service affected all 24 hours Saturday, max 1,674 MW",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/05/une-se-preve-una-afectacion-de-1680-mw-en-el-horario-pico/",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "http://www.cubadebate.cu/noticias/2026/12/06/une-se-preve-una-afectacion-de-1708-mw-en-el-horario-pico-de-este-domingo/",
+      "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
       "lat": 35.689,
@@ -151,12 +151,12 @@
       "lon": 44.009,
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
-      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting ~2,800 MW of generation; output reportedly partly resumed but electricity officials say gas flow is not yet enough to extend supply hours",
-      "affected": "Region-wide public supply of about six hours a day; Khor Mor reportedly back at only 50–60% capacity; no official customer count",
+      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting roughly 2,300–2,800 MW of generation; partial restart reported, but the electricity ministry says gas flow is not yet enough to extend supply hours",
+      "affected": "Public supply of about 6–8 hours a day in much of the region; no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
       "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
       "lat": 19.616,
@@ -173,14 +173,26 @@
     {
       "lat": 10.654,
       "lon": -71.64,
-      "place": "Maracaibo (Zulia) and Lara state",
+      "place": "Maracaibo (Zulia) and other states",
       "region": "Venezuela",
-      "cause": "Generation shortfall; Corpoelec rationing continues amid heat (AP, Radar de la Energía)",
-      "affected": "Prolonged near-daily cuts in Maracaibo amid extreme heat; Corpoelec maintenance at El Tablazo substation caused additional interruptions in Maracaibo, San Francisco and nearby municipalities on Dec 5; a citizen group reported 18 cuts in Lara on Dec 3; no official customer count",
+      "cause": "Generation shortfall; Corpoelec rationing amid heat; no technical cause reported for Dec 6 failures",
+      "affected": "Four power dips in under 45 minutes left much of Maracaibo without service on Dec 6 (last at 11:54 AM local); prolonged near-daily cuts continue; no official customer count",
       "start": "",
       "etr": "",
-      "source": "https://panorama.onl/ciudad/maracaibo-enfrenta-apagones-mas-largos-en-pleno-calor-extremo-20261204-2130.html",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "https://esconusted.com/cuatro-bajones-electricos-en-menos-de-45-minutos-dejan-sin-servicio-a-buena-parte-de-maracaibo/",
+      "updated": "11:56 AM CT, Dec 6, 2026"
+    },
+    {
+      "lat": -26.2,
+      "lon": 28.05,
+      "place": "Gauteng and KwaZulu-Natal",
+      "region": "South Africa",
+      "cause": "Eskom load reduction on feeders with illegal connections and meter tampering (no national load shedding)",
+      "affected": "102,551 customers remain under load reduction (Eskom, Dec 4); 14.5% of Gauteng and 21% of KwaZulu-Natal residents affected per Eskom on Dec 6",
+      "start": "",
+      "etr": "",
+      "source": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country",
+      "updated": "11:56 AM CT, Dec 6, 2026"
     }
   ]
 }
