@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 PM CT, Sunday, December 6, 2026",
+  "as_of": "5:55 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,23 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian attacks on the energy system (Ukrenergo); massive Dec 5 attack hit 13 regions",
-      "affected": "Round-the-clock hourly outage schedules for all consumer categories (1–3 queues) in most regions on Sun, Dec 6, plus capacity limits for industry (Ukrenergo); roughly 4–12 hours without power; Zaporizhzhia schedules about 7.5–12.5 hours off; no official nationwide customer count",
+      "affected": "Round-the-clock hourly outage schedules for all consumer categories in most regions; Ukrenergo plans 1–3.5 queues for Mon, Dec 7 (roughly 4–14 hours without power), plus capacity limits for industry; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://tg.me/ukrenergo/5716",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "source": "https://unn.ua/en/news/on-december-7-schedules-will-be-in-effect-in-ukraine-how-long-people-will-have-to-sit-without-electricity",
+      "updated": "5:55 PM CT, Dec 6, 2026"
+    },
+    {
+      "lat": 51.494,
+      "lon": 31.289,
+      "place": "Chernihiv, Koriukivka and Novhorod-Siverskyi districts",
+      "region": "Chernihiv, Ukraine",
+      "cause": "Accident at a power supply facility (Chernihivoblenergo); separate later accident cut about 23,000 more in Nizhyn and Chernihiv districts",
+      "affected": "About 285,000 customers out (Chernihivoblenergo); restoration underway, no restoration time given",
+      "start": "About 2:00 AM CT, Dec 6, 2026 (first reports ~10:00 AM local)",
+      "etr": "",
+      "source": "https://mistogram.com.ua/novyny/chernihiv-phantomche-53342",
+      "updated": "5:55 PM CT, Dec 6, 2026"
     },
     {
       "lat": 48.45,
@@ -140,11 +152,11 @@
       "place": "Tehran and other provinces",
       "region": "Iran",
       "cause": "Fuel shortages for power plants; Tavanir electricity rationing",
-      "affected": "Rolling two-hour cuts across Tehran Province (9M+ people) and outages reported in other provinces; no official customer count",
+      "affected": "Scheduled rolling cuts remain two hours long, per deputy energy minister on Dec 6; Tehran Province (9M+ people) and other provinces affected; no official customer count",
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
-      "source": "https://www.al-monitor.com/originals/2026/12/iran-cuts-power-tehran-energy-crisis-deepens-what-know",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "https://www.zoomit.ir/iran-news/472534-power-outages-two-hours-cold-weather/",
+      "updated": "5:55 PM CT, Dec 6, 2026"
     },
     {
       "lat": 36.191,
@@ -152,11 +164,11 @@
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
       "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting roughly 2,300–2,800 MW of generation; partial restart reported, but the electricity ministry says gas flow is not yet enough to extend supply hours",
-      "affected": "Public supply of about 6–8 hours a day in much of the region; no official customer count",
+      "affected": "Public supply of about 6 hours a day in much of the region as of Dec 6, with no confirmed increase from resumed Khor Mor gas; no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
       "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "updated": "5:55 PM CT, Dec 6, 2026"
     },
     {
       "lat": 19.616,
@@ -173,14 +185,14 @@
     {
       "lat": 10.654,
       "lon": -71.64,
-      "place": "Maracaibo (Zulia) and other states",
+      "place": "Maracaibo (Zulia), Caracas and other states",
       "region": "Venezuela",
-      "cause": "Generation shortfall; Corpoelec rationing amid heat; no technical cause reported for Dec 6 failures",
-      "affected": "Four power dips in under 45 minutes left much of Maracaibo without service on Dec 6 (last at 11:54 AM local); prolonged near-daily cuts continue; no official customer count",
+      "cause": "Generation shortfall and Corpoelec rationing; substation fault at Bello Monte (Caracas) on Dec 6",
+      "affected": "Four power dips in under 45 minutes left much of Maracaibo without service on Dec 6; Bello Monte substation fault cut parts of Baruta, Caracas, and fluctuations hit Lara and Aragua and interrupted Tuy II/III water pumping; no official customer count",
       "start": "",
       "etr": "",
-      "source": "https://esconusted.com/cuatro-bajones-electricos-en-menos-de-45-minutos-dejan-sin-servicio-a-buena-parte-de-maracaibo/",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "source": "https://acentovenezuela.com/actualidad/venezuela/falla-electrica-caracas-baruta-bello-monte",
+      "updated": "5:55 PM CT, Dec 6, 2026"
     },
     {
       "lat": -26.2,
@@ -193,6 +205,18 @@
       "etr": "",
       "source": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country",
       "updated": "11:56 AM CT, Dec 6, 2026"
+    },
+    {
+      "lat": 44.655,
+      "lon": -63.598,
+      "place": "Halifax peninsula",
+      "region": "Nova Scotia, Canada",
+      "cause": "Equipment damage at Kempt Road substation (Nova Scotia Power)",
+      "affected": "More than 13,800 customers out; power restored around 7:00 PM local (about 5:00 PM CT)",
+      "start": "Dec 6, 2026 evening",
+      "etr": "Restored about 5:00 PM CT",
+      "source": "https://www.cbc.ca/news/canada/nova-scotia/power-restored-for-more-than-13-000-nova-scotia-power-customers-in-halifax-9.7450439",
+      "updated": "5:55 PM CT, Dec 6, 2026"
     }
   ]
 }
