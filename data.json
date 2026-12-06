@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 PM CT, Sunday, December 6, 2026",
+  "as_of": "1:00 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "78,775 customers out",
+      "affected": "79,646 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:00 PM CT",
+      "updated": "1:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "Tennessee",
       "region": "United States",
       "cause": "",
-      "affected": "7,601 customers out",
+      "affected": "8,069 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/tennessee",
-      "updated": "12:00 PM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 32.7364,
@@ -44,11 +44,11 @@
       "place": "Mississippi",
       "region": "United States",
       "cause": "",
-      "affected": "6,392 customers out",
+      "affected": "7,228 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/mississippi",
-      "updated": "12:00 PM CT"
+      "updated": "1:00 PM CT"
     },
     {
       "lat": 38.3566,
