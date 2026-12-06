@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 AM CT, Sunday, December 6, 2026",
+  "as_of": "5:55 AM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -89,14 +89,14 @@
     {
       "lat": 48.45,
       "lon": 35.04,
-      "place": "Dnipro, Dniprovskyi, Samar and Pavlohrad districts",
+      "place": "Dnipro and Dnipropetrovsk region (incl. Nikopol)",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Power deficit after massive Russian strikes on DTEK facilities; emergency outages ordered by Ukrenergo (DTEK)",
-      "affected": "Emergency outages lifted; DTEK says the region is returning to hourly outage schedules (Dec 5), with some consumers still cut by shelling; no official customer count",
+      "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions (Suspilne)",
+      "affected": "Hourly outage schedules for all consumer categories in effect around the clock on Dec 6 (CEK queues mostly 3.5-7 hours off); emergency outages introduced in part of Nikopol; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://en.interfax.com.ua/news/general/1247650.html",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "source": "https://suspilne.media/dnipro/1461799-na-dnipropetrovsini-6-grudna-diatimut-pogodinni-grafiki-vidklucen-svitla/",
+      "updated": "11:09 PM CT, Dec 5, 2026"
     },
     {
       "lat": 47.1,
@@ -116,11 +116,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power capacity deficit, grid overload and system-operator consumption restrictions (Sevastopolenergo; Krymenergo via RIA Novosti Crimea)",
-      "affected": "Sevastopol under a \"2 on, 6 off\" rotating restriction regime from Sun morning, Dec 6, ordered by the grid dispatcher to relieve overload (Sevastopolenergo); supply also cut in Yevpatoria, Feodosia and Pervomaiskyi, Bakhchysarai and Dzhankoi districts with no restoration time given (Kafa); no official customer count",
+      "affected": "Sevastopolenergo says incoming power is not enough to supply residents on the planned \"2 on, 6 off\" schedule on Dec 6; loads are cut on dispatcher orders without advance notice, with outages of roughly 4-8 hours (critical facilities supplied); supply also cut in Yevpatoria, Feodosia and several districts; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://sevastopol-news.com/other/2026/12/06/648577.html",
-      "updated": "11:55 PM CT, Dec 5, 2026"
+      "source": "https://www.vesti.ru/ns/sevastopolehnergo-ehlektroehnergii-nedostatochno-dlya-ee-podachi-po-grafikam",
+      "updated": "12:54 AM CT, Dec 6, 2026"
     },
     {
       "lat": 23.113,
