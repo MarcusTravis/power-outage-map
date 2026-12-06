@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Saturday, December 5, 2026",
+  "as_of": "11:55 PM CT, Saturday, December 5, 2026",
   "outages": [
     {
       "lat": null,
@@ -115,12 +115,12 @@
       "lon": 34.102,
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
-      "cause": "Power capacity deficit and system-operator consumption restrictions (Krymenergo via RIA Novosti Crimea)",
-      "affected": "Outages of up to about 6–9 hours on Sat, Dec 5 across parts of Crimea (Krymenergo); Sevastopol reintroduced temporary supply restrictions Saturday afternoon, saying incoming power is insufficient to follow outage schedules (Sevastopolenergo); no official customer count",
+      "cause": "Power capacity deficit, grid overload and system-operator consumption restrictions (Sevastopolenergo; Krymenergo via RIA Novosti Crimea)",
+      "affected": "Sevastopol under a \"2 on, 6 off\" rotating restriction regime from Sun morning, Dec 6, ordered by the grid dispatcher to relieve overload (Sevastopolenergo); supply also cut in Yevpatoria, Feodosia and Pervomaiskyi, Bakhchysarai and Dzhankoi districts with no restoration time given (Kafa); no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261205/v-sevastopole-elektroenergii-nedostatochno-dlya-podachi-po-grafikam-1161660669.html",
-      "updated": "5:55 PM CT, Dec 5, 2026"
+      "source": "https://sevastopol-news.com/other/2026/12/06/648577.html",
+      "updated": "11:55 PM CT, Dec 5, 2026"
     },
     {
       "lat": 23.113,
