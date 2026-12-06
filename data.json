@@ -1,5 +1,5 @@
 {
-  "as_of": "11:56 AM CT, Sunday, December 6, 2026",
+  "as_of": "12:00 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "76,209 customers out",
+      "affected": "78,775 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -27,28 +27,28 @@
       "updated": "2:03 AM CT"
     },
     {
-      "lat": 32.7364,
-      "lon": -89.6678,
-      "place": "Mississippi",
-      "region": "United States",
-      "cause": "",
-      "affected": "7,602 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/mississippi",
-      "updated": "11:00 AM CT"
-    },
-    {
       "lat": 35.858,
       "lon": -86.3505,
       "place": "Tennessee",
       "region": "United States",
       "cause": "",
-      "affected": "6,248 customers out",
+      "affected": "7,601 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/tennessee",
-      "updated": "11:00 AM CT"
+      "updated": "12:00 PM CT"
+    },
+    {
+      "lat": 32.7364,
+      "lon": -89.6678,
+      "place": "Mississippi",
+      "region": "United States",
+      "cause": "",
+      "affected": "6,392 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/mississippi",
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 38.3566,
