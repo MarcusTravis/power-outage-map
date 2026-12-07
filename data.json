@@ -1,5 +1,5 @@
 {
-  "as_of": "4:00 AM CT, Monday, December 7, 2026",
+  "as_of": "5:00 AM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "137,729 customers out",
+      "affected": "136,056 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:00 AM CT",
+      "updated": "5:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
