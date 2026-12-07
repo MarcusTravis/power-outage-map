@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Sunday, December 6, 2026",
+  "as_of": "11:52 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -84,7 +84,7 @@
       "start": "",
       "etr": "",
       "source": "https://unn.ua/en/news/on-december-7-schedules-will-be-in-effect-in-ukraine-how-long-people-will-have-to-sit-without-electricity",
-      "updated": "5:55 PM CT, Dec 6, 2026"
+      "updated": "11:52 PM CT, Dec 6, 2026"
     },
     {
       "lat": 51.494,
@@ -96,7 +96,7 @@
       "start": "About 2:00 AM CT, Dec 6, 2026 (first reports ~10:00 AM local)",
       "etr": "",
       "source": "https://mistogram.com.ua/novyny/chernihiv-phantomche-53342",
-      "updated": "5:55 PM CT, Dec 6, 2026"
+      "updated": "11:52 PM CT, Dec 6, 2026"
     },
     {
       "lat": 48.45,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "As of 4:00 PM local time Dec 6, at least 5 cities and 8 districts partly without power, over 130 settlements cut (incl. Yevpatoria, Simferopol, Alushta, Feodosia, Yalta area, 44 settlements in Dzhankoi district); Sevastopol on \"2 on, 6 off\" schedule with 4–8 hour outages; no official customer count",
+      "affected": "Sevastopol back on temporary restriction regime Mon, Dec 7, with outages of about 4–8 hours because incoming power is insufficient to run normal schedules (Sevastopolenergo); Krymenergo restriction cuts from about 6:00 AM local in Simferopol district villages and Yevpatoria streets; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261206/bolee-130-naselennykh-punktov-kryma-ostayutsya-bez-sveta-1161681167.html",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "source": "https://crimea.ria.ru/20261207/v-sevastopole-svet-budut-otklyuchat-ot-4-do-8-chasov-1161686780.html",
+      "updated": "11:52 PM CT, Dec 6, 2026"
     },
     {
       "lat": 23.113,
@@ -156,7 +156,7 @@
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
       "source": "https://www.zoomit.ir/iran-news/472534-power-outages-two-hours-cold-weather/",
-      "updated": "5:55 PM CT, Dec 6, 2026"
+      "updated": "11:52 PM CT, Dec 6, 2026"
     },
     {
       "lat": 36.191,
@@ -204,19 +204,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country",
-      "updated": "11:56 AM CT, Dec 6, 2026"
-    },
-    {
-      "lat": 44.655,
-      "lon": -63.598,
-      "place": "Halifax peninsula",
-      "region": "Nova Scotia, Canada",
-      "cause": "Equipment damage at Kempt Road substation (Nova Scotia Power)",
-      "affected": "More than 13,800 customers out; power restored around 7:00 PM local (about 5:00 PM CT)",
-      "start": "Dec 6, 2026 evening",
-      "etr": "Restored about 5:00 PM CT",
-      "source": "https://www.cbc.ca/news/canada/nova-scotia/power-restored-for-more-than-13-000-nova-scotia-power-customers-in-halifax-9.7450439",
-      "updated": "5:55 PM CT, Dec 6, 2026"
+      "updated": "11:52 PM CT, Dec 6, 2026"
     }
   ]
 }
