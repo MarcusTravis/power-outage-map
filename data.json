@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "168,462 customers out",
+      "affected": "166,946 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "Maine",
       "region": "United States",
       "cause": "",
-      "affected": "26,788 customers out",
+      "affected": "20,868 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/maine",
-      "updated": "11:00 AM CT"
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 35.5557,
@@ -51,6 +51,18 @@
       "updated": "2:03 AM CT"
     },
     {
+      "lat": 42.2596,
+      "lon": -71.8083,
+      "place": "Massachusetts",
+      "region": "United States",
+      "cause": "",
+      "affected": "9,412 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/massachusetts",
+      "updated": "12:00 PM CT"
+    },
+    {
       "lat": 40.2862,
       "lon": -82.7937,
       "place": "Ohio",
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/ohio",
-      "updated": "2:03 AM CT"
-    },
-    {
-      "lat": 44.3467,
-      "lon": -85.4102,
-      "place": "Michigan",
-      "region": "United States",
-      "cause": "",
-      "affected": "7,971 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/michigan",
       "updated": "2:03 AM CT"
     },
     {
