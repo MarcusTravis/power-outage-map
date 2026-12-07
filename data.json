@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 PM CT, Sunday, December 6, 2026",
+  "as_of": "10:00 PM CT, Sunday, December 6, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "113,310 customers out",
+      "affected": "116,520 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 PM CT",
+      "updated": "10:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -27,6 +27,18 @@
       "updated": "2:09 PM CT"
     },
     {
+      "lat": 37.5347,
+      "lon": -85.3021,
+      "place": "Kentucky",
+      "region": "United States",
+      "cause": "",
+      "affected": "10,838 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/kentucky",
+      "updated": "10:00 PM CT"
+    },
+    {
       "lat": 32.7364,
       "lon": -89.6678,
       "place": "Mississippi",
@@ -37,18 +49,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/mississippi",
       "updated": "2:09 PM CT"
-    },
-    {
-      "lat": 37.5347,
-      "lon": -85.3021,
-      "place": "Kentucky",
-      "region": "United States",
-      "cause": "",
-      "affected": "9,148 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/kentucky",
-      "updated": "9:00 PM CT"
     },
     {
       "lat": 35.858,
