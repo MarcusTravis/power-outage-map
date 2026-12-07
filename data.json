@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Monday, December 7, 2026",
+  "as_of": "12:00 PM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -79,24 +79,12 @@
       "lon": 30.524,
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
-      "cause": "Consequences of Russian attacks on the energy system (Ukrenergo); overnight Dec 7 strikes hit generation and high-voltage substations in Kyiv and Kyiv, Kharkiv regions",
+      "cause": "Consequences of Russian attacks on the energy system (Ukrenergo)",
       "affected": "Part of consumers without power as of Mon morning, Dec 7, in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv regions; round-the-clock hourly outage schedules of 1–3.5 queues for all consumer categories (roughly 4–14 hours without power) plus industry capacity limits; no official nationwide customer count",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
-      "updated": "5:55 AM CT, Dec 7, 2026"
-    },
-    {
-      "lat": 51.494,
-      "lon": 31.289,
-      "place": "Chernihiv, Koriukivka and Novhorod-Siverskyi districts",
-      "region": "Chernihiv, Ukraine",
-      "cause": "Accident at a power supply facility (Chernihivoblenergo); separate later accident cut about 23,000 more in Nizhyn and Chernihiv districts",
-      "affected": "About 285,000 customers out (Chernihivoblenergo); restoration underway, no restoration time given",
-      "start": "About 2:00 AM CT, Dec 6, 2026 (first reports ~10:00 AM local)",
-      "etr": "",
-      "source": "https://mistogram.com.ua/novyny/chernihiv-phantomche-53342",
-      "updated": "11:52 PM CT, Dec 6, 2026"
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 48.45,
@@ -104,35 +92,35 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions",
-      "affected": "Round-the-clock stabilization outages for CEK customers in Dnipro on Dec 6, up to about 7 hours without power depending on queue; no official customer count",
+      "affected": "Round-the-clock stabilization outages for CEK customers in Dnipro on Dec 7; latest official CEK update applies queues from 2:30 PM–midnight local (some queues off 3.5–7 hours in that window); no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://www.056.ua/news/4188946/do-7-godin-bez-svitla-u-dnipri-opriludnili-grafiki-vidklucen-na-6-grudna",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "source": "https://cek.dp.ua/index.php/cpojivaham/vidkliuchennia",
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 49.993,
       "lon": 36.231,
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
-      "cause": "Equipment damage and voltage drop in the high-voltage network after overnight Russian strikes (Ukrenergo)",
+      "cause": "Equipment damage and voltage drop in the high-voltage network (Ukrenergo)",
       "affected": "Emergency outages being applied across the region on Dec 7, with restrictions through end of day; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
       "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
-      "updated": "5:55 AM CT, Dec 7, 2026"
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 47.1,
       "lon": 37.55,
       "place": "Donetsk, Mariupol, Makiivka and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
-      "cause": "Generation capacity deficit; forced temporary outages and local failures (occupation energy ministry via RIA Novosti)",
-      "affected": "Parts of Donetsk and Mariupol on forced rolling outages; no official customer count",
+      "cause": "Generation capacity deficit; forced temporary outages and local failures (occupation energy ministry, morning of Dec 7)",
+      "affected": "Forced temporary outages in Donetsk and Ilovaisk due to a capacity shortfall; local supply disruptions remaining as of Mon morning in Budennovsky district of Donetsk, parts of Makiivka and Mariupol, Shakhtarsk and Yenakiieve; planned repair outages in parts of Makiivka, Khartsyzk, Yenakiieve and Debaltseve were expected to finish during the day; part of Mariupol’s old city and right bank still out after Dec 6 cable breaks, with no restoration time given; no official customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://ria.ru/20261204/donetsk-2136170507.html",
-      "updated": "11:55 PM CT, Dec 4, 2026"
+      "source": "https://newsmariupol.ru/economy/2026/12/07/50797.html",
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 44.952,
@@ -140,23 +128,36 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "Sevastopol on a “2 on, 6 off” rotating schedule Mon, Dec 7 (10:00–18:00 local), with remaining queues partially disconnected, after the dispatcher raised the city’s power limit (Sevastopolenergo); Krymenergo restriction cuts in Simferopol district villages and Yevpatoria; no official customer count",
+      "affected": "As of 9:00 AM local Dec 7, about 200 localities (6 cities and 10 districts) without power (RIA Novosti Crimea); Sevastopol was placed on a “2 on, 6 off” rotating schedule from 10:00 AM–6:00 PM local after the dispatcher raised the city’s power limit, with remaining queues partially disconnected (Sevastopolenergo); earlier Monday morning Sevastopolenergo said outages could last 4–8 hours; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://gazetacrimea.ru/news/sevastopolyu-uvelichili-limit-moshchnosti-opublikovan-grafik-otklyucheniy-2-cherez-6-na-den/",
-      "updated": "5:55 AM CT, Dec 7, 2026"
+      "source": "https://crimea.ria.ru/20261207/sevastopolyu-uvelichili-limit-moschnosti---vveden-grafik-2-cherez-6-chasov-1161691397.html",
+      "updated": "12:00 PM CT, Dec 7, 2026"
+    },
+    {
+      "lat": -23.55,
+      "lon": -46.63,
+      "place": "Greater São Paulo",
+      "region": "São Paulo, Brazil",
+      "cause": "Strong winds (gusts over 75 km/h) from an extratropical cyclone; tree damage to power lines, including a high-voltage line serving five substations (Enel, Defesa Civil)",
+      "affected": "About 470,000 Enel São Paulo customers still out as of 2:00 PM local (11:00 AM CT) Dec 7 (Aneel outage platform, via Reuters); peak of 888,000 customers at 7:00 AM local (Enel); no full restoration time given; more than 1,250 crews mobilized",
+      "start": "About 4:00 AM CT, Dec 7, 2026 (peak at 7:00 AM local)",
+      "etr": "",
+      "source": "https://economia.uol.com.br/noticias/reuters/2026/12/07/ventania-interrompe-energia-para-470-mil-consumidores-na-regiao-metropolitana-de-sp.htm",
+      "updated": "12:00 PM CT, Dec 7, 2026",
+      "source_label": "Reuters"
     },
     {
       "lat": 23.113,
       "lon": -82.367,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation deficit: breakdowns (Santa Cruz 1, Felton 2, Renté 6), maintenance (Nuevitas 5, Renté 5) and 612 MW thermal limitations (UNE)",
-      "affected": "UNE forecasts 1,708 MW affected at Sunday peak (1,172 MW available vs 2,850 MW demand); 995 MW affected at 6:00 AM Cuba time Dec 6; service affected all 24 hours Saturday, max 1,674 MW; Havana reported 226 MW affected by deficit across 92 circuits at 3:05 AM Cuba time Dec 7 (Empresa Eléctrica de La Habana, via CiberCuba)",
+      "cause": "Generation deficit: breakdowns (Mariel 8, Santa Cruz 1 and 3, Felton 2, Renté 6), maintenance (Nuevitas 5 and 6, Renté 5) and 433 MW thermal limitations (UNE)",
+      "affected": "UNE forecasts 1,825 MW affected at Monday peak (1,055 MW available vs 2,750 MW demand); 1,158 MW affected at 6:00 AM Cuba time Dec 7; midday affectation forecast 1,250 MW; Sunday’s max affectation was 1,666 MW at 6:30 PM",
       "start": "",
       "etr": "",
-      "source": "https://www.cibercuba.com/apagones/",
-      "updated": "5:55 AM CT, Dec 7, 2026"
+      "source": "https://www.cibercuba.com/apagones/sen/partes/2026/12/07/",
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 35.689,
@@ -175,12 +176,12 @@
       "lon": 44.009,
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
-      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting roughly 2,300–2,800 MW of generation; partial restart reported, but the electricity ministry says gas flow is not yet enough to extend supply hours",
-      "affected": "Public power about 6–8 hours a day in much of the region (Kurdistan Globe, Dec 6), with neighborhood generators back in use; ministry says resumed Khor Mor gas is not yet enough to extend supply hours; no official customer count",
+      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting about 2,500–2,800 MW of generation; Dana Gas resumed production the morning of Dec 7 (Shafaq, citing a Kurdistan Ministry of Natural Resources source)",
+      "affected": "Public supply had fallen to about 4 hours a day over the past two days amid high heating demand (Awene); Dana Gas resumed pumping 250 million standard cubic feet a day from Khor Mor at 6:30 AM local Dec 7, with pipelines expected to be replenished by noon and supply expected to improve (Shafaq); local reports estimate about 5–6 additional hours once gas reaches plants, but a return to 24-hour supply will take time (Awene); no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
-      "source": "https://kurdishglobe.krd/the-generator-came-back/",
-      "updated": "5:55 AM CT, Dec 7, 2026"
+      "source": "https://www.shafaq.com/en/Economy/Dana-Gas-resumes-production-at-Khor-Mor-field",
+      "updated": "12:00 PM CT, Dec 7, 2026"
     },
     {
       "lat": 19.616,
@@ -193,18 +194,6 @@
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
       "updated": "11:55 AM CT, Dec 5, 2026"
-    },
-    {
-      "lat": 10.654,
-      "lon": -71.64,
-      "place": "Maracaibo (Zulia), Caracas and other states",
-      "region": "Venezuela",
-      "cause": "Generation shortfall and Corpoelec rationing; substation fault at Bello Monte (Caracas) on Dec 6",
-      "affected": "Four power dips in under 45 minutes left much of Maracaibo without service on Dec 6; Bello Monte substation fault cut parts of Baruta, Caracas, and fluctuations hit Lara and Aragua and interrupted Tuy II/III water pumping; no official customer count",
-      "start": "",
-      "etr": "",
-      "source": "https://acentovenezuela.com/actualidad/venezuela/falla-electrica-caracas-baruta-bello-monte",
-      "updated": "5:55 PM CT, Dec 6, 2026"
     },
     {
       "lat": -26.2,

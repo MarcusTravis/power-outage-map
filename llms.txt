@@ -2,7 +2,7 @@
 
 > Free, ad-free, unofficial live map and table of significant power outages and blackouts worldwide. Each outage lists the place, country, cause, customers affected (or MW shortfall), start time, estimated restoration time when published, a source link, and when it was last checked.
 
-Latest snapshot: 11:00 AM CT, Monday, December 7, 2026. Times on the site are US Central Time (CT).
+Latest snapshot: 12:00 PM CT, Monday, December 7, 2026. Times on the site are US Central Time (CT).
 
 ## What the site shows
 
@@ -29,11 +29,11 @@ Latest snapshot: 11:00 AM CT, Monday, December 7, 2026. Times on the site are US
 - [US Power Outage Today](https://blackoutsmap.com/us/): current outages in the United States
 - [Ukraine Power Outage Today](https://blackoutsmap.com/ukraine/): current outages in Ukraine
 - [Cuba Power Outage Today](https://blackoutsmap.com/cuba/): current outages in Cuba
-- [Venezuela Power Outage Today](https://blackoutsmap.com/venezuela/): current outages in Venezuela
 - [South Africa Power Outage Today](https://blackoutsmap.com/south-africa/): current outages in South Africa
 - [Sudan Power Outage Today](https://blackoutsmap.com/sudan/): current outages in Sudan
 - [Iran Power Outage Today](https://blackoutsmap.com/iran/): current outages in Iran
 - [Iraq Power Outage Today](https://blackoutsmap.com/iraq/): current outages in Iraq
+- [Brazil Power Outage Today](https://blackoutsmap.com/brazil/): current outages in Brazil
 - [Raw data (JSON)](https://blackoutsmap.com/data.json): the current outage list used by the map
 - [Sitemap](https://blackoutsmap.com/sitemap.xml)
 
