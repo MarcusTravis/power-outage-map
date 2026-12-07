@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 AM CT, Monday, December 7, 2026",
+  "as_of": "11:00 AM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "154,828 customers out",
+      "affected": "168,462 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 AM CT",
+      "updated": "11:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "Maine",
       "region": "United States",
       "cause": "",
-      "affected": "21,606 customers out",
+      "affected": "26,788 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/maine",
-      "updated": "10:00 AM CT"
+      "updated": "11:00 AM CT"
     },
     {
       "lat": 35.5557,
