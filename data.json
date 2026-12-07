@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 AM CT, Monday, December 7, 2026",
+  "as_of": "5:55 AM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -79,12 +79,12 @@
       "lon": 30.524,
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
-      "cause": "Consequences of Russian attacks on the energy system (Ukrenergo); massive Dec 5 attack hit 13 regions",
-      "affected": "Round-the-clock hourly outage schedules for all consumer categories in most regions; Ukrenergo plans 1–3.5 queues for Mon, Dec 7 (roughly 4–14 hours without power), plus capacity limits for industry; no official nationwide customer count",
+      "cause": "Consequences of Russian attacks on the energy system (Ukrenergo); overnight Dec 7 strikes hit generation and high-voltage substations in Kyiv and Kyiv, Kharkiv regions",
+      "affected": "Part of consumers without power as of Mon morning, Dec 7, in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv regions; round-the-clock hourly outage schedules of 1–3.5 queues for all consumer categories (roughly 4–14 hours without power) plus industry capacity limits; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://unn.ua/en/news/on-december-7-schedules-will-be-in-effect-in-ukraine-how-long-people-will-have-to-sit-without-electricity",
-      "updated": "11:52 PM CT, Dec 6, 2026"
+      "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
+      "updated": "5:55 AM CT, Dec 7, 2026"
     },
     {
       "lat": 51.494,
@@ -111,6 +111,18 @@
       "updated": "11:56 AM CT, Dec 6, 2026"
     },
     {
+      "lat": 49.993,
+      "lon": 36.231,
+      "place": "Kharkiv region",
+      "region": "Kharkiv, Ukraine",
+      "cause": "Equipment damage and voltage drop in the high-voltage network after overnight Russian strikes (Ukrenergo)",
+      "affected": "Emergency outages being applied across the region on Dec 7, with restrictions through end of day; no official customer count",
+      "start": "Morning of Dec 7, 2026 (local time)",
+      "etr": "",
+      "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
+      "updated": "5:55 AM CT, Dec 7, 2026"
+    },
+    {
       "lat": 47.1,
       "lon": 37.55,
       "place": "Donetsk, Mariupol, Makiivka and other districts",
@@ -128,11 +140,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "Sevastopol back on temporary restriction regime Mon, Dec 7, with outages of about 4–8 hours because incoming power is insufficient to run normal schedules (Sevastopolenergo); Krymenergo restriction cuts from about 6:00 AM local in Simferopol district villages and Yevpatoria streets; no official customer count",
+      "affected": "Sevastopol on a “2 on, 6 off” rotating schedule Mon, Dec 7 (10:00–18:00 local), with remaining queues partially disconnected, after the dispatcher raised the city’s power limit (Sevastopolenergo); Krymenergo restriction cuts in Simferopol district villages and Yevpatoria; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261207/v-sevastopole-svet-budut-otklyuchat-ot-4-do-8-chasov-1161686780.html",
-      "updated": "11:52 PM CT, Dec 6, 2026"
+      "source": "https://gazetacrimea.ru/news/sevastopolyu-uvelichili-limit-moshchnosti-opublikovan-grafik-otklyucheniy-2-cherez-6-na-den/",
+      "updated": "5:55 AM CT, Dec 7, 2026"
     },
     {
       "lat": 23.113,
@@ -140,11 +152,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation deficit: breakdowns (Santa Cruz 1, Felton 2, Renté 6), maintenance (Nuevitas 5, Renté 5) and 612 MW thermal limitations (UNE)",
-      "affected": "UNE forecasts 1,708 MW affected at Sunday peak (1,172 MW available vs 2,850 MW demand); 995 MW affected at 6:00 AM Cuba time Dec 6; service affected all 24 hours Saturday, max 1,674 MW",
+      "affected": "UNE forecasts 1,708 MW affected at Sunday peak (1,172 MW available vs 2,850 MW demand); 995 MW affected at 6:00 AM Cuba time Dec 6; service affected all 24 hours Saturday, max 1,674 MW; Havana reported 226 MW affected by deficit across 92 circuits at 3:05 AM Cuba time Dec 7 (Empresa Eléctrica de La Habana, via CiberCuba)",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/06/une-se-preve-una-afectacion-de-1708-mw-en-el-horario-pico-de-este-domingo/",
-      "updated": "11:56 AM CT, Dec 6, 2026"
+      "source": "https://www.cibercuba.com/apagones/",
+      "updated": "5:55 AM CT, Dec 7, 2026"
     },
     {
       "lat": 35.689,
@@ -164,11 +176,11 @@
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
       "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting roughly 2,300–2,800 MW of generation; partial restart reported, but the electricity ministry says gas flow is not yet enough to extend supply hours",
-      "affected": "Public supply of about 6 hours a day in much of the region as of Dec 6, with no confirmed increase from resumed Khor Mor gas; no official customer count",
+      "affected": "Public power about 6–8 hours a day in much of the region (Kurdistan Globe, Dec 6), with neighborhood generators back in use; ministry says resumed Khor Mor gas is not yet enough to extend supply hours; no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
-      "source": "https://shafaq.com/en/Kurdistan/Kurdistan-Electricity-Khor-Mor-gas-won-t-extend-power-hours",
-      "updated": "5:55 PM CT, Dec 6, 2026"
+      "source": "https://kurdishglobe.krd/the-generator-came-back/",
+      "updated": "5:55 AM CT, Dec 7, 2026"
     },
     {
       "lat": 19.616,
