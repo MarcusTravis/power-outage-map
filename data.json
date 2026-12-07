@@ -1,5 +1,5 @@
 {
-  "as_of": "12:50 PM CT, Monday, December 7, 2026",
+  "as_of": "4:01 PM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "170,331 customers out",
+      "affected": "299,922 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:50 PM CT",
+      "updated": "4:01 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,35 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "36,941 customers out",
+      "affected": "76,125 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/new%20york",
-      "updated": "2:03 AM CT"
+      "updated": "2:01 PM CT"
+    },
+    {
+      "lat": 40.9133,
+      "lon": -77.8467,
+      "place": "Pennsylvania",
+      "region": "United States",
+      "cause": "",
+      "affected": "39,340 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/pennsylvania",
+      "updated": "2:01 PM CT"
+    },
+    {
+      "lat": 40.1907,
+      "lon": -74.6728,
+      "place": "New Jersey",
+      "region": "United States",
+      "cause": "",
+      "affected": "38,534 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/new%20jersey",
+      "updated": "2:01 PM CT"
     },
     {
       "lat": 42.2596,
@@ -32,47 +56,23 @@
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "16,885 customers out",
+      "affected": "30,929 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/massachusetts",
-      "updated": "12:50 PM CT"
+      "updated": "4:01 PM CT"
     },
     {
-      "lat": 35.5557,
-      "lon": -79.3877,
-      "place": "North Carolina",
+      "lat": 41.6219,
+      "lon": -72.7273,
+      "place": "Connecticut",
       "region": "United States",
       "cause": "",
-      "affected": "11,317 customers out",
+      "affected": "15,626 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/north%20carolina",
-      "updated": "2:03 AM CT"
-    },
-    {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
-      "region": "United States",
-      "cause": "",
-      "affected": "10,382 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/maine",
-      "updated": "12:50 PM CT"
-    },
-    {
-      "lat": 40.2862,
-      "lon": -82.7937,
-      "place": "Ohio",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,693 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/ohio",
-      "updated": "2:03 AM CT"
+      "source": "https://poweroutage.us/area/state/connecticut",
+      "updated": "2:01 PM CT"
     },
     {
       "lat": 50.45,
