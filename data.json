@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "114,635 customers out",
+      "affected": "101,233 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 47.3826,
-      "lon": -120.4472,
-      "place": "Washington",
-      "region": "United States",
-      "cause": "",
-      "affected": "29,111 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/washington",
-      "updated": "11:00 AM CT"
     },
     {
       "lat": 42.9538,
@@ -37,6 +25,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/new%20york",
       "updated": "2:05 AM CT"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "13,619 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 40.9133,
