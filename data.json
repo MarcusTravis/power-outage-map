@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Tuesday, December 8, 2026",
+  "as_of": "12:00 PM CT, Tuesday, December 8, 2026",
   "outages": [
     {
       "lat": null,
@@ -87,16 +87,28 @@
       "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
+      "lat": 51.4982,
+      "lon": 31.2893,
+      "place": "Chernihiv and surrounding districts",
+      "region": "Chernihiv, Ukraine",
+      "cause": "Russian attacks on energy infrastructure; repeated attacks complicating restoration (Ukrenergo, Chernihiv City Council)",
+      "affected": "Chernihiv has been without electricity since about 7:00 AM local Tue, Dec 8. The Chernihiv City Council said about 285,000 subscribers in three districts of the oblast were left without power. As of the evening of Dec 8, Ukrenergo said Chernihiv and surrounding districts remained without electricity and that repeated attacks were significantly complicating restoration; the city council did not publish a restoration forecast, citing security",
+      "start": "About 7:00 AM local, Dec 8, 2026",
+      "etr": "",
+      "source": "https://www.0462.ua/news/4190253/koli-u-cernigovi-zavitsa-svitlo-so-povidomili-u-miskij-radi",
+      "updated": "12:00 PM CT, Dec 8, 2026"
+    },
+    {
       "lat": 48.45,
       "lon": 35.04,
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions",
-      "affected": "On the morning of Tue, Dec 8, CEK updated hourly outage schedules for its customers for 08:00–24:00 local on Ukrenergo’s orders, with each queue cut in several windows during that period; CEK said the schedule may change during the day; no official customer count",
-      "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
+      "cause": "Russian attack on an energy facility; citywide blackout (Dnipro Mayor Borys Filatov)",
+      "affected": "As of the evening of Tue, Dec 8, Dnipro Mayor Borys Filatov said that after a Russian attack on a Ukrenergo facility, electricity disappeared across the city. The metro and electric transport stopped, and temporary disruptions to water and heating were possible in parts of the city, including some residential areas of the Novokodatskyi, Central and Chechelivskyi districts; no official customer count",
+      "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://region.dp.ua/hrafik-tsek-dnipro-8-hrudnia/",
-      "updated": "5:55 AM CT, Dec 8, 2026"
+      "source": "https://dnepr.express/ua/post/dnipro-znovu-zanurilos-u-blekaut-cherez-ataku-rf-mer-filatov-rozpoviv-pro-situaciyu-v-misti",
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 49.993,
@@ -116,23 +128,23 @@
       "place": "Donetsk, Mariupol, Makiivka and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
       "cause": "Overnight drone attacks on energy infrastructure; damage and shortage of installed capacity; forced temporary outages (occupation energy ministry)",
-      "affected": "As of the morning of Tue, Dec 8, occupation energy officials said overnight drone attacks on energy infrastructure caused new supply disruptions. Local outages remained in Donetsk and Mariupol and in the Volnovakha, Volodarske, Novoazovsk, Mangush and Telmanove districts; forced temporary outages were being applied in Makiivka, Khartsyzk, Yenakiieve, Dokuchaievsk, Debaltseve and Horlivka because of infrastructure damage and a shortage of installed capacity. Donbassteploenergo said 186 boiler houses were temporarily stopped for lack of electricity in Donetsk, Makiivka, Yenakiieve, Dokuchaievsk, Debaltseve, Mariupol and the Volnovakha, Shakhtarsk, Yasynuvata, Novoazovsk and Amvrosiivka districts; no official customer count",
+      "affected": "As of 6:00 PM local Tue, Dec 8, the occupation energy ministry said crews had restored power in Torez and Ilovaisk, in the Novoazovsk and Volodarske municipal districts, and in some districts of Donetsk, but local outages remained in Donetsk. Power was partly restored to consumers in Makiivka, Khartsyzk, Yenakiieve and Debaltseve who had been cut off because of a shortage of installed capacity. The ministry said the situation remained tense, with local supply disruptions from the attacks and continued forced temporary outages because of the capacity shortage; restoration work was planned to be finished by the end of the day. Donbassteploenergo said that by the evening of Dec 8, 337 boiler houses were temporarily stopped for lack of electricity; no official customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://news-makeevka.ru/economy/2026/12/08/77838.html",
-      "updated": "11:52 PM CT, Dec 7, 2026"
+      "source": "https://dan-news.ru/obschestvo/svet-vosstanovili-v-rjade-okrugov-dnr-no-situacija-ostaetsja-naprjazhennoj/",
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 44.952,
       "lon": 34.102,
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
-      "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "As of 9:00 AM local Tue, Dec 8, 11 districts and at least five cities in Crimea remained without power under consumption limits ordered by the federal system operator; Krymenergo said outages lasted approximately 2 to 9 hours, and outages began about 6:50 AM local. Cities with outages included Simferopol, Yevpatoria, Yalta, Feodosia and Alushta. Crimea’s head said outages would continue until the end of the heating season; no official customer count",
+      "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
+      "affected": "As of the evening of Tue, Dec 8 (RIA Novosti Crimea, updated 7:52 PM local), Krymenergo said dozens of cities and villages in 13 districts remained without power under introduced restrictions, with outages lasting from three to six hours. In Simferopol, dozens of streets and the suburban settlement of Gresovsky were without power for about four hours. Longer restrictions, of at least six hours, applied in Bakhchysarai’s Old Town and about 50 villages of the Bakhchysarai district, and in Greater Yalta, including Koreiz, Gaspra, Oreanda and Gurzuf. Alushta had outages of about five hours; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261208/situatsiya-so-svetom-v-krymu-gde-otklyuchili-elektrichestvo-utrom-8-dekabrya-1161722013.html",
-      "updated": "5:55 AM CT, Dec 8, 2026"
+      "source": "https://crimea.ria.ru/20261208/chto-proiskhodit-so-svetom-v-krymu---situatsiya-na-vecher-8-dekabrya-1161748690.html",
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": -23.55,
@@ -140,23 +152,23 @@
       "place": "Greater São Paulo",
       "region": "São Paulo, Brazil",
       "cause": "Strong winds (gusts over 75 km/h) from an extratropical cyclone; tree damage to power lines, including a high-voltage line serving five substations (Enel, Defesa Civil)",
-      "affected": "Enel said about 50,000 customers remained without power in Greater São Paulo at 7:00 AM local (4:00 AM CT) Tue, Dec 8, after restoring supply to 97% of those affected; about 900,000 customers were out at the 7:00 AM local peak on Mon, Dec 7; about 1,500 crews were mobilized; the company gave no forecast for full restoration",
+      "affected": "In all of Enel’s concession area, which includes the capital and 23 other municipalities, 40,125 customers were without supply near noon Tue, Dec 8 (Enel balance at 11:57 AM local, 8:57 AM CT, via Giro); the city of São Paulo accounted for 19,059 of those interruptions. Enel said it had restored supply to 97% of customers affected by the storm; about 900,000 customers were out at the peak around 7:00 AM local Mon, Dec 7; the company gave no forecast for full restoration",
       "start": "About 4:00 AM CT, Dec 7, 2026 (peak at 7:00 AM local)",
       "etr": "",
-      "source": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/08/cerca-de-50-mil-clientes-seguem-sem-luz-na-grande-sp-um-dia-apos-temporal-diz-enel.ghtml",
-      "updated": "5:55 AM CT, Dec 8, 2026"
+      "source": "https://girosa.com.br/falta-de-luz-atinge-12-mil-clientes-regiao-oeste/",
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 45.5,
       "lon": -73.3,
-      "place": "Laurentides, Estrie, Côte-Nord and other regions",
+      "place": "Côte-Nord, Bas-Saint-Laurent, Estrie and other regions",
       "region": "Quebec, Canada",
       "cause": "Strong winds and mixed precipitation, including freezing rain and snow (Hydro-Québec)",
-      "affected": "12,461 addresses without power across 204 outages as of 6:40 AM local (5:40 AM CT) Dec 8 (Hydro-Québec data via BranchéQC); Laurentides hardest hit with 3,548 addresses, followed by Estrie (2,391) and Côte-Nord (1,413); peak of about 80,194 addresses around 1:15 PM local Dec 7",
+      "affected": "21,238 addresses without power across 220 outages as of 12:40 PM local (11:40 AM CT) Dec 8 (Hydro-Québec data via BranchéQC); Côte-Nord hardest hit with 4,786 addresses, followed by Bas-Saint-Laurent (3,799) and Estrie (3,176); peak of about 80,194 addresses around 1:15 PM local Dec 7",
       "start": "",
       "etr": "",
       "source": "https://brancheqc.ca/pannes",
-      "updated": "5:55 AM CT, Dec 8, 2026"
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 23.113,
@@ -164,11 +176,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation deficit, including fuel shortages; generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM Cuba time Dec 8 (utility reports via CiberCuba)",
-      "affected": "At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and the deficit was 1,092 MW; generation unavailable for lack of fuel exceeded 1,120 MW. Havana’s electric company reported 135 distribution circuits and 285 MW affected in the capital at 6:02 AM; no national peak-affectation forecast was confirmed for Dec 8",
+      "affected": "At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and demand was 2,091 MW, with 1,072 MW affected. Generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM. UNE estimated an affectation of 1,250 MW for midday and forecast an affectation of 1,806 MW at peak demand, with 1,024 MW available against a forecast peak demand of 2,800 MW. Havana’s electric company reported 135 distribution circuits and 285 MW affected in the capital at 6:02 AM",
       "start": "",
       "etr": "",
       "source": "https://www.cibercuba.com/apagones/2026/12/08/",
-      "updated": "5:55 AM CT, Dec 8, 2026"
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 35.689,
@@ -187,12 +199,12 @@
       "lon": 44.009,
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
-      "cause": "Nov 8 drone attack halted Khor Mor gas field, cutting about 2,500–2,800 MW of generation; Dana Gas resumed production the morning of Dec 7 (Shafaq, citing a Kurdistan Ministry of Natural Resources source)",
-      "affected": "Public supply had fallen to about 4 hours a day over the past two days amid high heating demand (Awene); Dana Gas resumed pumping 250 million standard cubic feet a day from Khor Mor at 6:30 AM local Dec 7, with pipelines expected to be replenished by noon and supply expected to improve (Shafaq); local reports estimate about 5–6 additional hours once gas reaches plants, but a return to 24-hour supply will take time (Awene); no official customer count",
+      "cause": "Nov 8 drone attack halted the Khor Mor gas field; gas production resumed Dec 7 and supplies reached power plants (Shafaq)",
+      "affected": "Households were receiving between 9 and 11 hours of public electricity daily on Tue, Dec 8, compared with about four hours the previous week, after gas supplies from Khor Mor resumed, the Kurdistan Region’s Ministry of Electricity said (Shafaq); no official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "",
-      "source": "https://www.shafaq.com/en/Economy/Dana-Gas-resumes-production-at-Khor-Mor-field",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://shafaq.com/en/Kurdistan/Household-gas-prices-fall-as-heating-oil-rises-by-66-in-KRI",
+      "updated": "12:00 PM CT, Dec 8, 2026"
     },
     {
       "lat": 19.616,
