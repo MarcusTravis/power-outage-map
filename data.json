@@ -1,5 +1,5 @@
 {
-  "as_of": "8:00 AM CT, Tuesday, December 8, 2026",
+  "as_of": "11:00 AM CT, Tuesday, December 8, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "86,957 customers out",
+      "affected": "114,635 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:00 AM CT",
+      "updated": "11:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "29,111 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "11:00 AM CT"
     },
     {
       "lat": 42.9538,
@@ -37,18 +49,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/pennsylvania",
       "updated": "2:05 AM CT"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "6,472 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/florida",
-      "updated": "8:00 AM CT"
     },
     {
       "lat": 37.1661,
