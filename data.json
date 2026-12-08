@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 PM CT, Monday, December 7, 2026",
+  "as_of": "6:20 PM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "296,754 customers out",
+      "affected": "295,662 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:55 PM CT",
+      "updated": "6:20 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -56,11 +56,11 @@
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "26,183 customers out",
+      "affected": "23,099 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/massachusetts",
-      "updated": "4:55 PM CT"
+      "updated": "6:20 PM CT"
     },
     {
       "lat": 41.6219,
