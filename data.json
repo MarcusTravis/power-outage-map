@@ -1,5 +1,5 @@
 {
-  "as_of": "4:55 PM CT, Monday, December 7, 2026",
+  "as_of": "5:55 PM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian attacks on the energy system (Ukrenergo)",
-      "affected": "Part of consumers without power as of Mon morning, Dec 7, in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv regions; round-the-clock hourly outage schedules of 1–3.5 queues for all consumer categories (roughly 4–14 hours without power) plus industry capacity limits; no official nationwide customer count",
+      "affected": "Ukrenergo says round-the-clock planned outages apply in most regions on Tue, Dec 8: capacity-limitation schedules for industry and hourly outage schedules of 0.5–3.5 queues for all consumer categories; part of consumers were without power as of Mon morning, Dec 7, in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv regions after strikes; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://alerts.energy/news/2026/12/07/planovi-vidkliuchennia-elektroenerhii-8-hrudnia",
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions",
-      "affected": "Round-the-clock stabilization outages for CEK customers in Dnipro on Dec 7; latest official CEK update applies queues from 2:30 PM–midnight local (some queues off 3.5–7 hours in that window); no official customer count",
+      "affected": "CEK says hourly outage schedules apply to its customers around the clock on Dec 8 (00:00–24:00 local) on Ukrenergo’s orders, with each queue cut in several windows during the day; the schedule may change during the day; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
       "source": "https://cek.dp.ua/index.php/cpojivaham/vidkliuchennia",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": 49.993,
@@ -104,23 +104,23 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage and voltage drop in the high-voltage network (Ukrenergo)",
-      "affected": "Emergency outages being applied across the region on Dec 7, with restrictions through end of day; no official customer count",
+      "affected": "Kharkivoblenergo’s hourly outage schedule for Dec 8 cuts queues for about 6–13 hours over the day, depending on queue; emergency outages were applied across the region on Dec 7 after equipment damage and a voltage drop; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://alerts.energy/news/2026/12/07/obstrily-ta-obmezhennia-elektropostachannia",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://alerts.energy/news/2026/12/07/grafik-kharkivska-oblast-kharkivskaoblastoblenergo-2026-12-08",
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": 47.1,
       "lon": 37.55,
       "place": "Donetsk, Mariupol, Makiivka and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
-      "cause": "Generation capacity deficit; forced temporary outages and local failures (occupation energy ministry, morning of Dec 7)",
-      "affected": "Forced temporary outages in Donetsk and Ilovaisk due to a capacity shortfall; local supply disruptions remaining as of Mon morning in Budennovsky district of Donetsk, parts of Makiivka and Mariupol, Shakhtarsk and Yenakiieve; planned repair outages in parts of Makiivka, Khartsyzk, Yenakiieve and Debaltseve were expected to finish during the day; part of Mariupol’s old city and right bank still out after Dec 6 cable breaks, with no restoration time given; no official customer count",
+      "cause": "Generation capacity deficit; forced temporary outages and local failures (occupation energy ministry)",
+      "affected": "As of the evening of Dec 7, 150 Donbassteploenergo boiler houses were temporarily stopped for lack of electricity in Donetsk, Makiivka, Yenakiieve, Torez, Mariupol and the Volnovakha, Shakhtarsk, Yasynuvata and Amvrosiivka districts; Donetsk’s administration said transformer substations in part of the Petrovsky district were de-energized by a network overload, with restoration underway (21:09 local); street lighting and advertising structures are to be switched off nightly 23:00–05:00 until the situation stabilizes; no official customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://newsmariupol.ru/economy/2026/12/07/50797.html",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://dnrnews.ru/society/2026/12/07/1567576.html",
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": 44.952,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "As of 9:00 AM local Dec 7, about 200 localities (6 cities and 10 districts) without power (RIA Novosti Crimea); Sevastopol was placed on a “2 on, 6 off” rotating schedule from 10:00 AM–6:00 PM local after the dispatcher raised the city’s power limit, with remaining queues partially disconnected (Sevastopolenergo); earlier Monday morning Sevastopolenergo said outages could last 4–8 hours; no official customer count",
+      "affected": "On the evening of Mon, Dec 7, Krymenergo said consumption limits were in effect in Crimean cities and villages, with outages of up to about 12 hours in some areas such as parts of Greater Yalta; cuts of about 3–9 hours were listed in the Dzhankoi, Alushta, Yevpatoria, Saky, Bakhchysarai, Krasnohvardiiske, Simferopol and other areas; Crimea’s head said Dec 7 that outages would continue until the end of the heating season; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261207/sevastopolyu-uvelichili-limit-moschnosti---vveden-grafik-2-cherez-6-chasov-1161691397.html",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://crimea.ria.ru/20261207/chto-proiskhodit-so-svetom-v-krymu---situatsiya-na-vecher-7-dekabrya-1161711891.html",
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": -23.55,
@@ -140,12 +140,35 @@
       "place": "Greater São Paulo",
       "region": "São Paulo, Brazil",
       "cause": "Strong winds (gusts over 75 km/h) from an extratropical cyclone; tree damage to power lines, including a high-voltage line serving five substations (Enel, Defesa Civil)",
-      "affected": "About 470,000 Enel São Paulo customers still out as of 2:00 PM local (11:00 AM CT) Dec 7 (Aneel outage platform, via Reuters); peak of 888,000 customers at 7:00 AM local (Enel); no full restoration time given; more than 1,250 crews mobilized",
+      "affected": "Enel said it had restored power to about 90% of the roughly 900,000 customers affected at the 7:00 AM local peak, indicating about 90,000 properties still without power in its São Paulo concession area (evening balance published 8:01 PM local / 5:01 PM CT Dec 7); more than 1,400 crews mobilized; no full restoration time given",
       "start": "About 4:00 AM CT, Dec 7, 2026 (peak at 7:00 AM local)",
       "etr": "",
-      "source": "https://economia.uol.com.br/noticias/reuters/2026/12/07/ventania-interrompe-energia-para-470-mil-consumidores-na-regiao-metropolitana-de-sp.htm",
-      "updated": "12:00 PM CT, Dec 7, 2026",
-      "source_label": "Reuters"
+      "source": "https://www.abcdoabc.com.br/enel-restabelece-90-energia-eletrica-sao-paulo/",
+      "updated": "5:55 PM CT, Dec 7, 2026"
+    },
+    {
+      "lat": 45.5,
+      "lon": -73.3,
+      "place": "Montérégie, Laurentides, Estrie and other regions",
+      "region": "Quebec, Canada",
+      "cause": "Strong winds and mixed precipitation, including freezing rain and snow (Hydro-Québec)",
+      "affected": "56,010 addresses without power across 326 outages as of 6:40 PM local (5:40 PM CT) Dec 7 (Hydro-Québec data via BranchéQC); Montérégie hardest hit with 11,987 addresses, followed by Laurentides (11,137) and Estrie (10,289); peak of about 80,194 addresses around 1:15 PM local",
+      "start": "",
+      "etr": "",
+      "source": "https://brancheqc.ca/pannes",
+      "updated": "5:55 PM CT, Dec 7, 2026"
+    },
+    {
+      "lat": 44.9,
+      "lon": -79.4,
+      "place": "Muskoka, Simcoe, Grey and other areas",
+      "region": "Ontario, Canada",
+      "cause": "Strong winds overnight and through the day; tree branches on power lines (Hydro One)",
+      "affected": "About 17,578 Hydro One customers out as of 6:40 PM Eastern (5:40 PM CT) Dec 7 (PowerOutage.com tracker of Hydro One); largest county counts in Muskoka, Cochrane, Timiskaming, Simcoe and Hastings",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.com/ca/utility/1391",
+      "updated": "5:55 PM CT, Dec 7, 2026"
     },
     {
       "lat": 23.113,
