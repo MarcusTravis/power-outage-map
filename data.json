@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 AM CT, Tuesday, December 8, 2026",
+  "as_of": "5:55 AM CT, Tuesday, December 8, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian attacks on the energy system (Ukrenergo)",
-      "affected": "Ukrenergo says round-the-clock planned outages apply in most regions on Tue, Dec 8: capacity-limitation schedules for industry and hourly outage schedules of 0.5–3.5 queues for all consumer categories; part of consumers were without power as of Mon morning, Dec 7, in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv regions after strikes; no official nationwide customer count",
+      "affected": "As of the morning of Tue, Dec 8, Ukrenergo said part of consumers were without power after shelling in the Vinnytsia, Dnipropetrovsk, Donetsk, Zaporizhzhia, Kharkiv, Chernihiv and Sumy regions. Emergency outages were being applied in Kharkiv city and the Kharkiv region because of equipment damage and a voltage drop in the high-voltage network. In part of the regions, restrictions were to remain in force until the end of the day: capacity-limitation schedules for industry and hourly outage schedules of 0.5–3.5 queues for all consumer categories; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://alerts.energy/news/2026/12/07/planovi-vidkliuchennia-elektroenerhii-8-hrudnia",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://alerts.energy/news/2026/12/08/avariini-vidkliuchennia-ta-obmezhennia-elektropostachannia",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Consequences of massive Russian attacks on energy facilities; Ukrenergo consumption restrictions",
-      "affected": "CEK says hourly outage schedules apply to its customers around the clock on Dec 8 (00:00–24:00 local) on Ukrenergo’s orders, with each queue cut in several windows during the day; the schedule may change during the day; no official customer count",
+      "affected": "On the morning of Tue, Dec 8, CEK updated hourly outage schedules for its customers for 08:00–24:00 local on Ukrenergo’s orders, with each queue cut in several windows during that period; CEK said the schedule may change during the day; no official customer count",
       "start": "Dec 4, 2026 (emergency blackouts in effect since Dec 1)",
       "etr": "",
-      "source": "https://cek.dp.ua/index.php/cpojivaham/vidkliuchennia",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://region.dp.ua/hrafik-tsek-dnipro-8-hrudnia/",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 49.993,
@@ -104,11 +104,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage and voltage drop in the high-voltage network (Ukrenergo)",
-      "affected": "Kharkivoblenergo’s hourly outage schedule for Dec 8 cuts queues for about 6–13 hours over the day, depending on queue; emergency outages were applied across the region on Dec 7 after equipment damage and a voltage drop; no official customer count",
+      "affected": "As of the morning of Tue, Dec 8, Ukrenergo said emergency outages were being applied in Kharkiv city and the Kharkiv region because of damage to energy equipment and a voltage drop in the high-voltage network; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://alerts.energy/news/2026/12/07/grafik-kharkivska-oblast-kharkivskaoblastoblenergo-2026-12-08",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://alerts.energy/news/2026/12/08/avariini-vidkliuchennia-ta-obmezhennia-elektropostachannia",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 47.1,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "On the morning of Tue, Dec 8, Krymenergo said consumption limits ordered by the federal system operator were in effect in Crimea, with outages lasting approximately 3 to 9 hours; Crimea’s head said Dec 7 that outages would continue until the end of the heating season; no official customer count",
+      "affected": "As of 9:00 AM local Tue, Dec 8, 11 districts and at least five cities in Crimea remained without power under consumption limits ordered by the federal system operator; Krymenergo said outages lasted approximately 2 to 9 hours, and outages began about 6:50 AM local. Cities with outages included Simferopol, Yevpatoria, Yalta, Feodosia and Alushta. Crimea’s head said outages would continue until the end of the heating season; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://gazetacrimea.ru/news/otklyucheniya-do-9-chasov-situatsiya-so-svetom-v-krymu-na-8-dekabrya-/",
-      "updated": "11:52 PM CT, Dec 7, 2026"
+      "source": "https://crimea.ria.ru/20261208/situatsiya-so-svetom-v-krymu-gde-otklyuchili-elektrichestvo-utrom-8-dekabrya-1161722013.html",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": -23.55,
@@ -140,35 +140,35 @@
       "place": "Greater São Paulo",
       "region": "São Paulo, Brazil",
       "cause": "Strong winds (gusts over 75 km/h) from an extratropical cyclone; tree damage to power lines, including a high-voltage line serving five substations (Enel, Defesa Civil)",
-      "affected": "Enel said it had restored power to about 90% of the roughly 900,000 customers affected at the 7:00 AM local peak, indicating about 90,000 properties still without power in its São Paulo concession area (evening balance published 8:01 PM local / 5:01 PM CT Dec 7); more than 1,400 crews mobilized; no full restoration time given",
+      "affected": "Enel said about 50,000 customers remained without power in Greater São Paulo at 7:00 AM local (4:00 AM CT) Tue, Dec 8, after restoring supply to 97% of those affected; about 900,000 customers were out at the 7:00 AM local peak on Mon, Dec 7; about 1,500 crews were mobilized; the company gave no forecast for full restoration",
       "start": "About 4:00 AM CT, Dec 7, 2026 (peak at 7:00 AM local)",
       "etr": "",
-      "source": "https://www.abcdoabc.com.br/enel-restabelece-90-energia-eletrica-sao-paulo/",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/08/cerca-de-50-mil-clientes-seguem-sem-luz-na-grande-sp-um-dia-apos-temporal-diz-enel.ghtml",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 45.5,
       "lon": -73.3,
-      "place": "Laurentides, Estrie, Montérégie and other regions",
+      "place": "Laurentides, Estrie, Côte-Nord and other regions",
       "region": "Quebec, Canada",
       "cause": "Strong winds and mixed precipitation, including freezing rain and snow (Hydro-Québec)",
-      "affected": "45,327 addresses without power across 285 outages as of 12:40 AM local (11:40 PM CT) Dec 8 (Hydro-Québec data via BranchéQC); Laurentides hardest hit with 14,220 addresses, followed by Estrie (9,823) and Montérégie (5,195); peak of about 80,194 addresses around 1:15 PM local Dec 7",
+      "affected": "12,461 addresses without power across 204 outages as of 6:40 AM local (5:40 AM CT) Dec 8 (Hydro-Québec data via BranchéQC); Laurentides hardest hit with 3,548 addresses, followed by Estrie (2,391) and Côte-Nord (1,413); peak of about 80,194 addresses around 1:15 PM local Dec 7",
       "start": "",
       "etr": "",
       "source": "https://brancheqc.ca/pannes",
-      "updated": "11:52 PM CT, Dec 7, 2026"
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 23.113,
       "lon": -82.367,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation deficit: breakdowns (Mariel 8, Santa Cruz 1 and 3, Felton 2, Renté 6), maintenance (Nuevitas 5 and 6, Renté 5) and 433 MW thermal limitations (UNE)",
-      "affected": "UNE forecasts 1,825 MW affected at Monday peak (1,055 MW available vs 2,750 MW demand); 1,158 MW affected at 6:00 AM Cuba time Dec 7; midday affectation forecast 1,250 MW; Sunday’s max affectation was 1,666 MW at 6:30 PM",
+      "cause": "Generation deficit, including fuel shortages; generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM Cuba time Dec 8 (utility reports via CiberCuba)",
+      "affected": "At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and the deficit was 1,092 MW; generation unavailable for lack of fuel exceeded 1,120 MW. Havana’s electric company reported 135 distribution circuits and 285 MW affected in the capital at 6:02 AM; no national peak-affectation forecast was confirmed for Dec 8",
       "start": "",
       "etr": "",
-      "source": "https://www.cibercuba.com/apagones/sen/partes/2026/12/07/",
-      "updated": "12:00 PM CT, Dec 7, 2026"
+      "source": "https://www.cibercuba.com/apagones/2026/12/08/",
+      "updated": "5:55 AM CT, Dec 8, 2026"
     },
     {
       "lat": 35.689,
