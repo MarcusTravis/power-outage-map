@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Monday, December 7, 2026",
+  "as_of": "11:52 PM CT, Monday, December 7, 2026",
   "outages": [
     {
       "lat": null,
@@ -115,12 +115,12 @@
       "lon": 37.55,
       "place": "Donetsk, Mariupol, Makiivka and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
-      "cause": "Generation capacity deficit; forced temporary outages and local failures (occupation energy ministry)",
-      "affected": "As of the evening of Dec 7, 150 Donbassteploenergo boiler houses were temporarily stopped for lack of electricity in Donetsk, Makiivka, Yenakiieve, Torez, Mariupol and the Volnovakha, Shakhtarsk, Yasynuvata and Amvrosiivka districts; Donetsk’s administration said transformer substations in part of the Petrovsky district were de-energized by a network overload, with restoration underway (21:09 local); street lighting and advertising structures are to be switched off nightly 23:00–05:00 until the situation stabilizes; no official customer count",
+      "cause": "Overnight drone attacks on energy infrastructure; damage and shortage of installed capacity; forced temporary outages (occupation energy ministry)",
+      "affected": "As of the morning of Tue, Dec 8, occupation energy officials said overnight drone attacks on energy infrastructure caused new supply disruptions. Local outages remained in Donetsk and Mariupol and in the Volnovakha, Volodarske, Novoazovsk, Mangush and Telmanove districts; forced temporary outages were being applied in Makiivka, Khartsyzk, Yenakiieve, Dokuchaievsk, Debaltseve and Horlivka because of infrastructure damage and a shortage of installed capacity. Donbassteploenergo said 186 boiler houses were temporarily stopped for lack of electricity in Donetsk, Makiivka, Yenakiieve, Dokuchaievsk, Debaltseve, Mariupol and the Volnovakha, Shakhtarsk, Yasynuvata, Novoazovsk and Amvrosiivka districts; no official customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://dnrnews.ru/society/2026/12/07/1567576.html",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://news-makeevka.ru/economy/2026/12/08/77838.html",
+      "updated": "11:52 PM CT, Dec 7, 2026"
     },
     {
       "lat": 44.952,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, Sevastopolenergo, per Russian media)",
-      "affected": "On the evening of Mon, Dec 7, Krymenergo said consumption limits were in effect in Crimean cities and villages, with outages of up to about 12 hours in some areas such as parts of Greater Yalta; cuts of about 3–9 hours were listed in the Dzhankoi, Alushta, Yevpatoria, Saky, Bakhchysarai, Krasnohvardiiske, Simferopol and other areas; Crimea’s head said Dec 7 that outages would continue until the end of the heating season; no official customer count",
+      "affected": "On the morning of Tue, Dec 8, Krymenergo said consumption limits ordered by the federal system operator were in effect in Crimea, with outages lasting approximately 3 to 9 hours; Crimea’s head said Dec 7 that outages would continue until the end of the heating season; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261207/chto-proiskhodit-so-svetom-v-krymu---situatsiya-na-vecher-7-dekabrya-1161711891.html",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "source": "https://gazetacrimea.ru/news/otklyucheniya-do-9-chasov-situatsiya-so-svetom-v-krymu-na-8-dekabrya-/",
+      "updated": "11:52 PM CT, Dec 7, 2026"
     },
     {
       "lat": -23.55,
@@ -149,26 +149,14 @@
     {
       "lat": 45.5,
       "lon": -73.3,
-      "place": "Montérégie, Laurentides, Estrie and other regions",
+      "place": "Laurentides, Estrie, Montérégie and other regions",
       "region": "Quebec, Canada",
       "cause": "Strong winds and mixed precipitation, including freezing rain and snow (Hydro-Québec)",
-      "affected": "56,010 addresses without power across 326 outages as of 6:40 PM local (5:40 PM CT) Dec 7 (Hydro-Québec data via BranchéQC); Montérégie hardest hit with 11,987 addresses, followed by Laurentides (11,137) and Estrie (10,289); peak of about 80,194 addresses around 1:15 PM local",
+      "affected": "45,327 addresses without power across 285 outages as of 12:40 AM local (11:40 PM CT) Dec 8 (Hydro-Québec data via BranchéQC); Laurentides hardest hit with 14,220 addresses, followed by Estrie (9,823) and Montérégie (5,195); peak of about 80,194 addresses around 1:15 PM local Dec 7",
       "start": "",
       "etr": "",
       "source": "https://brancheqc.ca/pannes",
-      "updated": "5:55 PM CT, Dec 7, 2026"
-    },
-    {
-      "lat": 44.9,
-      "lon": -79.4,
-      "place": "Muskoka, Simcoe, Grey and other areas",
-      "region": "Ontario, Canada",
-      "cause": "Strong winds overnight and through the day; tree branches on power lines (Hydro One)",
-      "affected": "About 17,578 Hydro One customers out as of 6:40 PM Eastern (5:40 PM CT) Dec 7 (PowerOutage.com tracker of Hydro One); largest county counts in Muskoka, Cochrane, Timiskaming, Simcoe and Hastings",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.com/ca/utility/1391",
-      "updated": "5:55 PM CT, Dec 7, 2026"
+      "updated": "11:52 PM CT, Dec 7, 2026"
     },
     {
       "lat": 23.113,
