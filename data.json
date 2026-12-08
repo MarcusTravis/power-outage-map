@@ -1,5 +1,5 @@
 {
-  "as_of": "6:45 AM CT, Tuesday, December 8, 2026",
+  "as_of": "8:00 AM CT, Tuesday, December 8, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "78,912 customers out",
+      "affected": "86,957 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:45 AM CT",
+      "updated": "8:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,6 +39,18 @@
       "updated": "2:05 AM CT"
     },
     {
+      "lat": 28.6305,
+      "lon": -82.4497,
+      "place": "Florida",
+      "region": "United States",
+      "cause": "",
+      "affected": "6,472 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/florida",
+      "updated": "8:00 AM CT"
+    },
+    {
       "lat": 37.1661,
       "lon": -119.4494,
       "place": "California",
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/maine",
-      "updated": "2:05 AM CT"
-    },
-    {
-      "lat": 18.338,
-      "lon": -64.894,
-      "place": "U.S. Virgin Islands",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,695 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:05 AM CT"
     },
     {
