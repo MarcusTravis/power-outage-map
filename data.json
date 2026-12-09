@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Tuesday, December 8, 2026",
+  "as_of": "11:56 PM CT, Tuesday, December 8, 2026",
   "outages": [
     {
       "lat": null,
@@ -104,11 +104,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Russian attack on a DTEK energy facility; emergency outages ordered by Ukrenergo (DTEK)",
-      "affected": "As of 8:56 PM local Tue, Dec 8, DTEK said emergency outages ordered by Ukrenergo were in effect in the city of Dnipro and in the Dnipro and Samar districts, and that hourly outage schedules were not being applied there. Later that evening, Ukrenergo said gradual restoration of electricity supply was ongoing in the Dnipropetrovsk region. The city’s metro and some electric-transport routes had partly resumed, with trolleybus routes 17 and 20 still suspended; no official customer count",
+      "affected": "As of the morning of Wed, Dec 9 (Ukrinform, 7:27 AM local), Ukrenergo said gradual restoration of electricity supply was ongoing in the Dnipropetrovsk region, and that energy workers were continuing to deal with the consequences of attacks there. As of the evening of Tue, Dec 8, emergency outages were in effect for DTEK customers in the city of Dnipro and in the Dnipro and Samar districts, and hourly outage schedules were not being applied there. Reports on the Dec 9 hourly schedules said those emergency outages the previous evening meant the actual schedule could differ; no official customer count",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://news.novyny.live/dtek-u-dnipri-ne-pratsiuiut-grafiki-diiut-ekstreni-vidkliuchennia-358551.html",
-      "updated": "5:55 PM CT, Dec 8, 2026"
+      "source": "https://www.ukrinform.ua/rubric-economy/4193148-grafiki-vidklucen-svitla-u-seredu-diatimut-u-bilsosti-oblastej.html",
+      "updated": "11:56 PM CT, Dec 8, 2026"
     },
     {
       "lat": 49.993,
@@ -116,11 +116,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage and voltage drop in the high-voltage network (Ukrenergo)",
-      "affected": "As of 1:00 PM local Tue, Dec 8, Ukrenergo said emergency power outages were in effect in the Sumy, Poltava and Kharkiv regions after an attack on energy infrastructure, and that hourly outage schedules were not in effect in those regions. Poltava’s distribution operator later said emergency outages across the Poltava region were cancelled at 5:04 PM local. No cancellation was reported for Kharkiv city and the Kharkiv region; no official customer count",
+      "affected": "Kharkivoblenenergo said hourly power-outage schedules would be in effect in the Kharkiv region on Wed, Dec 9, from 00:00 to 24:00, and that capacity-limitation schedules would apply to industrial consumers and businesses (Suspilne, Dec 8, 9:51 PM local). Earlier, as of 1:00 PM local Tue, Dec 8, Ukrenergo said emergency power outages were in effect in the Sumy, Poltava and Kharkiv regions after an attack on energy infrastructure. Poltava’s distribution operator later said emergency outages across the Poltava region were cancelled at 5:04 PM local. No cancellation was reported for Kharkiv city and the Kharkiv region; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://www.ukrinform.ua/rubric-regions/4192980-u-troh-oblastah-avarijni-vidklucenna-svitla.html",
-      "updated": "5:55 PM CT, Dec 8, 2026"
+      "source": "https://suspilne.media/kharkiv/1423805-na-harkivsini-9-diatimut-pogodinni-vidklucenna-svitla-grafik/",
+      "updated": "11:56 PM CT, Dec 8, 2026"
     },
     {
       "lat": 47.1,
@@ -140,11 +140,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "As of the evening of Tue, Dec 8 (RIA Novosti Crimea, updated 7:52 PM local), Krymenergo said dozens of cities and villages in 13 districts remained without power under introduced restrictions, with outages lasting from three to six hours. In Simferopol, dozens of streets and the suburban settlement of Gresovsky were without power for about four hours. Longer restrictions, of at least six hours, applied in Bakhchysarai’s Old Town and about 50 villages of the Bakhchysarai district, and in Greater Yalta, including Koreiz, Gaspra, Oreanda and Gurzuf. Alushta had outages of about five hours; no official customer count",
+      "affected": "On Wed, Dec 9, Krymenergo said consumption restrictions had been introduced in Crimea by order of the federal system operator, and that outages would last approximately three to nine hours (Krymskaya Gazeta, 7:45 AM local). The head of Crimea, Sergei Aksyonov, had said outage schedules would remain in effect until the end of the heating season. On the evening of Tue, Dec 8, Krymenergo said dozens of cities and villages in 13 districts remained without power under the restrictions; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea.ria.ru/20261208/chto-proiskhodit-so-svetom-v-krymu---situatsiya-na-vecher-8-dekabrya-1161748690.html",
-      "updated": "12:00 PM CT, Dec 8, 2026"
+      "source": "https://gazetacrimea.ru/news/otklyucheniya-do-9-chasov-situatsiya-so-svetom-v-krymu-na-9-dekabrya-/",
+      "updated": "11:56 PM CT, Dec 8, 2026"
     },
     {
       "lat": -23.55,
@@ -164,11 +164,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation deficit, including fuel shortages; generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM Cuba time Dec 8 (utility reports via CiberCuba)",
-      "affected": "At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and demand was 2,091 MW, with 1,072 MW affected. Generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM. UNE estimated an affectation of 1,250 MW for midday and forecast an affectation of 1,806 MW at peak demand, with 1,024 MW available against a forecast peak demand of 2,800 MW. Havana’s electric company said that at 3:48 PM Cuba time (2:48 PM CT) 95 distribution circuits and 223 MW were affected in the province by the generation deficit",
+      "affected": "No national SEN balance for Wed, Dec 9 had been published. At 12:00 AM Cuba time (11:00 PM CT) Wed, Dec 9, Havana’s electric company reported 374 MW and 157 distribution circuits affected by the generation deficit. Camagüey’s provincial electric company said 60 MW remained affected by a generation-capacity deficit. At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and demand was 2,091 MW, with 1,072 MW affected. Generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM. UNE estimated an affectation of 1,250 MW for midday and forecast an affectation of 1,806 MW at peak demand, with 1,024 MW available against a forecast peak demand of 2,800 MW.",
       "start": "",
       "etr": "",
-      "source": "https://www.cibercuba.com/apagones/2026/12/08/",
-      "updated": "5:55 PM CT, Dec 8, 2026"
+      "source": "https://www.cibercuba.com/apagones/2026/12/09/",
+      "updated": "11:56 PM CT, Dec 8, 2026"
     },
     {
       "lat": 35.689,
@@ -193,6 +193,18 @@
       "etr": "",
       "source": "https://shafaq.com/en/Kurdistan/Household-gas-prices-fall-as-heating-oil-rises-by-66-in-KRI",
       "updated": "12:00 PM CT, Dec 8, 2026"
+    },
+    {
+      "lat": 10.067,
+      "lon": -69.347,
+      "place": "Lara, Zulia, the Andes and other states",
+      "region": "Venezuela",
+      "cause": "Unscheduled rationing and load management; transmission and distribution faults (regional reports and citizen monitors, via Aporrea)",
+      "affected": "As of Tue, Dec 8, Aporrea reported prolonged outages without an official schedule, voltage fluctuations and neighborhood protests across more than a dozen states. In Trujillo, including Boconó and Valera, residents reported daily blocks of eight to 12 hours without electricity. In Zulia, rotating load-management blocks of three to four hours a day persisted on circuits in Maracaibo, San Francisco, La Cañada de Urdaneta and Jesús Enrique Lossada. Activos por la Luz counted 765 accumulated hours without electricity and 151 interruptions in Greater Barquisimeto during the first week of December. Unannounced cuts of six to eight hours were reported in northern Anzoátegui, and rationing of up to eight hours in Cumaná and parts of Carúpano; no official customer count",
+      "start": "",
+      "etr": "",
+      "source": "https://www.aporrea.org/ddhh/n427183.html",
+      "updated": "11:56 PM CT, Dec 8, 2026"
     },
     {
       "lat": 19.616,
