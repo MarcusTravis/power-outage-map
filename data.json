@@ -1,5 +1,5 @@
 {
-  "as_of": "4:35 PM CT, Wednesday, December 9, 2026",
+  "as_of": "5:51 PM CT, Wednesday, December 9, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian attacks on the energy system (Ukrenergo)",
-      "affected": "Ukrenergo said that, as of the morning of Wed, Dec 9, some consumers remained without electricity in the Dnipropetrovsk, Donetsk, Zaporizhzhia, Rivne, Sumy, Kharkiv and Chernivtsi regions following Russian attacks on energy infrastructure, and that emergency power outages were in effect as of 10:10 local in the Dnipropetrovsk, Kharkiv, Sumy and Poltava regions because of damage to energy equipment (Ukrinform, 12:01 local). Planned hourly outage schedules of 0.5–3.5 queues were in effect around the clock in most regions on Dec 9, with capacity-limitation schedules for industry. Separately, the Energy Ministry said nearly 40 settlements in the Kyiv, Ternopil, Zhytomyr and Lviv regions were left without electricity because of adverse weather; no official nationwide customer count",
+      "affected": "On the evening of Wed, Dec 9, Ukrenergo said planned round-the-clock outages would apply in most regions of Ukraine on Thu, Dec 10: hourly outage schedules of 0.5 to 3.5 queues for all categories of consumers, and capacity-limitation schedules for industry. It said emergency power outages were still in effect in the Kharkiv region as of that evening because of the consequences of Russian attacks on the energy system (RBC-Ukraine, 8:26 PM local). Earlier, as of the morning of Wed, Dec 9, Ukrenergo said some consumers remained without electricity in the Dnipropetrovsk, Donetsk, Zaporizhzhia, Rivne, Sumy, Kharkiv and Chernivtsi regions following Russian attacks, and that emergency power outages were in effect as of 10:10 local in the Dnipropetrovsk, Kharkiv, Sumy and Poltava regions. Separately, the Energy Ministry said nearly 40 settlements in the Kyiv, Ternopil, Zhytomyr and Lviv regions were left without electricity because of adverse weather; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.ukrinform.net/rubric-economy/4193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html",
-      "updated": "4:01 AM CT, Dec 9, 2026"
+      "source": "https://www.rbc.ua/rus/news/ukrenergo-gotue-zhorstki-grafiki-k-vimikatimut-1796839562.html",
+      "updated": "5:51 PM CT, Dec 9, 2026"
     },
     {
       "lat": 48.45,
@@ -104,11 +104,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "As of 10:10 local Wed, Dec 9, Ukrenergo said emergency power outages were in effect in the Kharkiv region, along with the Dnipropetrovsk, Sumy and Poltava regions, because of damage to energy equipment (Ukrinform, 12:01 local). Two energy workers were injured in a Russian attack on an energy facility in the Kharkiv region on Dec 8; no official customer count",
+      "affected": "As of the evening of Wed, Dec 9, Ukrenergo said emergency power outages continued in the Kharkiv region because of the consequences of Russian attacks on the energy system, and that planned round-the-clock hourly outage schedules of 0.5 to 3.5 queues would apply in most regions on Thu, Dec 10 (RBC-Ukraine, 8:26 PM local). Earlier, as of 10:10 local Wed, Dec 9, Ukrenergo said emergency power outages were in effect in the Kharkiv region, along with the Dnipropetrovsk, Sumy and Poltava regions, because of damage to energy equipment. Two energy workers were injured in a Russian attack on an energy facility in the Kharkiv region on Dec 8; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://www.ukrinform.net/rubric-economy/4193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html",
-      "updated": "4:01 AM CT, Dec 9, 2026"
+      "source": "https://www.rbc.ua/rus/news/ukrenergo-gotue-zhorstki-grafiki-k-vimikatimut-1796839562.html",
+      "updated": "5:51 PM CT, Dec 9, 2026"
     },
     {
       "lat": 47.1,
@@ -152,11 +152,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "The Associated Press reported that about 80% of greater Asunción, including hospitals and schools, was still without electricity on the morning of Wed, Dec 9, along with about a quarter of customers elsewhere in the country, according to the state power company ANDE. ANDE President Félix Sosa said 80% of customers in Asunción and the metropolitan area lost supply during the wind gusts overnight, and that in the interior the share was about 20%. ABC Color said a quick calculation put the Asunción and metropolitan figure at around 700,000 users, based on Sosa’s statement that half of ANDE’s 1.7 million national customers are concentrated in that area. In Alto Paraná and Canindeyú, a regional ANDE distribution official said the storm left 30,000 users without power, and that service had been restored to 60% of those affected by the morning of Dec 9 (La Nación). On the afternoon of Wed, Dec 9, ANDE said it still had its red-code contingency activated and was deploying crews to restore supply; no official count of customers still without power",
+      "affected": "In an afternoon update on Wed, Dec 9, ANDE President Félix Sosa said restoration was advancing at two speeds: power had returned to 60% of the affected supplies in the interior, but to only about 20% in Asunción and the metropolitan area (ABC Color, 3:33 PM local; La Nación, 7:11 PM local). Sosa said the storm had cut supply to 80% of customers in Asunción and the metropolitan area and to about 20% in the interior. ABC Color said a quick calculation put the Asunción and metropolitan figure at around 700,000 users, based on Sosa’s statement that half of ANDE’s 1.7 million national customers are concentrated in that area. ANDE’s goal for Wednesday was to restore 90% of service in the interior and 50% in Asunción and the metropolitan area, and to reach 90% restoration on Thursday. Late Wednesday evening, ANDE said on X that technicians were still working to restore supply in affected areas; no official count of customers still without power",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "ANDE preliminary estimate: restore 90% of electric service within the next 2 days",
-      "source": "https://wtop.com/world/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
-      "updated": "11:53 AM CT, Dec 9, 2026"
+      "etr": "ANDE goal: restore 90% of service in the interior and 50% in Asunción and the metropolitan area on Wed, Dec 9, and reach 90% on Thu, Dec 10",
+      "source": "https://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais/",
+      "updated": "5:51 PM CT, Dec 9, 2026"
     },
     {
       "lat": 23.113,
