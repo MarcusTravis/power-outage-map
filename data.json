@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 AM CT, Wednesday, December 9, 2026",
+  "as_of": "11:53 AM CT, Wednesday, December 9, 2026",
   "outages": [
     {
       "lat": null,
@@ -91,12 +91,12 @@
       "lon": 35.04,
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Russian attack on a DTEK energy facility; emergency outages ordered by Ukrenergo (DTEK)",
-      "affected": "As of 10:10 local Wed, Dec 9, Ukrenergo said emergency power outages were in effect in the Dnipropetrovsk region, along with the Kharkiv, Sumy and Poltava regions, because of damage to energy equipment, and that some consumers in the Dnipropetrovsk region remained without electricity following Russian attacks (Ukrinform, 12:01 local); no official customer count",
+      "cause": "Emergency outages ordered by Ukrenergo after damage from Russian attacks on energy infrastructure (DTEK)",
+      "affected": "On Wed, Dec 9, DTEK said that, on an operational order from Ukrenergo, emergency power outages were urgently introduced in the Dnipropetrovsk region (reported at 18:09 local). Usual hourly outage schedules were fully cancelled, and residents of Dnipro, Marhanets and Nikopol were left without electricity. DTEK said the restrictions were being applied operationally to preserve the stability of the power system. Earlier that day, Ukrenergo said emergency power outages were in effect as of 10:10 local in the Dnipropetrovsk, Kharkiv, Sumy and Poltava regions because of damage to energy equipment; no official customer count",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://www.ukrinform.net/rubric-economy/4193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html",
-      "updated": "4:01 AM CT, Dec 9, 2026"
+      "source": "https://my.ua/uk/news/cluster/2026-12-09-ukrenergo-skasuvalo-grafiki-v-odnomu-z-regioniv-situatsiia-zi-svitlom-zalishaietsia-skladnoiu",
+      "updated": "11:53 AM CT, Dec 9, 2026"
     },
     {
       "lat": 49.993,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "On the morning of Wed, Dec 9, RIA Novosti Crimea reported that more than 10 districts and seven cities in Crimea were partially without power after Krymenergo said consumption restrictions had been introduced by order of the federal system operator. The duration of the outages was approximately three to nine hours. Outages of several hours were reported in parts of Simferopol, the Simferopol district, Bakhchysarai, Feodosia, Alushta, Yevpatoria, Sudak, Dzhankoi, Krasnoperekopsk, Yalta, Koktebel and other places. The head of Crimea, Sergei Aksyonov, had said outage schedules would remain in effect until the end of the heating season; no official customer count",
+      "affected": "As of the evening of Wed, Dec 9, RIA Novosti Crimea reported that at least 13 districts in Crimea remained without power under consumption restrictions. Power was cut in 29 settlements in the Dzhankoi district, 26 villages in the Nyzhnohirskyi district, 22 settlements in the Bakhchysarai district, 14 in the Krasnoperekopsk district and 15 in the Chornomorske district, and outages remained in settlements in the Simferopol, Bilohirsk, Kirovskyi, Sovietskyi, Krasnohvardiiske, Pervomaisk, Saky and Rozdolne districts. More than 120 streets and lanes in Simferopol and more than 100 in Dzhankoi were without power, along with six streets in Krasnoperekopsk, and parts of Yevpatoria, Bakhchysarai, Alushta, Gurzuf, Massandra, Yalta and Vynohradne. Krymenergo said the approximate duration of the outages was three to six hours. In Kerch, electricity was being supplied on a schedule of three hours on and three hours off. The head of Crimea, Sergei Aksyonov, had said outage schedules would remain in effect until the end of the heating season; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea-news.com/society/2026/12/09/2148508.html",
-      "updated": "2:45 AM CT, Dec 9, 2026"
+      "source": "https://crimea-news.com/society/2026/12/09/2149293.html",
+      "updated": "11:53 AM CT, Dec 9, 2026"
     },
     {
       "lat": -23.55,
@@ -152,23 +152,23 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "In press communiqué No. 2 on the morning of Wed, Dec 9, ANDE said its first evaluations found that approximately 80% of customers in Asunción and the metropolitan area had been affected by interruptions of electricity supply, and that in the interior of the country the share was estimated at 20% to 25%. At the moment of greatest impact, 154 feeders of 23,000 volts were out of service in the metropolitan area. By that morning, crews had partially normalized 42 medium-voltage lines. A 220 kV double-circuit transmission line on the Puerto Sajonia–Lambaré and Puerto Sajonia–San Antonio sections was also out of service. ANDE had activated its red-code contingency and said it would keep working until supply was restored; no official count of customers still without power",
+      "affected": "The Associated Press reported that about 80% of greater Asunción, including hospitals and schools, was still without electricity on the morning of Wed, Dec 9, along with about a quarter of customers elsewhere in the country, according to the state power company ANDE. ANDE President Félix Sosa said 80% of customers in Asunción and the metropolitan area lost supply during the wind gusts overnight, and that in the interior the share was about 20%. ABC Color said a quick calculation put the Asunción and metropolitan figure at around 700,000 users, based on Sosa’s statement that half of ANDE’s 1.7 million national customers are concentrated in that area. In Alto Paraná and Canindeyú, a regional ANDE distribution official said the storm left 30,000 users without power, and that service had been restored to 60% of those affected by the morning of Dec 9 (La Nación). On the afternoon of Wed, Dec 9, ANDE said it still had its red-code contingency activated and was deploying crews to restore supply; no official count of customers still without power",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
       "etr": "ANDE preliminary estimate: restore 90% of electric service within the next 2 days",
-      "source": "https://x.com/ANDEOficial/status/2130611337004777680",
-      "updated": "4:31 AM CT, Dec 9, 2026"
+      "source": "https://wtop.com/world/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
+      "updated": "11:53 AM CT, Dec 9, 2026"
     },
     {
       "lat": 23.113,
       "lon": -82.367,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation deficit, including fuel shortages; generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM Cuba time Dec 8 (utility reports via CiberCuba)",
-      "affected": "No national SEN balance for Wed, Dec 9 had been published. At 12:00 AM Cuba time (11:00 PM CT) Wed, Dec 9, Havana’s electric company reported 374 MW and 157 distribution circuits affected by the generation deficit. Camagüey’s provincial electric company said 60 MW remained affected by a generation-capacity deficit. At 6:00 AM Cuba time (5:00 AM CT) Tue, Dec 8, SEN generation availability was 1,024 MW and demand was 2,091 MW, with 1,072 MW affected. Generation unavailable for lack of fuel exceeded 1,120 MW at 6:00 AM. UNE estimated an affectation of 1,250 MW for midday and forecast an affectation of 1,806 MW at peak demand, with 1,024 MW available against a forecast peak demand of 2,800 MW.",
+      "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
+      "affected": "In its daily report for Wed, Dec 9, Unión Eléctrica said the national electric system remained in a complex situation because of a generation-capacity deficit that had lasted through all 24 hours of the previous day and continued through the early morning. At 6:00 AM Cuba time (5:00 AM CT) Wed, Dec 9, availability was 975 MW against demand of 2,150 MW, with 1,228 MW affected. UNE estimated an affectation of 1,350 MW for midday. For the peak-demand period, UNE estimated 1,110 MW available against demand of 2,800 MW, a deficit of 1,690 MW, and forecast an affectation of 1,720 MW. The maximum affectation recorded on Tue, Dec 8, was 1,826 MW, at 6:50 PM. Thermal-generation limitations totaled 408 MW, with units at Mariel, Santa Cruz, Felton and Renté out due to breakdowns and units at Nuevitas and Renté in maintenance.",
       "start": "",
       "etr": "",
-      "source": "https://www.cibercuba.com/apagones/2026/12/09/",
-      "updated": "11:56 PM CT, Dec 8, 2026"
+      "source": "http://www.cubadebate.cu/noticias/2026/12/09/une-preve-afectacion-de-1-720-mw-durante-la-noche-de-este-miercoles/",
+      "updated": "11:53 AM CT, Dec 9, 2026"
     },
     {
       "lat": 35.689,
@@ -216,7 +216,7 @@
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "11:55 AM CT, Dec 5, 2026"
+      "updated": "11:53 AM CT, Dec 5, 2026"
     },
     {
       "lat": -26.2,
