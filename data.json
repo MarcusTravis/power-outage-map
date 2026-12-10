@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 PM CT, Thursday, December 10, 2026",
+  "as_of": "6:00 PM CT, Thursday, December 10, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian attacks on the energy system (Ukrenergo)",
-      "affected": "As of the morning of Thu, Dec 10, Ukrenergo said some consumers in the Dnipropetrovsk, Sumy, Ternopil, Kharkiv and Chernihiv regions were without electricity after Russian attacks on energy infrastructure over the previous 24 hours. Ukrenergo said emergency power outages had to be introduced in the Kharkiv region because of damaged energy equipment. It said that, because of equipment damage, restrictions would remain in force until the end of the day in some oblasts: capacity-limitation schedules for industrial consumers, and hourly outage schedules of 0.5 to 3.5 queues for all categories of consumers. Separately, First Deputy Energy Minister Artem Nekrasov said at a briefing on Thursday that emergency power outages were being imposed in the Kharkiv, Sumy and Poltava regions due to extensive equipment damage and a drop in voltage in the high-voltage grid, and that hourly outage schedules were in effect in most regions throughout Dec 10; no official nationwide customer count",
+      "affected": "As of the evening of Thu, Dec 10, Ukrenergo said emergency power outage schedules were in effect in the Dnipropetrovsk, Kharkiv and Zaporizhzhia regions because of the consequences of Russian attacks on energy infrastructure, and that repair crews were working wherever the security situation allowed (Apostrophe, 6:27 PM Kyiv time). Ukrenergo said that on Fri, Dec 11, planned hourly outage schedules of 0.5 to 3.5 rotation cycles would operate around the clock in most regions, and that power-limitation schedules would also apply to industry (SUD.UA). Earlier, as of the morning of Thu, Dec 10, Ukrenergo said some consumers in the Dnipropetrovsk, Sumy, Ternopil, Kharkiv and Chernihiv regions were without electricity after Russian attacks over the previous 24 hours; no official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.ukrinform.net/rubric-economy/4193709-russian-attacks-leave-consumers-without-power-in-five-regions-ukrenergo.html",
-      "updated": "6:00 AM CT, Dec 10, 2026"
+      "source": "https://apostrophe.ua/business/energy/ukrenerho-u-trokh-oblastjakh-cherez-obstrili-vveli-avarijni-vidkljuchennja-.html",
+      "updated": "6:00 PM CT, Dec 10, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Consequences of massive Russian attacks on energy facilities; hourly outage schedules (Ukrenergo, DTEK)",
-      "affected": "As of the morning of Thu, Dec 10, Ukrenergo said some consumers in the Dnipropetrovsk region remained without electricity after Russian attacks on energy infrastructure over the previous 24 hours. Suspilne Dnipro reported that hourly outage schedules for all categories of consumers were in effect throughout the day on Dec 10 in the Dnipropetrovsk region and parts of other regions, and that the situation could change. On Wed, Dec 9, DTEK had said emergency power outages were urgently introduced in the Dnipropetrovsk region and that residents of Dnipro, Marhanets and Nikopol were left without electricity after usual hourly schedules were cancelled; no official customer count",
+      "affected": "As of the evening of Thu, Dec 10, Ukrenergo said the power supply situation remained difficult in the Dnipropetrovsk region, along with Kharkiv and Zaporizhzhia, and that emergency power outage schedules were in effect there after Russian attacks on energy infrastructure (Apostrophe). Earlier, as of the morning of Thu, Dec 10, Ukrenergo said some consumers in the Dnipropetrovsk region remained without electricity. Suspilne Dnipro reported that hourly outage schedules for all categories of consumers were in effect throughout the day on Dec 10 in the Dnipropetrovsk region and parts of other regions; no official customer count",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://suspilne.media/dnipro/1463467-na-dnipropetrovsini-10-grudna-diut-pogodinni-grafiki-vidklucen-svitla/",
-      "updated": "6:00 AM CT, Dec 10, 2026"
+      "source": "https://apostrophe.ua/business/energy/ukrenerho-u-trokh-oblastjakh-cherez-obstrili-vveli-avarijni-vidkljuchennja-.html",
+      "updated": "6:00 PM CT, Dec 10, 2026"
     },
     {
       "lat": 49.993,
@@ -104,11 +104,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "As of the morning of Thu, Dec 10, Ukrenergo said emergency power outages had to be introduced in the Kharkiv region because of damaged energy equipment from Russian attacks, and that some consumers in the Kharkiv region were without electricity. RBC-Ukraine, citing Ukrenergo, said hourly schedules were not currently in effect in the Kharkiv region. Hourly outage schedules of 0.5 to 3.5 queues were set to remain in force until the end of the day in some oblasts, and industrial consumers were subject to capacity-limitation schedules; no official customer count",
+      "affected": "As of the evening of Thu, Dec 10, Ukrenergo said the power supply situation remained difficult in the Kharkiv region, along with Dnipropetrovsk and Zaporizhzhia, and that emergency power outage schedules were in effect there because of damaged energy equipment from Russian attacks (Apostrophe). Earlier, as of the morning of Thu, Dec 10, Ukrenergo said emergency power outages had to be introduced in the Kharkiv region and that some consumers there were without electricity. RBC-Ukraine, citing Ukrenergo, said hourly schedules were not currently in effect in the Kharkiv region; no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://www.rbc.ua/rus/news/p-yatoh-oblastyah-ukrayini-fiksuyut-znestrumlennya-1796894653.html",
-      "updated": "6:00 AM CT, Dec 10, 2026"
+      "source": "https://apostrophe.ua/business/energy/ukrenerho-u-trokh-oblastjakh-cherez-obstrili-vveli-avarijni-vidkljuchennja-.html",
+      "updated": "6:00 PM CT, Dec 10, 2026"
     },
     {
       "lat": 47.1,
@@ -116,11 +116,11 @@
       "place": "Donetsk, Mariupol, Makiivka and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
       "cause": "Shortage of installed capacity and local damage; forced temporary outages (occupation energy and coal ministry)",
-      "affected": "As of the morning of Thu, Dec 10, the occupation energy and coal ministry said local outages remained in parts of Mariupol, as well as in the Yasynuvata, Volodarske and Amvrosiivka municipal districts and the Yenakiieve city district. It said forced temporary power outages were being applied in the Makiivka and Mariupol city districts because of a shortage of installed capacity, and that such outages could also be needed in other cities and municipal districts during Dec 10. Separately, the occupation administration of Mariupol said on the evening of Wed, Dec 9, that forced outages had been introduced for consumers in all districts of the city because of a capacity deficit, with priority given to supplying boiler houses, and that no outage schedules had been published (0629). Energy workers were carrying out restoration work; no official customer count",
+      "affected": "On the evening of Thu, Dec 10, the emergency dispatch service of the occupation utility Donbassteploenergo said 38 boiler houses temporarily stopped operating because of a lack of electricity. The outages affected the Donetsk, Makiivka, Yenakiieve, Torez and Mariupol city districts, as well as the Yasynuvata, Shakhtarsk, Volnovakha and Novoazovsk municipal districts. The utility said the boiler houses were planned to resume work after power was restored (MK Donbass). Earlier, as of the morning of Thu, Dec 10, the occupation energy and coal ministry said local outages remained in parts of Mariupol, as well as in the Yasynuvata, Volodarske and Amvrosiivka municipal districts and the Yenakiieve city district, and that forced temporary power outages were being applied in the Makiivka and Mariupol city districts because of a shortage of installed capacity; no official customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://dnr-news.ru/other/2026/12/10/1570369.html",
-      "updated": "11:55 AM CT, Dec 10, 2026"
+      "source": "https://www.mk-donbass.ru/social/2026/12/10/iz-za-otklyucheniya-elektrichestva-v-dnr-vremenno-ostanovilis-38-kotelnykh.html",
+      "updated": "6:00 PM CT, Dec 10, 2026"
     },
     {
       "lat": 44.952,
@@ -152,11 +152,23 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "At a press conference on the morning of Thu, Dec 10, ANDE President Félix Sosa said about 290,000 clients remained without electricity nationwide, including 270,000 in Asunción and the metropolitan area and 20,000 in the interior (La Nación, EFE). He said ANDE had restored 55% of electric service in Asunción and the metropolitan area and 90% in the interior, amounting to 60% normalization of the affected customers in the capital area, where about 550,000 clients had lost power in the storm. ANDE aimed to restore 90% of service in Asunción and the metropolitan area and 100% in the interior during Thu, Dec 10. Areas still awaiting restoration included the Asunción neighborhoods of Mburucuyá, Botánico, Trinidad, Villa Morra and Villa Aurelia, and parts of Lambaré, Luque, Fernando de la Mora and Villeta. One of three transformers at the Villeta substation had been returned to service after a fire in the protection system, and the other two were expected to enter operation during the day. Of 42 high-priority sites identified on Wednesday, 33 had been regularized and 9 remained pending, including the Military Hospital and the hospital in Mariano Roque Alonso. Reuters reported Thursday that fresh rainfall forecast for later in the day could complicate recovery",
+      "affected": "ANDE said that, as of 12:00 noon local time Thu, Dec 10, it had restored 70% of electric service to the customers affected in Asunción and the metropolitan area after the storm, and estimated it would reach 90% normalization by the end of the day (ABC Color). Earlier on the morning of Thu, Dec 10, ANDE President Félix Sosa said about 290,000 clients remained without electricity nationwide, including 270,000 in Asunción and the metropolitan area and 20,000 in the interior, and that ANDE had restored 55% of electric service in Asunción and the metropolitan area and 90% in the interior (La Nación, EFE). ANDE’s evening replies to customers on Thu, Dec 10, said technicians were still working to restore electricity. No later official count of customers still without power was published",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "ANDE aimed to restore 90% of service in Asunción and the metropolitan area and 100% in the interior on Thu, Dec 10",
-      "source": "https://www.lanacion.com.py/pais/2026/12/10/ande-apunta-a-reponer-hoy-el-90-del-servicio-en-asuncion-y-el-100-en-el-interior-del-pais/",
-      "updated": "11:55 AM CT, Dec 10, 2026"
+      "etr": "ANDE estimated 90% normalization in Asunción and the metropolitan area by the end of Thu, Dec 10",
+      "source": "https://www.abc.com.py/economia/2026/12/10/temporal-ande-asegura-restablecio-el-70-del-servicio-en-asuncion-y-central/",
+      "updated": "6:00 PM CT, Dec 10, 2026"
+    },
+    {
+      "lat": 49.19,
+      "lon": -122.85,
+      "place": "Lower Mainland and South Coast",
+      "region": "British Columbia, Canada",
+      "cause": "Atmospheric river storm with strong winds and heavy rain; trees and debris on power lines (BC Hydro)",
+      "affected": "As of 11:30 a.m. PT Thu, Dec 10, BC Hydro said about 54,000 customers were without power across the Lower Mainland and parts of Vancouver Island, with Surrey, Langley and Mission among the hardest-hit areas. Crews were responding to trees and debris on electrical infrastructure, and restoration was expected to continue through the day and overnight. At 2:25 p.m. PT, BC Hydro’s outage map showed 28,797 customers without power in the Lower Mainland/Sunshine Coast region, the vast majority in the Lower Mainland, with Langley and Surrey among the hardest hit and other major outages in Abbotsford, Maple Ridge and Mission (Hope Standard)",
+      "start": "",
+      "etr": "BC Hydro said restoration efforts were expected to continue throughout the day and overnight",
+      "source": "https://www.bchydro.com/news/press_centre/news_releases/2026/bc-hydro-crews-restore-power-amid-storms.html",
+      "updated": "6:00 PM CT, Dec 10, 2026"
     },
     {
       "lat": 23.113,
