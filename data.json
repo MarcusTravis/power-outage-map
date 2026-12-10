@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 PM CT, Wednesday, December 9, 2026",
+  "as_of": "10:40 PM CT, Wednesday, December 9, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "79,623 customers out",
+      "affected": "88,241 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 PM CT",
+      "updated": "10:40 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -51,6 +51,18 @@
       "updated": "2:08 PM CT"
     },
     {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "9,145 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "10:40 PM CT"
+    },
+    {
       "lat": 42.9538,
       "lon": -75.5268,
       "place": "New York",
@@ -60,19 +72,7 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "9:00 PM CT"
-    },
-    {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,292 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/pennsylvania",
-      "updated": "2:08 PM CT"
+      "updated": "10:40 PM CT"
     },
     {
       "lat": 50.45,
