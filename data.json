@@ -1,5 +1,5 @@
 {
-  "as_of": "10:40 PM CT, Wednesday, December 9, 2026",
+  "as_of": "12:00 AM CT, Thursday, December 10, 2026",
   "outages": [
     {
       "lat": null,
@@ -152,11 +152,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "In an afternoon update on Wed, Dec 9, ANDE President Félix Sosa said restoration was advancing at two speeds: power had returned to 60% of the affected supplies in the interior, but to only about 20% in Asunción and the metropolitan area (ABC Color, 3:33 PM local; La Nación, 7:11 PM local). Sosa said the storm had cut supply to 80% of customers in Asunción and the metropolitan area and to about 20% in the interior. ABC Color said a quick calculation put the Asunción and metropolitan figure at around 700,000 users, based on Sosa’s statement that half of ANDE’s 1.7 million national customers are concentrated in that area. ANDE’s goal for Wednesday was to restore 90% of service in the interior and 50% in Asunción and the metropolitan area, and to reach 90% restoration on Thursday. Late Wednesday evening, ANDE said on X that technicians were still working to restore supply in affected areas; no official count of customers still without power",
+      "affected": "In press communiqué No. 5, posted late Wed, Dec 9 (about 9:14 PM CT), ANDE said it had restored 55% of electric service in Asunción and the metropolitan area and 90% in the interior of the country, and that it expects to reach 90% restoration during the next day. In the microcentro of Asunción, ANDE said 60 of 100 underground distribution stations that had been flooded were drained and put back in service. Earlier Wednesday evening, ANDE said restoration had reached 40% in Asunción and the metropolitan area and 80% in the interior. The storm had cut supply to 80% of customers in Asunción and the metropolitan area and to about 20% in the interior. ABC Color said a quick calculation put the Asunción and metropolitan figure at around 700,000 users, based on ANDE President Félix Sosa’s statement that half of ANDE’s 1.7 million national customers are concentrated in that area; no official count of customers still without power",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "ANDE goal: restore 90% of service in the interior and 50% in Asunción and the metropolitan area on Wed, Dec 9, and reach 90% on Thu, Dec 10",
-      "source": "https://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais/",
-      "updated": "5:51 PM CT, Dec 9, 2026"
+      "etr": "ANDE said it expects to reach 90% restoration during the next day",
+      "source": "https://x.com/ANDEOficial/status/2130863586549342705",
+      "updated": "12:00 AM CT, Dec 10, 2026"
     },
     {
       "lat": 23.113,
