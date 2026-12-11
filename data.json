@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Friday, December 11, 2026",
+  "as_of": "12:00 PM CT, Friday, December 11, 2026",
   "outages": [
     {
       "lat": null,
@@ -84,7 +84,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.ukrinform.ua/rubric-economy/4194162-u-kievi-ta-devati-oblastah-e-znestrumlenna-cerez-rosijski-udari-ukrenergo.html",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Emergency in the power system on the evening of Dec 10; damage from Russian attacks on energy equipment (DTEK, Ukrenergo)",
-      "affected": "As of the morning of Fri, Dec 11, Ukrenergo said emergency power outages were being applied in the Dnipropetrovsk region, along with the Kharkiv region, because of damaged energy equipment, and that part of consumers in the Dnipropetrovsk region were without power after overnight Russian attacks (Ukrinform). First Deputy Energy Minister Artem Nekrasov said emergency power cuts were in effect in the Dnipropetrovsk and Kharkiv regions on Dec 11 (Ukrainska Pravda). In the evening of Thu, Dec 10, DTEK said the city of Dnipro, the Dnipro and Samar districts, and part of the Synelnykove district had been left without electricity following an emergency in the power system; no official customer count",
+      "affected": "As of the morning of Fri, Dec 11, Ukrenergo said emergency power outages were being applied in the Dnipropetrovsk region, along with the Kharkiv region, because of damaged energy equipment, and that part of consumers in the Dnipropetrovsk region were without power after overnight Russian attacks (Ukrinform). First Deputy Energy Minister Artem Nekrasov said emergency power cuts were in effect in the Dnipropetrovsk and Kharkiv regions on Dec 11 (Ukrainska Pravda). Suspilne reported that hourly outage schedules were in effect in the Dnipropetrovsk region on Dec 11 for all consumer categories throughout the day, because of the consequences of massive Russian attacks on energy facilities. In the evening of Thu, Dec 10, DTEK said the city of Dnipro, the Dnipro and Samar districts, and part of the Synelnykove district had been left without electricity following an emergency in the power system; no official customer count",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
       "source": "https://www.ukrinform.ua/rubric-economy/4194162-u-kievi-ta-devati-oblastah-e-znestrumlenna-cerez-rosijski-udari-ukrenergo.html",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 49.993,
@@ -104,11 +104,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "On Fri, Dec 11, First Deputy Energy Minister Artem Nekrasov said emergency power cuts were in effect in the Kharkiv and Dnipropetrovsk regions because of significant damage to equipment and a drop in voltage in the high-voltage grid caused by previous Russian attacks, and that repeated strikes and air-raid warnings were forcing repair crews to interrupt their work (Ukrainska Pravda, 10:55 AM Kyiv time). As of the morning of Fri, Dec 11, Ukrenergo said emergency outages were being applied in the Kharkiv region (Ukrinform); no official customer count",
+      "affected": "On Fri, Dec 11, First Deputy Energy Minister Artem Nekrasov said emergency power cuts were in effect in the Kharkiv and Dnipropetrovsk regions because of significant damage to equipment and a drop in voltage in the high-voltage grid caused by previous Russian attacks, and that repeated strikes and air-raid warnings were forcing repair crews to interrupt their work (Ukrainska Pravda, 10:55 AM Kyiv time). Kharkivoblenergo said emergency outages were introduced in the Kharkiv region on Dec 11 on Ukrenergo's instructions because of the difficult situation in the power system after Russian shelling, and that actual outage times could differ from the hourly schedules published earlier (Slobidskyi Krai, 8:23 AM Kyiv time). As of the morning of Fri, Dec 11, Ukrenergo said emergency outages were being applied in the Kharkiv region (Ukrinform); no official customer count",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
       "source": "https://www.pravda.com.ua/eng/news/2026/12/11/8067256/",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 47.1,
@@ -120,7 +120,7 @@
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
       "source": "https://dan-news.ru/emergencies/ocherednaja-ataka-na-energeticheskij-kompleks-dnr-gde-net-sveta/",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 44.952,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "As of the morning of Fri, Dec 11, RIA Novosti Crimea, citing Krymenergo, said at least five cities and 10 districts of Crimea remained without power, and that restrictions on electricity consumption were in effect, with outages lasting an estimated 3 to 9 hours. Cuts on Friday began at 6:50 AM local time. Power was limited in 12 settlements of the Saky district (8:30 AM to 4:30 PM), 7 villages of the Kirovskyi district, 13 villages of the Krasnoperekopsk district, 8 settlements of the Bakhchysarai district and 12 settlements of the Rozdolne district. More than 50 settlements in the Dzhankoi district and 15 in the Bilohirsk district were to be without power until noon, and more than 40 settlements in the Krasnohvardiiske district until 12:50 PM. Dzhankoi (about 100 streets and lanes), Krasnoperekopsk (more than 20 streets), Bakhchysarai (9 streets) and Bilohirsk (more than 40 streets and lanes) were partially without power. Streets in Simferopol and the settlement of Hresivskyi were scheduled to be without power from 7:00 AM to 5:00 PM. The head of Crimea, Sergei Aksyonov, had said outage schedules would remain in effect until the end of the heating season; no official customer count",
+      "affected": "As of the morning of Fri, Dec 11, RIA Novosti Crimea, citing Krymenergo, said at least five cities and 10 districts of Crimea remained without power, and that restrictions on electricity consumption were in effect, with outages lasting an estimated 3 to 9 hours. Cuts on Friday began at 6:50 AM local time. Power was limited in 12 settlements of the Saky district (8:30 AM to 4:30 PM), 7 villages of the Kirovskyi district, 13 villages of the Krasnoperekopsk district, 8 settlements of the Bakhchysarai district and 12 settlements of the Rozdolne district. More than 50 settlements in the Dzhankoi district and 15 in the Bilohirsk district were to be without power until noon, and more than 40 settlements in the Krasnohvardiiske district until 12:50 PM. Dzhankoi (about 100 streets and lanes), Krasnoperekopsk (more than 20 streets), Bakhchysarai (9 streets) and Bilohirsk (more than 40 streets and lanes) were partially without power. Streets in Simferopol and the settlement of Hresivskyi were scheduled to be without power from 7:00 AM to 5:00 PM. Later Friday morning, the head of Yevpatoria said a schedule of 3 hours off and 6 hours on was in effect there, and the Chernomorsky district administration said the same 3-through-6 schedule was in effect, with a district power restriction of 5 MW at 9:00 AM (Crimea news, 10:21 AM local). The head of Crimea, Sergei Aksyonov, had said outage schedules would remain in effect until the end of the heating season; no official customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
       "source": "https://crimea-news.com/society/2026/12/11/2151443.html",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": -25.2867,
@@ -140,11 +140,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "On the morning of Fri, Dec 11, ABC Color reported that large parts of Asunción and its metropolitan area were entering a third day without electricity or drinking water, and that large sectors of the capital were still dark. ABC said the latest ANDE report put restoration at 75% in the capital and surrounding areas. That report, as of 8:00 PM local time Thu, Dec 10, said 138,000 customers remained without electricity in Asunción and the metropolitan area, with 412,000 accounts restored. The mayor of San Antonio, in the Central department, said Friday that about 80% of his city was still without electricity (ABC Color). According to the utility, the storm left about 80% of customers in Asunción and the metropolitan area, about 550,000 accounts, without power",
+      "affected": "On the morning of Fri, Dec 11, ABC Color reported that large parts of Asunción and its metropolitan area were entering a third day without electricity or drinking water, and that large sectors of the capital were still dark. ABC said the latest ANDE report put restoration at 75% in the capital and surrounding areas. That report, as of 8:00 PM local time Thu, Dec 10, said 138,000 customers remained without electricity in Asunción and the metropolitan area, with 412,000 accounts restored. On Friday morning ANDE listed dozens of neighborhoods in Asunción and cities in the Central department where crews were still restoring service, and said it was aiming to complete coverage in that area on Friday (Diario HOY, 7:09 AM local; ADN Digital). The mayor of San Antonio, in the Central department, said Friday that about 80% of his city was still without electricity (ABC Color). According to the utility, the storm left about 80% of customers in Asunción and the metropolitan area, about 550,000 accounts, without power",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
       "etr": "",
       "source": "https://www.abc.com.py/politica/2026/12/11/sin-luz-y-sin-agua-no-hay-excusas-dice-jefe-de-gabinete-de-presidencia-luego-pone-excusas/",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 23.113,
@@ -152,11 +152,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "In its daily report for Thu, Dec 10, Unión Eléctrica said the national electric system had been affected by a generation-capacity deficit throughout all 24 hours of Wed, Dec 9, and that the affectation continued through the early morning. The maximum affectation recorded on Wed, Dec 9, was 1,765 MW, at 6:50 PM. At 6:00 AM Cuba time (5:00 AM CT) Thu, Dec 10, availability was 1,115 MW against demand of 2,250 MW, with 1,150 MW affected. UNE estimated an affectation of 1,040 MW for midday. For the peak-demand period, UNE estimated 1,205 MW available against demand of 2,850 MW, a deficit of 1,645 MW, and forecast an affectation of 1,675 MW. Thermal-generation limitations totaled 491 MW, with unit 8 at Mariel, unit 1 at Santa Cruz, unit 2 at Felton and unit 6 at Renté out due to breakdowns, and units 5 and 6 at Nuevitas and unit 5 at Renté in maintenance. UNE estimated that unit 6 at Nuevitas, with 90 MW, would enter service for the peak",
+      "affected": "In its daily report for Fri, Dec 11, Unión Eléctrica said the affectation from a generation-capacity deficit continued through the early morning of Thu, Dec 10. The maximum affectation was 1,680 MW, at 6:20 PM. At 6:00 AM Cuba time (5:00 AM CT) Fri, Dec 11, availability was 1,070 MW against demand of 2,147 MW, with 1,035 MW affected. UNE estimated an affectation of 1,100 MW for midday. For the peak-demand period, UNE estimated 1,070 MW available against a maximum demand of 2,750 MW, a deficit of 1,680 MW, and forecast an affectation of 1,710 MW if expected conditions held. Thermal-generation limitations totaled 563 MW. Units out due to breakdowns were unit 8 at Mariel, units 1 and 3 at Santa Cruz, unit 2 at Felton and unit 6 at Renté; unit 5 at Nuevitas and unit 5 at Renté were in maintenance",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/10/la-une-pronostica-una-afectacion-de-1675-mw-en-horario-pico/",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "source": "http://www.cubadebate.cu/noticias/2026/12/11/la-une-pronostica-una-afectacion-de-1-710-mw-en-el-horario-pico-de-este-viernes/",
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 35.689,
@@ -164,11 +164,11 @@
       "place": "Tehran and other provinces",
       "region": "Iran",
       "cause": "Fuel shortages for power plants; Tavanir electricity rationing",
-      "affected": "On Thu, Dec 10, Iranian media reported that schools and universities in nine provinces would suspend in-person classes through Dec 21 amid rising flu cases and concerns over energy consumption, with classes continuing remotely; AFP counted at least 16 of Iran's 31 provinces under similar measures (Iran International, The Times of Israel). Authorities in East Azerbaijan said all government offices in the province would close on Sat, Dec 12, to manage energy consumption. Tavanir head Mohammad Allahdad had said on Nov 21 that a shortage of fuel for power plants meant homes and businesses would face rationing from the next day, with cuts of up to two hours a day; residents in several provinces have described more frequent cuts; no official customer count",
+      "affected": "On Fri, Dec 11, government spokeswoman Fatemeh Mohajerani announced another nationwide shutdown for Saturday, citing fuel shortages and the spread of influenza, after a similar nationwide closure on Wed, Dec 9. She said a 20% reduction in energy consumption remained necessary to prevent supply disruptions, particularly in northern parts of the country during the colder months (Arab Times). On Thu, Dec 10, Iranian media reported that schools and universities in nine provinces would suspend in-person classes through Dec 21 amid rising flu cases and concerns over energy consumption, with classes continuing remotely; AFP counted at least 16 of Iran's 31 provinces under similar measures (Iran International, The Times of Israel). Authorities in East Azerbaijan said all government offices in the province would close on Sat, Dec 12, to manage energy consumption. Tavanir head Mohammad Allahdad had said on Nov 21 that a shortage of fuel for power plants meant homes and businesses would face rationing from the next day, with cuts of up to two hours a day; residents in several provinces have described more frequent cuts; no official customer count",
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
-      "source": "https://www.iranintl.com/en/202612102205",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "source": "https://www.arabtimesonline.com/news/cash-strapped-iran-shuts-down-again-citing-fuel-crisis-and-flu-outbreak/",
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 36.191,
@@ -212,35 +212,35 @@
       "place": "Gauteng and KwaZulu-Natal",
       "region": "South Africa",
       "cause": "Eskom load reduction on feeders with illegal connections and meter tampering (no national load shedding)",
-      "affected": "102,551 customers remain under load reduction (Eskom, Dec 4); 14.5% of Gauteng and 21% of KwaZulu-Natal residents affected per Eskom on Dec 6",
+      "affected": "102,551 customers remain under load reduction, down from about 1.69 million; seven of South Africa's nine provinces are free from load reduction, and Eskom has gone more than 567 days without load shedding (Eskom, via SAnews, Dec 10)",
       "start": "",
       "etr": "",
-      "source": "https://www.ewn.co.za/2026/12/06/eskom-says-load-reduction-dropped-94-across-the-country",
-      "updated": "11:52 PM CT, Dec 6, 2026"
+      "source": "https://tzaneenvoice.co.za/eskom-says-plant-availability-hits-67-93-and-load-reduction-falls-by-94/",
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 42.6629,
       "lon": 21.1655,
       "place": "Kosovo (nationwide rotational cuts)",
       "region": "Kosovo",
-      "cause": "Electricity supply not covering forecast demand; KOSTT instructed KEDS to reduce load as a last resort",
-      "affected": "On Thu, Dec 10, Kosovo's transmission system operator KOSTT said the electricity secured was not fully covering forecast demand for all hours of the day and that, as a last resort, it had instructed the distribution operator KEDS to implement load reductions on a rotational basis, beginning at around 11:00 AM local time. On Fri, Dec 11, KEDS said the restrictions would last two hours for each supply line and would rotate so that consumers do not face outages at the same time every day, with vital institutions exempt (Dukagjini); no official customer count",
+      "cause": "Electricity demand exceeding secured supply; KOSTT instructed KEDS to reduce load as a last resort",
+      "affected": "On Thu, Dec 10, Kosovo's transmission system operator KOSTT said the electricity secured was not fully covering forecast demand for all hours of the day and that, as a last resort, it had instructed the distribution operator KEDS to implement load reductions on a rotational basis, beginning at around 11:00 AM local time. On Fri, Dec 11, KEDS said the restrictions would last two hours for each supply line and would rotate so that consumers do not face outages at the same time every day, with vital institutions exempt (Dukagjini). Later Friday, KOSTT chief executive Trim Tërnava said the situation underway was demand exceeding the secured supply, and that in that case KOSTT may request a reduction in load across the entire system. He said consumption in the first nine days of December reached 277.8 GWh, 33.9% higher than in the same period of 2025 (Dukagjini, 11:25 AM local); no official customer count",
       "start": "About 11:00 AM local time, Dec 10, 2026",
       "etr": "",
       "source": "https://www.dukagjini.com/en/2026/12/keds-explains-power-cuts-hours-rotating-basis/",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     },
     {
       "lat": 52.378,
       "lon": 6.463,
       "place": "Raalte, Heino, Lemelerveld and Heeten",
       "region": "Overijssel, Netherlands",
-      "cause": "Fire at a high-voltage substation in Raalte (Enexis)",
-      "affected": "Grid operator Enexis said a fire at an electricity station in Raalte left about 22,000 households without power, affecting Raalte, Heino, Lemelerveld and Heeten, among others. In an update at 11:10 AM local time Fri, Dec 11, Enexis said about 16,000 of the 22,000 affected households had power again and that crews were working to restore the remaining 6,000 households. The fire broke out at 3:54 AM local time, according to Veiligheidsregio IJsselland, and the cause was not yet known (NL Times)",
+      "cause": "Fire caused by a short circuit at a high-voltage substation in Raalte (Enexis)",
+      "affected": "Grid operator Enexis said a fire caused by a short circuit at an electricity station in Raalte on Friday morning left about 22,000 households without power, affecting Raalte, Heino, Lemelerveld and Heeten, among others. In an update at 6:10 PM local time Fri, Dec 11, Enexis said emergency generators and spare capacity on the grid had restored power to another 2,000 households, bringing restoration to 18,000 of the 22,000 affected households, and that crews were working to restore the remaining 4,000. The fire broke out at 3:54 AM local time, according to Veiligheidsregio IJsselland (NL Times)",
       "start": "3:54 AM local time, Dec 11, 2026 (about 8:54 PM CT, Dec 10)",
-      "etr": "Enexis expected to restore the remaining households gradually from the evening of Dec 11, with restoration possibly lasting until midnight local time",
+      "etr": "Enexis said it could take until the end of the night before all households have power again (update at 6:10 PM local time, Dec 11)",
       "source": "https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte",
-      "updated": "6:00 AM CT, Dec 11, 2026"
+      "updated": "12:00 PM CT, Dec 11, 2026"
     }
   ]
 }
