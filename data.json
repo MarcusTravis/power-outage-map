@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "67,127 customers out",
+      "affected": "69,514 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:00 AM CT",
+      "updated": "6:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -44,11 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,320 customers out",
+      "affected": "8,326 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "5:00 AM CT"
+      "updated": "6:00 AM CT"
     },
     {
       "lat": 43.9336,
@@ -68,11 +68,11 @@
       "place": "Hawaii",
       "region": "United States",
       "cause": "",
-      "affected": "4,134 customers out",
+      "affected": "4,116 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/hawaii",
-      "updated": "5:00 AM CT"
+      "source": "https://poweroutage.us/area/state/hawaii",
+      "updated": "2:02 AM CT"
     },
     {
       "lat": 50.45,
