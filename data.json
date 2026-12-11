@@ -1,5 +1,5 @@
 {
-  "as_of": "6:45 AM CT, Friday, December 11, 2026",
+  "as_of": "7:40 AM CT, Friday, December 11, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "79,572 customers out",
+      "affected": "74,581 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:45 AM CT",
+      "updated": "7:40 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -48,19 +48,7 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "6:45 AM CT"
-    },
-    {
-      "lat": 32.6469,
-      "lon": -83.4426,
-      "place": "Georgia",
-      "region": "United States",
-      "cause": "",
-      "affected": "7,132 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/georgia",
-      "updated": "6:45 AM CT"
+      "updated": "7:40 AM CT"
     },
     {
       "lat": 43.9336,
@@ -72,6 +60,18 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/oregon",
+      "updated": "2:02 AM CT"
+    },
+    {
+      "lat": 20.2927,
+      "lon": -156.3737,
+      "place": "Hawaii",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,116 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/hawaii",
       "updated": "2:02 AM CT"
     },
     {
