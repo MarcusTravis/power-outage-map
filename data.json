@@ -1,5 +1,5 @@
 {
-  "as_of": "3:50 PM CT, Friday, December 11, 2026",
+  "as_of": "5:00 PM CT, Friday, December 11, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "63,733 customers out",
+      "affected": "60,918 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "3:50 PM CT",
+      "updated": "5:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -44,11 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,324 customers out",
+      "affected": "8,334 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "3:50 PM CT"
+      "updated": "5:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -68,11 +68,11 @@
       "place": "Pennsylvania",
       "region": "United States",
       "cause": "",
-      "affected": "2,597 customers out",
+      "affected": "2,595 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/pennsylvania",
-      "updated": "3:50 PM CT"
+      "updated": "5:00 PM CT"
     },
     {
       "lat": 50.45,
