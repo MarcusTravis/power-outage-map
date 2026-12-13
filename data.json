@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 AM CT, Sunday, December 13, 2026",
+  "as_of": "1:45 AM CT, Sunday, December 13, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "57,206 customers out",
+      "affected": "55,587 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 AM CT",
+      "updated": "1:45 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -24,7 +24,7 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
-      "updated": "2:06 PM CT"
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 42.9538,
@@ -36,19 +36,31 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:00 AM CT"
+      "updated": "1:45 AM CT"
     },
     {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
+      "lat": 44.3467,
+      "lon": -85.4102,
+      "place": "Michigan",
       "region": "United States",
       "cause": "",
-      "affected": "5,986 customers out",
+      "affected": "5,955 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:06 PM CT"
+      "source": "https://poweroutage.us/area/state/michigan",
+      "updated": "2:01 AM CT"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,139 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "1:45 AM CT"
     },
     {
       "lat": 31.1761,
@@ -56,23 +68,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "3,578 customers out",
+      "affected": "3,568 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/texas",
-      "updated": "2:06 PM CT"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "3,363 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/florida",
-      "updated": "2:06 PM CT"
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 50.45,
