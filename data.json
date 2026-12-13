@@ -1,5 +1,5 @@
 {
-  "as_of": "7:00 PM CT, Saturday, December 12, 2026",
+  "as_of": "8:10 PM CT, Saturday, December 12, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "59,600 customers out",
+      "affected": "59,737 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "7:00 PM CT",
+      "updated": "8:10 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,324 customers out",
+      "affected": "8,325 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "7:00 PM CT"
+      "updated": "8:10 PM CT"
     },
     {
       "lat": 37.1661,
@@ -51,6 +51,18 @@
       "updated": "2:06 PM CT"
     },
     {
+      "lat": 44.3467,
+      "lon": -85.4102,
+      "place": "Michigan",
+      "region": "United States",
+      "cause": "",
+      "affected": "4,057 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/michigan",
+      "updated": "8:10 PM CT"
+    },
+    {
       "lat": 31.1761,
       "lon": -99.3453,
       "place": "Texas",
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/texas",
-      "updated": "2:06 PM CT"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "3,363 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/florida",
       "updated": "2:06 PM CT"
     },
     {
