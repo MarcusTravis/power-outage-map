@@ -1,5 +1,5 @@
 {
-  "as_of": "1:45 AM CT, Sunday, December 13, 2026",
+  "as_of": "3:00 AM CT, Sunday, December 13, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "55,872 customers out",
+      "affected": "58,282 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:45 AM CT",
+      "updated": "3:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "10,338 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "3:00 AM CT"
     },
     {
       "lat": 18.338,
@@ -25,18 +37,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:01 AM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,832 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "1:45 AM CT"
     },
     {
       "lat": 44.3467,
@@ -56,11 +56,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "4,132 customers out",
+      "affected": "4,129 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/washington",
-      "updated": "1:45 AM CT"
+      "updated": "3:00 AM CT"
     },
     {
       "lat": 31.1761,
