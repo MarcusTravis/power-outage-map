@@ -1,5 +1,5 @@
 {
-  "as_of": "12:15 AM CT, Sunday, December 13, 2026",
+  "as_of": "1:00 AM CT, Sunday, December 13, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "57,331 customers out",
+      "affected": "57,206 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:15 AM CT",
+      "updated": "1:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,320 customers out",
+      "affected": "8,648 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "12:15 AM CT"
+      "updated": "1:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -56,11 +56,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "4,051 customers out",
+      "affected": "3,578 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/texas",
-      "updated": "12:15 AM CT"
+      "source": "https://poweroutage.us/area/state/texas",
+      "updated": "2:06 PM CT"
     },
     {
       "lat": 28.6305,
