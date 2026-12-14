@@ -1,5 +1,5 @@
 {
-  "as_of": "8:00 AM CT, Monday, December 14, 2026",
+  "as_of": "8:55 AM CT, Monday, December 14, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "79,853 customers out",
+      "affected": "76,201 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:00 AM CT",
+      "updated": "8:55 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "10,536 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/florida",
-      "updated": "8:00 AM CT"
     },
     {
       "lat": 18.338,
@@ -44,11 +32,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,466 customers out",
+      "affected": "8,361 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "8:00 AM CT"
+      "updated": "8:55 AM CT"
+    },
+    {
+      "lat": 28.6305,
+      "lon": -82.4497,
+      "place": "Florida",
+      "region": "United States",
+      "cause": "",
+      "affected": "7,830 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/florida",
+      "updated": "8:55 AM CT"
     },
     {
       "lat": 32.6469,
@@ -56,11 +56,11 @@
       "place": "Georgia",
       "region": "United States",
       "cause": "",
-      "affected": "7,886 customers out",
+      "affected": "5,553 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/georgia",
-      "updated": "8:00 AM CT"
+      "source": "https://poweroutage.us/area/state/georgia",
+      "updated": "2:00 AM CT"
     },
     {
       "lat": 37.1661,
