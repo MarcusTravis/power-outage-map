@@ -1,5 +1,5 @@
 {
-  "as_of": "2:15 AM CT, Monday, December 14, 2026",
+  "as_of": "3:00 AM CT, Monday, December 14, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "61,723 customers out",
+      "affected": "68,786 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "2:15 AM CT",
+      "updated": "3:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 32.6469,
+      "lon": -83.4426,
+      "place": "Georgia",
+      "region": "United States",
+      "cause": "",
+      "affected": "9,048 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/georgia",
+      "updated": "3:00 AM CT"
     },
     {
       "lat": 18.338,
@@ -36,19 +48,19 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "2:15 AM CT"
+      "updated": "3:00 AM CT"
     },
     {
-      "lat": 32.6469,
-      "lon": -83.4426,
-      "place": "Georgia",
+      "lat": 28.6305,
+      "lon": -82.4497,
+      "place": "Florida",
       "region": "United States",
       "cause": "",
-      "affected": "5,553 customers out",
+      "affected": "5,065 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/georgia",
-      "updated": "2:00 AM CT"
+      "source": "https://massoutage.com/florida",
+      "updated": "3:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:00 AM CT"
-    },
-    {
-      "lat": 31.1761,
-      "lon": -99.3453,
-      "place": "Texas",
-      "region": "United States",
-      "cause": "",
-      "affected": "4,694 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/texas",
       "updated": "2:00 AM CT"
     },
     {
