@@ -1,5 +1,5 @@
 {
-  "as_of": "12:15 PM CT, Monday, December 14, 2026",
+  "as_of": "12:40 PM CT, Monday, December 14, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "77,890 customers out",
+      "affected": "89,016 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:40 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "16,908 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 18.338,
@@ -32,23 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,326 customers out",
+      "affected": "8,369 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:00 AM CT"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,663 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/florida",
-      "updated": "11:00 AM CT"
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 32.6469,
@@ -63,16 +63,16 @@
       "updated": "2:00 AM CT"
     },
     {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
+      "lat": 28.6305,
+      "lon": -82.4497,
+      "place": "Florida",
       "region": "United States",
       "cause": "",
-      "affected": "4,790 customers out",
+      "affected": "5,058 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:00 AM CT"
+      "source": "https://massoutage.com/florida",
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 50.45,
