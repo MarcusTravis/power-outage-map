@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Tuesday, December 15, 2026",
+  "as_of": "12:00 PM CT, Tuesday, December 15, 2026",
   "outages": [
     {
       "lat": null,
@@ -152,7 +152,7 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "As of the morning of Tue, Dec 15, about 50,000 customer accounts (about 250,000 people) in Asunción and the metropolitan area were still without power, only 10,000 fewer than a day earlier, because heavy rain on Monday afternoon slowed repairs (ANDE president Félix Sosa, via Diario HOY, 7:13 AM local)",
+      "affected": "As of the morning of Tue, Dec 15, about 50,000 customer accounts (about 250,000 people) in Asunción and the metropolitan area were still without power, only 10,000 fewer than a day earlier, because heavy rain on Monday afternoon slowed repairs (ANDE president Félix Sosa, via Diario HOY, 7:13 AM local). Of about 550,000 customers affected by the storm, about 500,000 have had power restored; ANDE has 170 crews working (ADN Digital, Dec 15)",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
       "etr": "Most remaining customers by Wed, Dec 16; about 8,000 customers in harder-hit areas with work from Thursday expected to finish Sat, Dec 19 (ANDE, via Diario HOY); times not stated",
       "source": "https://www.hoy.com.py/nacionales/2026/12/15/unas-250000-personas-continuan-sin-luz-a-una-semana-del-temporal",
@@ -176,11 +176,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "Unión Eléctrica (UNE) forecast 1,075 MW available against a maximum demand of 2,800 MW at the evening peak on Mon, Dec 14, a deficit of 1,725 MW and an affectation of 1,755 MW if conditions hold. At 6:00 AM Cuba time (5:00 AM CT) availability was 1,075 MW against demand of 2,221 MW, with 1,158 MW affected; an affectation of 1,200 MW was estimated at midday. On Sun, Dec 13, service was affected by the generation deficit all 24 hours, with a maximum of 1,853 MW at 6:50 PM. Four thermal units were out for breakdowns and three for maintenance, with thermal limitations of 452 MW (Cubadebate, citing UNE, 7:00 AM Cuba time). No total grid collapse reported",
+      "affected": "Unión Eléctrica (UNE) forecast 1,045 MW available against a maximum demand of 2,750 MW at the evening peak on Tue, Dec 15, a deficit of 1,705 MW and an affectation of 1,735 MW if conditions hold. At 6:00 AM Cuba time (5:00 AM CT) availability was 1,045 MW against demand of 2,250 MW, with 1,064 MW affected; an affectation of 1,200 MW was estimated at midday. On Mon, Dec 14, the maximum affectation from the generation deficit was 1,695 MW at 6:50 PM. Four thermal units were out for breakdowns and three for maintenance, with thermal limitations of 432 MW (Cubadebate, citing UNE-MINEM). No total grid collapse reported",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/14/se-pronostica-una-afectacion-de-1-755-mw-en-el-horario-de-maxima-demanda/",
-      "updated": "12:15 PM CT, Dec 14, 2026"
+      "source": "http://www.cubadebate.cu/noticias/2026/12/15/union-electrica-pronostica-una-afectacion-de-1735-mw-en-la-maxima-demanda-de-hoy/",
+      "updated": "12:00 PM CT, Dec 15, 2026"
     },
     {
       "lat": 35.689,
@@ -224,11 +224,11 @@
       "place": "Parts of the country",
       "region": "Nigeria",
       "cause": "Sharp drop in grid generation; cause not stated (NISO dismissed claims of a system-wide disturbance)",
-      "affected": "Total grid generation fell from about 3,840 MW at 7 AM to 476.7 MW by 1 PM on Mon, Dec 14, after a sudden decline around 12:40 PM local, with most plants including Egbin, Jebba, Shiroro and Kainji at zero output; consumers reported outages from about 12:45 PM to 1:20 PM local. A senior NISO official said there was no disturbance on the grid and any outages were probably local (Punch, citing niggrid.org). Restoration status not stated; no official customer count",
+      "affected": "Total grid generation fell from about 3,840 MW at 7 AM to 476.7 MW by 1 PM on Mon, Dec 14, after a sudden decline around 12:40 PM local (Punch, citing niggrid.org). Power Minister Joseph Tegbe said on Monday that power had since been restored to many affected areas, largely in Lagos, Ogun, Oyo, Kwara and the FCT, after the vandalised Benin-Egbin 330kV line was repaired, bringing Lagos Complex supply back above 1,000 MW, and that teams were still working to restore full supply to the remaining affected locations (Punch, Dec 15). No official customer count",
       "start": "Dec 14, 2026, about 5:40 AM CT (12:40 PM local)",
       "etr": "",
-      "source": "http://lucky-wap-ams.op-mobile.opera.com/detail/1ed01e39261019en_ng?uid=da69f05fb1ef4137b81ad98bdef73e4aen_ng&country=ng&language=en&category=main&page=1",
-      "updated": "5:50 PM CT, Dec 14, 2026"
+      "source": "https://lucky-wap-ams.op-mobile.opera.com/detail/6cfb8a0a261109en_ng?uid=ee8a1a618a4b5dfec2c25a859158e334&country=ng&language=en&category=entertainment&page=3",
+      "updated": "12:00 PM CT, Dec 15, 2026"
     },
     {
       "lat": 19.616,
