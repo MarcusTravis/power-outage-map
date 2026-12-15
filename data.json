@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 AM CT, Tuesday, December 15, 2026",
+  "as_of": "1:00 AM CT, Tuesday, December 15, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "123,750 customers out",
+      "affected": "127,426 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:00 AM CT",
+      "updated": "1:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "32,843 customers out",
+      "affected": "27,724 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/washington",
-      "updated": "12:00 AM CT"
+      "updated": "1:00 AM CT"
     },
     {
       "lat": 28.6305,
@@ -37,6 +37,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/florida",
       "updated": "2:07 PM CT"
+    },
+    {
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
+      "region": "United States",
+      "cause": "",
+      "affected": "9,742 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/maine",
+      "updated": "1:00 AM CT"
     },
     {
       "lat": 18.338,
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/california",
       "updated": "2:07 PM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,734 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "12:00 AM CT"
     },
     {
       "lat": 50.45,
