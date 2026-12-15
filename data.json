@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 PM CT, Monday, December 14, 2026",
+  "as_of": "11:00 PM CT, Monday, December 14, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "89,707 customers out",
+      "affected": "90,808 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 PM CT",
+      "updated": "11:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,18 +39,6 @@
       "updated": "2:07 PM CT"
     },
     {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,955 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "10:00 PM CT"
-    },
-    {
       "lat": 37.1661,
       "lon": -119.4494,
       "place": "California",
@@ -61,6 +49,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/california",
       "updated": "2:07 PM CT"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "8,862 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 35.5557,
