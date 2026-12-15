@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 PM CT, Tuesday, December 15, 2026",
+  "as_of": "5:56 PM CT, Tuesday, December 15, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "On Tue, Dec 15, hourly outage schedules of 0.5 to 3.5 queues apply from 00:00 to 23:59 in most regions, with power-limitation schedules for industry and business, meaning more than half of household customers are without power at once at peak hours and total outage time reaches up to 15 hours a day; regional operators have revised schedules several times today and tightened limits (OBOZ.UA, updated 12:57 PM Kyiv time, citing Ukrenergo and the Energy Ministry). After Russian strikes, part of consumers are without power in the Volyn, Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Mykolaiv, Rivne, Sumy and Kharkiv regions; substations were hit in the Rivne, Zhytomyr and Volyn regions and a power line was damaged in the Poltava region; emergency outages apply in part of the Bucha district of the Kyiv region (OBOZ.UA). Published Dec 15 schedules average 16 hours without power in the Dnipropetrovsk region (TsEK) and 13.6 hours (DTEK), 13.1 hours in Kirovohrad, 12.6 hours in Odesa, 12.5 hours in Chernihiv and 11.6 hours in Khmelnytskyi (gpv-ua.com). No official nationwide customer count",
+      "affected": "Ukrenergo said on the evening of Tue, Dec 15, that on Wed, Dec 16, hourly outage schedules of 0.5 to 3.5 queues will apply around the clock in most regions for all categories of consumers, with power-limitation schedules for industry, because of the consequences of Russian attacks on the grid (UA.NEWS, 10:16 PM Kyiv time; The Page). On Tue, Dec 15, First Deputy Energy Minister Artem Nekrasov said shelling and fighting had cut power to part of consumers in the Volyn, Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Mykolaiv, Rivne, Sumy and Kharkiv regions, and bad weather left 36 settlements in the Zakarpattia region without power; substations were hit in the Rivne, Zhytomyr and Volyn regions and a power line was damaged in the Poltava region (UNIAN, 12:02 PM Kyiv time). Published Dec 16 schedules: 12 to 15 hours without power in Zaporizhzhia and its region (Akzent) and 4 to 8 hours in the Rivne region (Rivneoblenergo). No official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-aktyvno-perepysuyut-v-ukrayini-pislya-obstriliv-onovyly-vidklyuchennya-svitla-15-12-2026.html",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "source": "https://ua.news/en/ukraine/ukrenergo-zaprovadilo-do-3-5-cherg-vidkliuchen-na-16-grudnia",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Emergency in the power system on the evening of Dec 10; damage from Russian attacks on energy equipment (DTEK, Ukrenergo)",
-      "affected": "On Tue, Dec 15, emergency outages hit part of the city of Dnipro, the Dnipro district and Marhanets after Russian missile and drone attacks on five DTEK Dnipro Grids facilities damaged equipment and caused fires; the rest of the region is on stabilization outage schedules (OBOZ.UA, 12:57 PM Kyiv time). Published Dec 15 schedules average 13.6 hours without power (up to 18 hours per queue) for DTEK customers and 16 hours (up to 17) for TsEK customers (gpv-ua.com)",
+      "affected": "On Tue, Dec 15, emergency outages hit part of the city of Dnipro, the Dnipro district and Marhanets after Russian missile and drone attacks on five DTEK Dnipro Grids facilities (OBOZ.UA, 12:57 PM Kyiv time). For Wed, Dec 16, hourly schedules apply around the clock; Central Energy Company (TsEK) queues are set to be without power in three blocks totaling about 15.5 to 17 hours, and Pavlohrad has a separate schedule (Suspilne Dnipro, 10:16 PM Kyiv time, Dec 15)",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://gpv-ua.com/novyny",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "source": "https://suspilne.media/dnipro/1465970-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-16-grudna/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 49.993,
@@ -104,11 +104,23 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "On Tue, Dec 15, part of consumers in the Kharkiv region are without power after Russian strikes, and Kharkivoblenergo's hourly schedule leaves queues without power for 8.5 to 14 hours (OBOZ.UA, 12:57 PM Kyiv time; Ukraine's Energy Ministry and Ukrenergo)",
+      "affected": "On Tue, Dec 15, part of consumers in the Kharkiv region were without power after Russian strikes (Energy Ministry, via UNIAN). Kharkivoblenergo's hourly schedule for Wed, Dec 16, runs 00:00 to 24:00, with subqueues off for roughly 7 to 15 hours in total by the published hours (objectiv.tv, 9:30 PM Kyiv time, Dec 15)",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-aktyvno-perepysuyut-v-ukrayini-pislya-obstriliv-onovyly-vidklyuchennya-svitla-15-12-2026.html",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "source": "https://www.objectiv.tv/uk/objectively/2026/12/15/yak-16-grudnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
+    },
+    {
+      "lat": 46.635,
+      "lon": 32.617,
+      "place": "Kherson city",
+      "region": "Kherson, Ukraine",
+      "cause": "Damage to energy infrastructure from Russian attacks; Kherson CHP plant knocked out for the winter (city military administration; UNIAN)",
+      "affected": "Emergency (unscheduled) outages continued all day Tue, Dec 15, with Khersonoblenergo cutting power to one queue of the city at a time in blocks of about two to three hours, most recently queue 2 from 10:50 PM to midnight local; the city head said the cuts are caused by attack damage, not planned schedules (Suspilne Kherson, updated 10:49 PM Kyiv time). No customer count",
+      "start": "",
+      "etr": "",
+      "source": "https://suspilne.media/kherson/1465499-ekstreni-vidklucenna-elektroenergii-u-hersoni-grafiki-j-onovlenna-situacii-na-15-grudna/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 47.1,
@@ -116,11 +128,11 @@
       "place": "Mariupol, Makiivka, Yenakiieve, Snizhne, Torez and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
       "cause": "Accident in the neighboring Luhansk region's power system on Dec 11, and shortage of installed capacity; forced temporary outages (occupation energy and coal ministry)",
-      "affected": "As of the morning of Tue, Dec 15, the occupation energy ministry said partial local power outages continued in Mariupol and the Yasynuvata municipal district, with voltage-quality problems in some settlements and possible further weather-related disruptions during the day; low contact-network voltage halted several trolleybus routes in Donetsk (DNR news). No customer count",
+      "affected": "As of the morning of Tue, Dec 15, occupation authorities said partial power outages continued in Mariupol and the Yasynuvata district, with voltage-quality problems in some settlements (Novosti Donbassa, 9:13 AM Kyiv time; DNR news). In the occupied part of the region 14 boiler houses were idle, leaving 208 apartment buildings without heating (Novosti Donbassa). No customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
       "etr": "",
-      "source": "https://dnr-news.ru/society/2026/12/15/1575283.html",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "source": "https://novosti.dn.ua/ru/news-ru/412208-v-okkupyrovannoj-chasty-doneczkoj-oblasty-ne-rabotayut-14-kotelnyh-bolee-200-mnogoetazhnyh-domov-ostayutsya-bez-otoplenyya/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 44.952,
@@ -128,11 +140,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "On Tue, Dec 15, Krymenergo said consumption restrictions ordered by the federal System Operator cut power to villages in the Nyzhniohirskyi, Krasnoperekopsk, Saky, Lenine, Rozdolne, Simferopol, Bakhchysarai (40+ settlements) and Pervomaiske districts, and partly to Bakhchysarai, Feodosia, Armiansk, Sudak, Yevpatoria and at least 130 streets in Simferopol, for an estimated up to 6 hours; Sevastopol went on a '2 on, 6 off' supply schedule from about 7:50 AM local (RIA Novosti Krym via crimea-news.com). No customer count",
+      "affected": "On Tue, Dec 15, outages of three to nine hours continued across most of Crimea's districts under consumption restrictions ordered by Russia's federal System Operator, covering settlements in the Bakhchysarai, Bilohirsk, Kirovske, Krasnohvardiiske, Krasnoperekopsk, Nyzhniohirskyi, Pervomaiske, Rozdolne, Saky, Simferopol and Sovietskyi districts and the cities of Simferopol, Yevpatoria, Saky and Armiansk; Sevastopol returned to a '2 on, 6 off' schedule in four rotating queues (Krym.Realii, citing Krymenergo and Sevastopolenergo, 12:15 PM). Krymenergo did not give a customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
-      "etr": "",
-      "source": "https://crimea-news.com/society/2026/12/15/2154742.html",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "etr": "End of the heating season (occupation head Sergei Aksyonov, Dec 7); no date given",
+      "source": "https://ru.krymr.com/a/news-krym-otklyucheniya-elektrichestva-devyat-chasov-sevastopol-grafik-/33920151.html",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 48.948,
@@ -140,11 +152,11 @@
       "place": "Sievierodonetsk, Lysychansk, Starobilsk and other districts",
       "region": "Russian-occupied Luhansk region, Ukraine",
       "cause": "Attack on energy infrastructure (occupation head Leonid Pasechnik)",
-      "affected": "On Mon, Dec 14, occupation head Leonid Pasechnik said energy infrastructure in the occupied Luhansk region had been attacked, with power outages in Sievierodonetsk and Lysychansk and in the Starobilsk, Bilovodsk and Novopskov municipal districts (Novosti Donbassa, 6:02 PM Kyiv time); local channels reported mass outages after explosions following a missile alert in Luhansk and Shchastia (Tribun, 5:21 PM Kyiv time). Pasechnik said emergency repair work would be organized once safe access to the damaged facilities was ensured (MK.ru, 5:22 PM Moscow time). No official customer count",
+      "affected": "On Mon, Dec 14, occupation head Leonid Pasechnik said energy infrastructure in the occupied Luhansk region had been attacked, with power outages in Sievierodonetsk and Lysychansk and in the Starobilsk, Bilovodsk and Novopskov municipal districts (Novosti Donbassa, 6:02 PM Kyiv time); local channels reported mass outages after explosions following a missile alert in Luhansk and Shchastia (Tribun, 5:21 PM Kyiv time). Pasechnik said emergency repair work would be organized once safe access to the damaged facilities was ensured (MK.ru, 5:22 PM Moscow time). No official customer count. No restoration update found as of Tue, Dec 15; that morning Ukraine's Luhansk regional administration said unstable voltage at a pumping station leaves part of Luhansk city with tap water only a few hours at night (Sievierodonetsk city administration)",
       "start": "Dec 14, 2026, afternoon (local time)",
       "etr": "",
       "source": "https://novosti.dn.ua/ru/news-ru/412136-pasechnyk-zayavyl-ob-udare-po-energetyke-na-okkupyrovannoj-luganshhyne-bez-sveta-zhytely-severskodoneczka-y-lysychanska/",
-      "updated": "5:50 PM CT, Dec 14, 2026"
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": -25.2867,
@@ -152,23 +164,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "As of the morning of Tue, Dec 15, about 50,000 customer accounts (about 250,000 people) in Asunción and the metropolitan area were still without power, only 10,000 fewer than a day earlier, because heavy rain on Monday afternoon slowed repairs (ANDE president Félix Sosa, via Diario HOY, 7:13 AM local). Of about 550,000 customers affected by the storm, about 500,000 have had power restored; ANDE has 170 crews working (ADN Digital, Dec 15)",
+      "affected": "About 50,000 ANDE customers in Asunción and Central department were still without power as of 6:00 AM Tue, Dec 15 (about 5:00 AM CT), eight days after the storm; of about 550,000 customers affected, about 500,000 had been restored. ANDE has 170 crews (about 650 technicians) working (ABC Color; RCC)",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "Most remaining customers by Wed, Dec 16; about 8,000 customers in harder-hit areas with work from Thursday expected to finish Sat, Dec 19 (ANDE, via Diario HOY); times not stated",
-      "source": "https://www.hoy.com.py/nacionales/2026/12/15/unas-250000-personas-continuan-sin-luz-a-una-semana-del-temporal",
-      "updated": "6:00 AM CT, Dec 15, 2026"
-    },
-    {
-      "lat": -33.917,
-      "lon": 151.035,
-      "place": "Sydney (south-west and Bankstown), Newcastle and NSW South Coast",
-      "region": "New South Wales, Australia",
-      "cause": "Severe thunderstorms with damaging winds, large hail and flash flooding",
-      "affected": "As of 6:00 PM AEDT on Tue, Dec 15 (1:00 AM CT), more than 13,100 Endeavour Energy customers west of Bankstown and on the NSW South Coast and 2,714 Ausgrid customers in Bankstown and Newcastle were without power (9News)",
-      "start": "Afternoon of Dec 15, 2026 (local time)",
-      "etr": "",
-      "source": "https://www.nine.com.au/australia-news/nsw/severe-thunderstorms-close-roads-knock-out-power-for-thousands-20261215-p61mpo.html",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "etr": "40,000 to 42,000 customers between Tue, Dec 15 and Wed, Dec 16; remaining complex cases by Sat, Dec 19 (ANDE); times not stated",
+      "source": "https://www.abc.com.py/economia/2026/12/15/ocho-dias-sin-energia-50000-usuarios-de-la-ande-siguen-sin-electricidad/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 23.113,
@@ -176,11 +176,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "Unión Eléctrica (UNE) forecast 1,045 MW available against a maximum demand of 2,750 MW at the evening peak on Tue, Dec 15, a deficit of 1,705 MW and an affectation of 1,735 MW if conditions hold. At 6:00 AM Cuba time (5:00 AM CT) availability was 1,045 MW against demand of 2,250 MW, with 1,064 MW affected; an affectation of 1,200 MW was estimated at midday. On Mon, Dec 14, the maximum affectation from the generation deficit was 1,695 MW at 6:50 PM. Four thermal units were out for breakdowns and three for maintenance, with thermal limitations of 432 MW (Cubadebate, citing UNE-MINEM). No total grid collapse reported",
+      "affected": "Unión Eléctrica (UNE) forecast 1,045 MW available against a maximum demand of 2,750 MW at the evening peak on Tue, Dec 15, a deficit of 1,705 MW and an affectation of 1,735 MW if conditions hold. At 6:00 AM Cuba time (5:00 AM CT) availability was 1,045 MW against demand of 2,250 MW, with 1,064 MW affected; an affectation of 1,200 MW was estimated at midday. On Mon, Dec 14, the maximum affectation from the generation deficit was 1,695 MW at 6:50 PM. Four thermal units were out for breakdowns and three for maintenance, with thermal limitations of 432 MW (Cubadebate, citing UNE-MINEM). No total grid collapse reported Rotating generation-deficit cuts were reported on Havana circuits including C7 and C10 from 6:02 PM Cuba time (5:02 PM CT) (Empresa Eléctrica de La Habana, via CiberCuba).",
       "start": "",
       "etr": "",
       "source": "http://www.cubadebate.cu/noticias/2026/12/15/union-electrica-pronostica-una-afectacion-de-1735-mw-en-la-maxima-demanda-de-hoy/",
-      "updated": "12:00 PM CT, Dec 15, 2026"
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 35.689,
@@ -200,35 +200,35 @@
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
       "cause": "Nov 8 drone attack halted the Khor Mor gas field; gas production resumed Dec 7 and supplies reached power plants (Shafaq)",
-      "affected": "On Wed, Dec 9, local officials said households across the Kurdistan Region were getting several more hours of grid electricity a day after gas from the Khor Mor field began reaching power stations again. Erbil’s deputy governor said supply in the province had risen by six to seven hours a day over the past two days, depending on the area. In Duhok, a district mayor said grid supply had risen from four hours a day to more than 10. The private-generator association in Sulaimani said the city and neighboring Halabja had 13 hours of grid power on Tuesday, compared with about three hours a day before. Officials said the gas reaching the plants was still limited, so generation had not fully returned to pre-attack levels; no official customer count. On the same day, Wed, Dec 9, Omed Ahmed, spokesman for the Kurdistan Region's electricity ministry, said returning supply hours to normal levels would take time, that there was no specific date yet for supply to return to normal, and that the restart of the Khor Mor gas field would not immediately restore electricity supply to normal levels because that depended on increasing the number of operating production units (Al-Muraqeb Al-Iraqi). On Fri, Dec 11, the Runaki round-the-clock power project announced a winter discount of up to 30,000 dinars on January electricity bills, without saying whether supply would improve (Insight International)",
+      "affected": "The government now provides about 20 hours of grid electricity a day, up from about six hours after the attack, and the Runaki round-the-clock power project said on Mon, Dec 14, that 24-hour supply is expected to return by January (The New Region). No official customer count",
       "start": "Night of Nov 8, 2026 (local time)",
-      "etr": "",
-      "source": "https://theinsightinternational.com/kurdistan-electricity-hours-rise-khor-mor-gas-erbil-sulaimani-duhok-halabja-december-9/",
-      "updated": "11:57 AM CT, Dec 13, 2026"
+      "etr": "By January 2027 (Runaki); no exact date",
+      "source": "https://thenewregion.com/posts/7393",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 10.067,
       "lon": -69.347,
-      "place": "Lara, Zulia, the Andes and other states",
+      "place": "Zulia, Mérida, Táchira, Barinas and other states",
       "region": "Venezuela",
-      "cause": "Unscheduled rationing and load management; transmission and distribution faults (regional reports and citizen monitors, via Aporrea)",
-      "affected": "On Sat, Dec 12, El Estímulo, citing El Pitazo, reported that rationing in Venezuela averages six hours a day, that a Maracaibo resident goes through two cuts almost every day in Zulia, each lasting five to six hours, and that residents of La Fría in Táchira endure up to 12 hours without electricity (El Estímulo, 9:43 AM local). On Sat, Dec 12, The Rio Times reported that Venezuela's government says its power system has entered a new phase of recovery, but households and factories still lose hours of electricity every day, and that residents in several regions report daily cuts of 10 hours or more. On Fri, Dec 11, El Pitazo reported that rationing averages six hours a day, with residents of La Fría in Táchira enduring up to 12 hours without electricity. Acting President Delcy Rodríguez replaced Electricity Minister Rolando Alcalá with engineer Ricardo Gómez on Tue, Dec 8, as protests over power cuts continued (The Rio Times, Dec 11). On Thu, Dec 10, La Patilla reported that residents of the La Vega parish in western Caracas said cuts of more than 10 continuous hours had worsened since Mon, Dec 7, with supply often cut between 1:00 and 3:00 AM and not restored until midday. On Wed, Dec 9, the monitoring group Activos por la Luz reported 22 outages totaling about 121 hours across 21 sectors of Greater Barquisimeto in Lara. As of Tue, Dec 8, Aporrea reported prolonged outages without an official schedule, voltage fluctuations and neighborhood protests across more than a dozen states. In Trujillo, including Boconó and Valera, residents reported daily blocks of eight to 12 hours without electricity. In Zulia, rotating load-management blocks of three to four hours a day persisted on circuits in Maracaibo, San Francisco, La Cañada de Urdaneta and Jesús Enrique Lossada. Activos por la Luz counted 765 accumulated hours without electricity and 151 interruptions in Greater Barquisimeto during the first week of December. Unannounced cuts of six to eight hours were reported in northern Anzoátegui, and rationing of up to eight hours in Cumaná and parts of Carúpano; no official customer count",
+      "cause": "Generation deficit and Corpoelec load-management rationing",
+      "affected": "Reuters reported on Mon, Dec 14, that power cuts and rationing leave millions without electricity for hours, reaching up to 12 hours a day in some regions; analysts say power plants run at about 40% of capacity, and Public Works Minister Juan Ramírez put the electricity deficit at about 2,000 MW (Reuters via La Nación). A leaked Corpoelec report said rationing in November was applied during at least 22 hours of the day, with cuts reaching 12 hours a day in Mérida, Táchira and Barinas (El Pitazo, Dec 14). No official customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.riotimesonline.com/venezuela-blackouts-persist-new-power-minister/",
-      "updated": "11:57 AM CT, Dec 13, 2026"
+      "source": "https://www.lanacion.com.ar/agencias/desesperados-por-electricidad-venezolanos-esperan-que-barcazas-alivien-cortes-de-energia-nid14122026/",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 9.0765,
       "lon": 7.3986,
       "place": "Parts of the country",
       "region": "Nigeria",
-      "cause": "Sharp drop in grid generation; cause not stated (NISO dismissed claims of a system-wide disturbance)",
-      "affected": "Total grid generation fell from about 3,840 MW at 7 AM to 476.7 MW by 1 PM on Mon, Dec 14, after a sudden decline around 12:40 PM local (Punch, citing niggrid.org). Power Minister Joseph Tegbe said on Monday that power had since been restored to many affected areas, largely in Lagos, Ogun, Oyo, Kwara and the FCT, after the vandalised Benin-Egbin 330kV line was repaired, bringing Lagos Complex supply back above 1,000 MW, and that teams were still working to restore full supply to the remaining affected locations (Punch, Dec 15). No official customer count",
+      "cause": "Sharp grid generation drop on Dec 14; vandalised Benin-Egbin 330kV line; generation shortfall (NISO dismissed claims of a system-wide collapse)",
+      "affected": "After total grid generation fell to 476.7 MW on Mon, Dec 14 (Punch, citing niggrid.org), Power Minister Joseph Tegbe said power had been restored to many affected communities in Lagos, Ogun, Oyo, Kwara and the FCT after the Benin-Egbin 330kV line was repaired, but acknowledged some locations were still without power. Vanguard reported on Dec 16 that generation had risen to 4,020.41 MW from 20 plants but outages persisted across several parts of the country, with DisCo load allocation at 3,195 MW at 5:07 PM local. No official customer count",
       "start": "Dec 14, 2026, about 5:40 AM CT (12:40 PM local)",
       "etr": "",
-      "source": "https://lucky-wap-ams.op-mobile.opera.com/detail/6cfb8a0a261109en_ng?uid=ee8a1a618a4b5dfec2c25a859158e334&country=ng&language=en&category=entertainment&page=3",
-      "updated": "12:00 PM CT, Dec 15, 2026"
+      "source": "https://lucky-wap-ams.op-mobile.opera.com/detail/1ac3fbf6261110en_ng?uid=ee8a1a618a4b5dfec2c25a859158e334&country=ng&language=en&category=politics&page=4",
+      "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
       "lat": 19.616,
