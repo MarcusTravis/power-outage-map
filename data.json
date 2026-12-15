@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 AM CT, Tuesday, December 15, 2026",
+  "as_of": "6:00 AM CT, Tuesday, December 15, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "On the morning of Tue, Dec 15, regional operators including Ternopiloblenergo, Cherkasyoblenergo, Chernihivoblenergo and Kirovohradoblenergo said that on Ukrenergo's orders they had changed the number of queues subject to outages and updated Dec 15 hourly outage schedules (gpv-ua.com, from operator posts 6:44 to 7:31 AM Kyiv time); Chernihivoblenergo said outages for queues 5.1 and 5.2 begin at 7:00 AM. Ukrenergo said on the evening of Mon, Dec 14, that on Tue, Dec 15, hourly outage schedules of 0.5 to 3.5 queues will apply around the clock in most regions for all consumer categories, with power-limitation schedules for industry, because of the consequences of Russian attacks on the energy system (Ekonomichna Pravda, 8:15 PM Kyiv time). Published Dec 15 schedules average about 12 hours without power in Kyiv (up to 15 hours per queue), 13.5 hours in the Dnipropetrovsk region (DTEK), 13 hours in Khmelnytskyi, 12.7 hours in Kirovohrad and Odesa, 12.2 hours in Mykolaiv and 9.7 hours in Chernihiv (gpv-ua.com, from operator schedules). As of Mon, Dec 14, Ukraine's Energy Ministry and Ukrenergo said Russian attacks and fighting had left part of consumers without power in the Vinnytsia, Dnipropetrovsk, Zaporizhzhia, Mykolaiv, Sumy, Kharkiv and Chernihiv regions, and more than 40 settlements in the Zakarpattia and Sumy regions remained without power because of bad weather; Russia made almost 250 targeted attacks on energy infrastructure last week (Apostrophe, 11:58 AM Kyiv time). Hourly outage schedules for all consumer categories (one to 3.5 queues) and power-limitation schedules for industry are in effect around the clock in most regions on Dec 14, the 11th straight day of all-day rationing across most of the country, per Ukrenergo (IntelliNews; Ukrinform). By NewsWeek's count of published schedules, average outage time on Dec 14 is over 13 hours in the Dnipropetrovsk region, about 10 hours in the Kharkiv and Sumy regions, about 10 hours 40 minutes in the Kyiv region and about 9 hours 25 minutes in the Zhytomyr region (nw.com.ua). Earlier, on Dec 13, a Russian attack cut power to about 67,000 customers in the Chernihiv region, and emergency outages hit the Zhytomyr region and Dnipro. No official nationwide customer count",
+      "affected": "On Tue, Dec 15, hourly outage schedules of 0.5 to 3.5 queues apply from 00:00 to 23:59 in most regions, with power-limitation schedules for industry and business, meaning more than half of household customers are without power at once at peak hours and total outage time reaches up to 15 hours a day; regional operators have revised schedules several times today and tightened limits (OBOZ.UA, updated 12:57 PM Kyiv time, citing Ukrenergo and the Energy Ministry). After Russian strikes, part of consumers are without power in the Volyn, Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Mykolaiv, Rivne, Sumy and Kharkiv regions; substations were hit in the Rivne, Zhytomyr and Volyn regions and a power line was damaged in the Poltava region; emergency outages apply in part of the Bucha district of the Kyiv region (OBOZ.UA). Published Dec 15 schedules average 16 hours without power in the Dnipropetrovsk region (TsEK) and 13.6 hours (DTEK), 13.1 hours in Kirovohrad, 12.6 hours in Odesa, 12.5 hours in Chernihiv and 11.6 hours in Khmelnytskyi (gpv-ua.com). No official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-15-grudnya-grafiki-diyatimut-cilodobovo-828692/",
-      "updated": "11:59 PM CT, Dec 14, 2026"
+      "source": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-aktyvno-perepysuyut-v-ukrayini-pislya-obstriliv-onovyly-vidklyuchennya-svitla-15-12-2026.html",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 48.45,
@@ -92,11 +92,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Emergency in the power system on the evening of Dec 10; damage from Russian attacks on energy equipment (DTEK, Ukrenergo)",
-      "affected": "For Tue, Dec 15, DTEK Dnipro Grids' schedule leaves queues without power for 10 to 18 hours (about 13.5 hours on average), with queues 17.1 and 18.1 out for 18 hours and up to 17 of 18 queues off at once from 1:00 to 1:30 PM Kyiv time; the TsEK schedule for the region averages 16 hours (gpv-ua.com, updated 1:41 AM Kyiv time Dec 15). For Mon, Dec 14, the published Dnipropetrovsk region schedule leaves groups 13.1 and 14.1 without power for 18 hours, groups 17.1 and 18.1 for 17.5 hours and groups 15.1 and 16.1 for 16.5 hours, with group 10.1 the shortest at 8.5 hours; the average outage time across the region, calculated from the schedule, exceeds 13 hours (nw.com.ua). Later on Sunday evening, Dec 13, emergency outages in Dnipro were canceled on the orders of Ukrenergo's dispatch center and the city returned to hourly outage schedules through the end of Dec 13; as of 5:48 PM Kyiv time, queues 5 and 6 were scheduled to be without power from 5:30 PM to midnight, queues 1 and 2 from 9:00 PM to midnight, and queues 3 and 4 until 9:00 PM, with schedules subject to change (Znaimo, 5:49 PM Kyiv time). On Sunday afternoon, Dec 13, DTEK said emergency power outages had been introduced in Dnipro and Pavlohrad and in the Dnipro, Samar and Pavlohrad districts, and that hourly outage schedules were not in effect while the emergency restrictions applied; the supplier TsEK said the emergency outages in Dnipro were introduced on the orders of Ukrenergo's dispatch center (DniproTV, 1:32 PM Kyiv time; RBC-Ukraine, 3:17 PM Kyiv time). DTEK said the emergency outages were in effect in Dnipro and the Dnipro, Samar and Pavlohrad districts, that scheduled outages were not in effect, and that power workers were doing everything possible to stabilize the situation as quickly as possible (Ukrainian News, 5:05 PM Kyiv time). On the morning of Sun, Dec 13, Suspilne Dnipro reported that consumption restrictions were in effect in the Dnipropetrovsk region and in parts of other regions of Ukraine, with hourly outage schedules for all consumer categories applied throughout the day, and that the situation could change, according to Ukrenergo; the restrictions were caused by the consequences of massive Russian attacks on energy facilities (Suspilne Dnipro, 7:00 AM Kyiv time). Later on Sunday morning, DTEK Dnipro Grids published an updated stabilization outage schedule for Dec 13, adjusting the time slots for all 18 queues (Dniprovska Poradnytsia, 8:42 AM Kyiv time). On Sat, Dec 12, Suspilne Dnipro reported that on Sun, Dec 13, consumption restrictions would be in effect in the Dnipropetrovsk region and in parts of other regions of Ukraine, with hourly outage schedules for all consumer categories applied throughout the day (Suspilne Dnipro, 10:32 PM Kyiv time). As of the morning of Fri, Dec 11, Ukrenergo said emergency power outages were being applied in the Dnipropetrovsk region because of damaged energy equipment, and that part of consumers in the region were without power after overnight Russian attacks (Ukrinform). In the evening of Thu, Dec 10, DTEK said the city of Dnipro, the Dnipro and Samar districts, and part of the Synelnykove district had been left without electricity following an emergency in the power system; no official customer count",
+      "affected": "On Tue, Dec 15, emergency outages hit part of the city of Dnipro, the Dnipro district and Marhanets after Russian missile and drone attacks on five DTEK Dnipro Grids facilities damaged equipment and caused fires; the rest of the region is on stabilization outage schedules (OBOZ.UA, 12:57 PM Kyiv time). Published Dec 15 schedules average 13.6 hours without power (up to 18 hours per queue) for DTEK customers and 16 hours (up to 17) for TsEK customers (gpv-ua.com)",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://gpv-ua.com/dnipropetrovska-oblast",
-      "updated": "5:50 PM CT, Dec 14, 2026"
+      "source": "https://gpv-ua.com/novyny",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 49.993,
@@ -104,11 +104,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "For Tue, Dec 15, Kharkivoblenergo's schedule leaves queues without power for 8.5 to 14 hours (about 10.5 hours on average), with up to 7 of 12 queues off at once from 10:00 AM to 3:30 PM Kyiv time (gpv-ua.com, schedule changed 9:24 PM Kyiv time Dec 14). For Mon, Dec 14, schedules in the Kharkiv region run from 00:00 to 24:00, with sub-queues 1.1 and 1.2 without power for 16 hours, 3.1 and 3.2 for more than ten hours and 5.1 the shortest at seven hours, about ten hours on average (nw.com.ua). Kharkivoblenergo said hourly outage schedules would be in effect in the Kharkiv region on Mon, Dec 14, from 00:00 to 24:00 on the orders of Ukrenergo because of the difficult situation in the integrated power system caused by enemy shelling, with power-limitation schedules for industry and business; it published outage hours by queue, for example 1:00-4:30 AM, 8:00 AM-3:00 PM and 6:30 PM-midnight Kyiv time for queues 1.1 and 1.2 (bezsvitla.com.ua, citing Kharkivoblenergo, 8:39 PM Kyiv time, Dec 13). Kharkivoblenergo said hourly outage schedules would be in effect in the Kharkiv region on Sun, Dec 13, from 00:00 to 24:00, on the orders of Ukrenergo because of the difficult situation in the integrated power system caused by Russian shelling, and that power-limitation schedules for industry and business would also apply from 00:00 to 24:00 (Suspilne Kharkiv, 10:11 PM Kyiv time, Dec 12); on Sunday morning it published the updated Sunday schedule by queue (Dumka, 10:04 AM Kyiv time). As of the morning of Sun, Dec 13, Ukraine's Energy Ministry listed the Kharkiv region among nine regions where part of consumers were without power because of Russian shelling (Ukrinform, 11:30 AM Kyiv time). OBOZ.UA reported that hourly outage schedules would apply in most regions of Ukraine on Sunday and that emergency restrictions would be added in the Kharkiv region (OBOZ.UA, 10:04 AM Kyiv time). Earlier, Kharkivoblenergo said hourly outage schedules would be in effect in the Kharkiv region on Sat, Dec 12, from midnight until the end of the day, with consumers without power for about 7 to 13.5 hours depending on their queue (Dumka, 9:25 AM Kyiv time, Dec 12). On Fri, Dec 11, First Deputy Energy Minister Artem Nekrasov said emergency power cuts were in effect in the Kharkiv and Dnipropetrovsk regions because of significant damage to equipment and a drop in voltage in the high-voltage grid caused by previous Russian attacks (Ukrainska Pravda); no official customer count",
+      "affected": "On Tue, Dec 15, part of consumers in the Kharkiv region are without power after Russian strikes, and Kharkivoblenergo's hourly schedule leaves queues without power for 8.5 to 14 hours (OBOZ.UA, 12:57 PM Kyiv time; Ukraine's Energy Ministry and Ukrenergo)",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://gpv-ua.com/kharkivska-oblast",
-      "updated": "5:50 PM CT, Dec 14, 2026"
+      "source": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-aktyvno-perepysuyut-v-ukrayini-pislya-obstriliv-onovyly-vidklyuchennya-svitla-15-12-2026.html",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 47.1,
@@ -116,11 +116,11 @@
       "place": "Mariupol, Makiivka, Yenakiieve, Snizhne, Torez and other districts",
       "region": "Russian-occupied Donetsk region, Ukraine",
       "cause": "Accident in the neighboring Luhansk region's power system on Dec 11, and shortage of installed capacity; forced temporary outages (occupation energy and coal ministry)",
-      "affected": "As of the morning of Mon, Dec 14, the occupation energy and coal ministry said power had been restored to Donetsk customers cut off for network work and to previously disconnected customers in Horlivka, and part of Torez was reconnected, while local outages continued in parts of Mariupol, Yenakiieve, Snizhne and Torez and some settlements of the Yasynuvata and Amvrosiivka districts, partly because of bad weather; forced temporary outages remained possible during the day because of a shortage of installed capacity (DNR news, 8:05 AM local). Ostro reported that occupation officials also listed Makiivka and Volnovakha, gave an approximate restoration time of at least six hours, that coolant had been drained in 293 apartment buildings in Donetsk, and that trolleybuses stopped running in Donetsk (low voltage) and Makiivka (power cuts) (Ostro, 11:26 AM Kyiv time). No official customer count",
+      "affected": "As of the morning of Tue, Dec 15, the occupation energy ministry said partial local power outages continued in Mariupol and the Yasynuvata municipal district, with voltage-quality problems in some settlements and possible further weather-related disruptions during the day; low contact-network voltage halted several trolleybus routes in Donetsk (DNR news). No customer count",
       "start": "Nov 22, 2026 (per occupation officials)",
-      "etr": "At least 6 hours from the morning of Dec 14 (occupation officials, per Ostro); exact time not stated",
-      "source": "https://www.ostro.org/news/u-nyztsi-mist-i-rajoniv-okupovanoyi-donechchyny-znovu-nemaye-svitla-ta-tepla-u-donetsku-ta-i575832",
-      "updated": "12:15 PM CT, Dec 14, 2026"
+      "etr": "",
+      "source": "https://dnr-news.ru/society/2026/12/15/1575283.html",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 44.952,
@@ -128,11 +128,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "As of the morning of Mon, Dec 14, at least nine cities and districts in Crimea were partly without power under consumption restrictions ordered by the federal System Operator, with outages estimated at 3 to 9 hours, according to Krymenergo via RIA Novosti Crimea: more than 90 streets in Simferopol until about 2:30 PM, more than 40 streets in Feodosia and Sudak until about 1:00 PM, villages in the Lenine, Simferopol, Saky, Rozdolne, Sovietskyi and Kirovske districts (Crimea News, 9:36 AM local). On Dec 13, at least three cities and ten districts were partly without power, and Sevastopol moved to a '3 through 3' rotating supply schedule. No official customer count",
+      "affected": "On Tue, Dec 15, Krymenergo said consumption restrictions ordered by the federal System Operator cut power to villages in the Nyzhniohirskyi, Krasnoperekopsk, Saky, Lenine, Rozdolne, Simferopol, Bakhchysarai (40+ settlements) and Pervomaiske districts, and partly to Bakhchysarai, Feodosia, Armiansk, Sudak, Yevpatoria and at least 130 streets in Simferopol, for an estimated up to 6 hours; Sevastopol went on a '2 on, 6 off' supply schedule from about 7:50 AM local (RIA Novosti Krym via crimea-news.com). No customer count",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "",
-      "source": "https://crimea-news.com/society/2026/12/14/2153666.html",
-      "updated": "12:15 PM CT, Dec 14, 2026"
+      "source": "https://crimea-news.com/society/2026/12/15/2154742.html",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 48.948,
@@ -152,11 +152,23 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "As of 8:00 AM local on Mon, Dec 14, about 60,000 customers in Asunción and the metropolitan area were still without power, down from 68,000 at 6:00 PM Sunday; of 550,000 affected, 490,000 had been restored. ANDE president Félix Sosa said ANDE expects to reconnect about 50,000 by Wed, Dec 16, while 8,000 to 10,000 customers in badly damaged areas (Lambaré among the hardest hit) or with damaged home connections would remain out longer, with no date given. Users reported new outages after rain and storms on Monday afternoon; ANDE did not say how many (ABC Color, 5:22 PM local). Early on Tue, Dec 15, residents of Las Mercedes in Loma Pytã (Asunción) blocked the Transchaco highway, saying they had been without power for seven days (ABC Color)",
+      "affected": "As of the morning of Tue, Dec 15, about 50,000 customer accounts (about 250,000 people) in Asunción and the metropolitan area were still without power, only 10,000 fewer than a day earlier, because heavy rain on Monday afternoon slowed repairs (ANDE president Félix Sosa, via Diario HOY, 7:13 AM local)",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "About 50,000 customers by Wed, Dec 16 (ANDE); 8,000-10,000 with no date; time not stated",
-      "source": "https://www.abc.com.py/economia/2026/12/14/ande-hasta-10000-usuarios-pasarian-mas-de-una-semana-sin-luz-mientras-se-reportan-nuevos-cortes/",
-      "updated": "11:59 PM CT, Dec 14, 2026"
+      "etr": "Most remaining customers by Wed, Dec 16; about 8,000 customers in harder-hit areas with work from Thursday expected to finish Sat, Dec 19 (ANDE, via Diario HOY); times not stated",
+      "source": "https://www.hoy.com.py/nacionales/2026/12/15/unas-250000-personas-continuan-sin-luz-a-una-semana-del-temporal",
+      "updated": "6:00 AM CT, Dec 15, 2026"
+    },
+    {
+      "lat": -33.917,
+      "lon": 151.035,
+      "place": "Sydney (south-west and Bankstown), Newcastle and NSW South Coast",
+      "region": "New South Wales, Australia",
+      "cause": "Severe thunderstorms with damaging winds, large hail and flash flooding",
+      "affected": "As of 6:00 PM AEDT on Tue, Dec 15 (1:00 AM CT), more than 13,100 Endeavour Energy customers west of Bankstown and on the NSW South Coast and 2,714 Ausgrid customers in Bankstown and Newcastle were without power (9News)",
+      "start": "Afternoon of Dec 15, 2026 (local time)",
+      "etr": "",
+      "source": "https://www.nine.com.au/australia-news/nsw/severe-thunderstorms-close-roads-knock-out-power-for-thousands-20261215-p61mpo.html",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 23.113,
@@ -176,11 +188,11 @@
       "place": "Tehran and other provinces",
       "region": "Iran",
       "cause": "Fuel shortages for power plants; Tavanir electricity rationing",
-      "affected": "On Sun, Dec 13, reports said two-hour electricity blackouts had become a growing feature of daily life in Tehran and several other cities in recent weeks, as a severe cold wave drove up heating demand; residential and commercial natural gas consumption reached 601 million cubic meters on Thursday, 84% of Iran's daily gas production, and authorities have urged citizens to cut winter energy use by 20% (National Herald, Dec 13, citing Al Jazeera). Iran closed public institutions and schools across the country on Sat, Dec 12, the second nationwide shutdown in four days, as the government tries to curb energy consumption and slow the spread of influenza (Tehran Telegraph, citing Reuters and NHK). Government spokeswoman Fatemeh Mohajerani had announced the closure on Fri, Dec 11, saying Iranians needed to cut energy use by 20% to prevent supply disruptions, particularly in the north. Schools in Tehran and most provinces are to keep teaching online until Dec 21. Iran's national gas company has blamed worsening fuel shortages on damage to four gas processing plants during the war with the United States and Israel. Tavanir head Mohammad Allahdad had said on Nov 21 that a shortage of fuel for power plants meant homes and businesses would face rationing from the next day, with cuts of up to two hours a day. AFP reported on Sat, Dec 12, that Tehran residents were struggling with power and heating cuts, and that schools and universities across almost the entire country would remain closed for at least 10 days with classes moving online (Gulf News/AFP); no official customer count",
+      "affected": "Tehran's distributor is running daily rotating two-hour cuts in four slots between 9 AM and 5 PM, with remote cutoffs for high-usage smart-meter customers (Mehr via The Hourly News). On Tue, Dec 15, the Iranian Electricity Industry Syndicate's secretary general said some industrial zones face cuts every day from 2 PM to 6 AM local (16 hours) and some factories are cut 2 to 3 days a week because of energy-saving measures and fuel shortages (Tasnim via Bengütürk). No official customer count",
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
-      "source": "https://tehrantelegraph.com/iran-shuts-offices-and-schools-again-on-saturday-and-asks-for-a-20-percent-cut-in-energy-use/",
-      "updated": "11:57 AM CT, Dec 13, 2026"
+      "source": "https://www.benguturk.com/dunya/iranda-enerji-krizi-sanayiyi-vurdu-bazi-bolgelerde-gunde-16-saat-elektrik-292849h",
+      "updated": "6:00 AM CT, Dec 15, 2026"
     },
     {
       "lat": 36.191,
