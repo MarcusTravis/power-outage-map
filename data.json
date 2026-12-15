@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 PM CT, Tuesday, December 15, 2026",
+  "as_of": "3:50 PM CT, Tuesday, December 15, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,24 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "115,182 customers out",
+      "affected": "91,453 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 PM CT",
+      "updated": "3:50 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 31.1761,
+      "lon": -99.3453,
+      "place": "Texas",
+      "region": "United States",
+      "cause": "",
+      "affected": "12,351 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/texas",
+      "updated": "2:05 PM CT"
     },
     {
       "lat": 47.3826,
@@ -20,23 +32,23 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "29,197 customers out",
+      "affected": "11,729 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
-      "updated": "1:59 AM CT"
+      "updated": "2:05 PM CT"
     },
     {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
+      "lat": 37.1661,
+      "lon": -119.4494,
+      "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "9,682 customers out",
+      "affected": "10,213 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/maine",
-      "updated": "1:59 AM CT"
+      "source": "https://poweroutage.us/area/state/california",
+      "updated": "2:05 PM CT"
     },
     {
       "lat": 18.338,
@@ -48,7 +60,7 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
-      "updated": "1:59 AM CT"
+      "updated": "2:05 PM CT"
     },
     {
       "lat": 42.9538,
@@ -56,23 +68,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,369 customers out",
+      "affected": "8,551 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:00 PM CT"
-    },
-    {
-      "lat": 47.0527,
-      "lon": -109.6333,
-      "place": "Montana",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,908 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/montana",
-      "updated": "1:00 PM CT"
+      "updated": "3:50 PM CT"
     },
     {
       "lat": 50.45,
