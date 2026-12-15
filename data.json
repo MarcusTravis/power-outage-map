@@ -1,5 +1,5 @@
 {
-  "as_of": "5:50 PM CT, Monday, December 14, 2026",
+  "as_of": "5:56 PM CT, Monday, December 14, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "89,805 customers out",
+      "affected": "92,600 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:00 PM CT",
+      "updated": "5:56 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "9,909 customers out",
+      "affected": "10,428 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "5:00 PM CT"
+      "updated": "5:56 PM CT"
     },
     {
       "lat": 18.338,
