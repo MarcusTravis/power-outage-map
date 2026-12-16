@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 AM CT, Wednesday, December 16, 2026",
+  "as_of": "11:55 AM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "As of the morning of Wed, Dec 16, Ukrenergo said new Russian strikes had left part of consumers without power in the Vinnytsia, Volyn, Dnipropetrovsk, Donetsk, Sumy, Kharkiv and Chernihiv regions, and that hourly outage schedules of 0.5 to 3.5 queues apply for all categories of consumers until the end of the day, with power-limitation schedules for industry (Ukrinform, 10:42 AM Kyiv time / 2:42 AM CT). After the Russian attack, 308 apartment buildings in Kyiv's Podilskyi district were left without heating (Ukrinform). Published Dec 16 schedules: 12 to 15 hours without power in Zaporizhzhia and its region (Akzent) and 4 to 8 hours in the Rivne region (Rivneoblenergo). No official nationwide customer count",
+      "affected": "As of the morning of Wed, Dec 16, Ukrenergo said Russian strikes had left part of consumers without power in the Vinnytsia, Volyn, Dnipropetrovsk, Donetsk, Sumy, Kharkiv and Chernihiv regions, with repairs under way where security allows; in most regions hourly outage schedules of 0.5 to 3.5 queues apply around the clock for all categories of consumers until the end of the day, with power-limitation schedules for industry (RBC-Ukraine, 10:27 AM Kyiv time / 2:27 AM CT). After the Russian attack, 308 apartment buildings in Kyiv's Podilskyi district were left without heating (Ukrinform). Published Dec 16 schedules: 12 to 15 hours without power in Zaporizhzhia and its region (Akzent) and 4 to 8 hours in the Rivne region (Rivneoblenergo). No official nationwide customer count",
       "start": "",
       "etr": "",
-      "source": "https://www.ukrinform.ua/rubric-economy/4195772-cerez-rosijski-udari-e-znestrumlenna-u-semi-oblastah-ukrenergo.html",
-      "updated": "5:51 AM CT, Dec 16, 2026"
+      "source": "https://www.rbc.ua/rus/news/7-oblastyah-znestrumlennya-cherez-obstrili-1797409633.html",
+      "updated": "11:55 AM CT, Dec 16, 2026"
     },
     {
       "lat": 48.45,
@@ -164,11 +164,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "ANDE said on Wed, Dec 16, that all medium-voltage lines affected by the storm in Asunción and the metropolitan area are fully back in service, and crews are now working on remaining individual low-voltage and service-drop cases, asking customers still without power to report them; 170 crews remain active until 100% of affected customers are restored (Diario HOY, 8:00 AM local / 5:00 AM CT). ANDE did not give an updated count of customers still out (about 50,000 as of 6:00 AM local Tue, Dec 15, per ABC Color)",
+      "affected": "About 10,000 ANDE customers were still without power on Wed, Dec 16, eight days after last week's storm, with 540,000 reconnected; major line repairs continue in Tacumbú (Fope), Loma Pytã (Puerto Botánico), Barrio Santa Ana (Bañado Sur) and the UNA campus in San Lorenzo, and Lambaré was the hardest-hit city (ANDE president Félix Sosa via La Nación, 12:16 PM local / 9:16 AM CT). ITAIPU added crews to help replace damaged transformers",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "40,000 to 42,000 customers between Tue, Dec 15 and Wed, Dec 16; remaining complex cases by Sat, Dec 19 (ANDE); times not stated",
-      "source": "https://www.hoy.com.py/nacionales/2026/12/16/ande-asegura-que-toda-la-media-tension-ya-esta-operativa-y-pide-registrar-reclamos-puntuales",
-      "updated": "5:51 AM CT, Dec 16, 2026"
+      "etr": "Thu, Dec 17, 2026 (ANDE expects all customers restored if weather holds)",
+      "source": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica/",
+      "updated": "11:55 AM CT, Dec 16, 2026"
     },
     {
       "lat": 23.113,
@@ -176,11 +176,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "Unión Eléctrica (UNE) forecast 1,045 MW available against a maximum demand of 2,750 MW at the evening peak on Tue, Dec 15, a deficit of 1,705 MW and an affectation of 1,735 MW if conditions hold. At 6:00 AM Cuba time (5:00 AM CT) availability was 1,045 MW against demand of 2,250 MW, with 1,064 MW affected; an affectation of 1,200 MW was estimated at midday. On Mon, Dec 14, the maximum affectation from the generation deficit was 1,695 MW at 6:50 PM. Four thermal units were out for breakdowns and three for maintenance, with thermal limitations of 432 MW (Cubadebate, citing UNE-MINEM). No total grid collapse reported Rotating generation-deficit cuts were reported on Havana circuits including C7 and C10 from 6:02 PM Cuba time (5:02 PM CT) (Empresa Eléctrica de La Habana, via CiberCuba).",
+      "affected": "Unión Eléctrica's Dec 16 report: at 6:00 AM Cuba time (5:00 AM CT) availability was 1,065 MW against demand of 1,980 MW, with 916 MW affected; for the evening peak UNE forecast 1,065 MW available against 2,750 MW demand, a deficit of 1,685 MW and an affectation of 1,715 MW. Maximum affectation on Dec 15 was 1,679 MW at 6:50 PM. Units 8 of Mariel, 1 of Santa Cruz, 2 of Felton and 6 of Renté are broken down (CiberCuba, citing UNE, 7:51 AM Cuba time / 6:51 AM CT). Nationwide rolling blackouts; no customer count",
       "start": "",
       "etr": "",
-      "source": "http://www.cubadebate.cu/noticias/2026/12/15/union-electrica-pronostica-una-afectacion-de-1735-mw-en-la-maxima-demanda-de-hoy/",
-      "updated": "11:52 PM CT, Dec 15, 2026"
+      "source": "https://www.cibercuba.com/apagones/sen/partes/2026/12/16/",
+      "updated": "11:55 AM CT, Dec 16, 2026"
     },
     {
       "lat": 35.689,
@@ -188,11 +188,11 @@
       "place": "Tehran and other provinces",
       "region": "Iran",
       "cause": "Fuel shortages for power plants; Tavanir electricity rationing",
-      "affected": "Tehran's distributor is running daily rotating two-hour cuts in four slots between 9 AM and 5 PM, with remote cutoffs for high-usage smart-meter customers (Mehr via The Hourly News). On Tue, Dec 15, the Iranian Electricity Industry Syndicate's secretary general said some industrial zones face cuts every day from 2 PM to 6 AM local (16 hours) and some factories are cut 2 to 3 days a week because of energy-saving measures and fuel shortages (Tasnim via Bengütürk). No official customer count",
+      "affected": "Tehran's distributor is running daily rotating two-hour cuts in four slots between 9 AM and 5 PM, with remote cutoffs for high-usage smart-meter customers (Mehr via The Hourly News). Some industrial parks face cuts from 2 PM until 6 AM the next day or on two to three days a week because power plants are short of gas, the Iranian Electricity Industry Syndicate's secretary Mehdi Masaeli said (Reuters via Tehran Telegraph, Dec 16). No official customer count",
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
-      "source": "https://www.benguturk.com/dunya/iranda-enerji-krizi-sanayiyi-vurdu-bazi-bolgelerde-gunde-16-saat-elektrik-292849h",
-      "updated": "6:00 AM CT, Dec 15, 2026"
+      "source": "https://tehrantelegraph.com/iran-gas-shortage-industrial-parks-power-cuts/",
+      "updated": "11:55 AM CT, Dec 16, 2026"
     },
     {
       "lat": 36.191,
@@ -219,16 +219,16 @@
       "updated": "6:05 PM CT, Dec 15, 2026"
     },
     {
-      "lat": 9.0765,
-      "lon": 7.3986,
-      "place": "Parts of the country",
+      "lat": 9.06,
+      "lon": 7.49,
+      "place": "Nationwide (Lagos, Abuja and all distribution zones)",
       "region": "Nigeria",
-      "cause": "Sharp grid generation drop on Dec 14; vandalised Benin-Egbin 330kV line; generation shortfall (NISO dismissed claims of a system-wide collapse)",
-      "affected": "After total grid generation fell to 476.7 MW on Mon, Dec 14 (Punch, citing niggrid.org), Power Minister Joseph Tegbe said power had been restored to many affected communities in Lagos, Ogun, Oyo, Kwara and the FCT after the Benin-Egbin 330kV line was repaired, but acknowledged some locations were still without power. Vanguard reported on Dec 16 that generation had risen to 4,020.41 MW from 20 plants but outages persisted across several parts of the country, with DisCo load allocation at 3,195 MW at 5:07 PM local. No official customer count",
-      "start": "Dec 14, 2026, about 5:40 AM CT (12:40 PM local)",
+      "cause": "National grid collapse after the Ughelli–Benin and Ughelli–Sapele 330kV lines and Okpai–Onitsha lines 1 and 2 tripped, removing 838.8 MW from the Delta and Okpai complexes and triggering further unit and line trips (NISO)",
+      "affected": "NISO confirmed a major grid outage at 1:05 PM WAT (6:05 AM CT) on Wed, Dec 16; grid data showed all 21 grid-connected generating companies at 0.00 MW from 2 PM WAT, down from about 3,765 MW at noon (Punch). An independent tracker's 2:09 PM WAT reading showed just 35 MW allocated across the 11 distribution companies, with Abuja, Ikeja, Eko, Port Harcourt, Enugu, Kano, Kaduna, Jos and Yola at zero (Okay News). NISO said restoration began immediately from the National Control Centre in Osogbo; full restoration not yet confirmed. No customer count",
+      "start": "6:05 AM CT, Dec 16, 2026",
       "etr": "",
-      "source": "https://lucky-wap-ams.op-mobile.opera.com/detail/1ac3fbf6261110en_ng?uid=ee8a1a618a4b5dfec2c25a859158e334&country=ng&language=en&category=politics&page=4",
-      "updated": "11:52 PM CT, Dec 15, 2026"
+      "source": "https://www.okaynews.com/nigeria-national-grid-power-disruption-35mw-december-16-2026/",
+      "updated": "11:55 AM CT, Dec 16, 2026"
     },
     {
       "lat": 19.616,
