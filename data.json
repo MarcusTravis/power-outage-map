@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 AM CT, Wednesday, December 16, 2026",
+  "as_of": "10:00 AM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "59,639 customers out",
+      "affected": "63,842 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 AM CT",
+      "updated": "10:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,366 customers out",
+      "affected": "8,334 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "9:00 AM CT"
+      "updated": "10:00 AM CT"
+    },
+    {
+      "lat": 33.8361,
+      "lon": -81.1637,
+      "place": "South Carolina",
+      "region": "United States",
+      "cause": "",
+      "affected": "5,134 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/south-carolina",
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/florida",
-      "updated": "2:00 AM CT"
-    },
-    {
-      "lat": 43.9336,
-      "lon": -120.5583,
-      "place": "Oregon",
-      "region": "United States",
-      "cause": "",
-      "affected": "3,768 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/oregon",
       "updated": "2:00 AM CT"
     },
     {
