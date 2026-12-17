@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 PM CT, Wednesday, December 16, 2026",
+  "as_of": "11:00 PM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "165,739 customers out",
+      "affected": "167,682 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 PM CT",
+      "updated": "11:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Maine",
       "region": "United States",
       "cause": "",
-      "affected": "50,014 customers out",
+      "affected": "53,977 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/maine",
-      "updated": "10:00 PM CT"
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 43.6805,
@@ -32,11 +32,11 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "17,834 customers out",
+      "affected": "18,850 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-hampshire",
-      "updated": "10:00 PM CT"
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -56,11 +56,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "11,567 customers out",
+      "affected": "11,380 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "10:00 PM CT"
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 18.338,
