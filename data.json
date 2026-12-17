@@ -1,5 +1,5 @@
 {
-  "as_of": "11:49 AM CT, Thursday, December 17, 2026",
+  "as_of": "12:00 PM CT, Thursday, December 17, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "159,573 customers out",
+      "affected": "155,652 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,18 +39,6 @@
       "updated": "2:05 AM CT"
     },
     {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "9,039 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "11:00 AM CT"
-    },
-    {
       "lat": 18.338,
       "lon": -64.894,
       "place": "U.S. Virgin Islands",
@@ -63,16 +51,28 @@
       "updated": "2:05 AM CT"
     },
     {
-      "lat": 38.9896,
-      "lon": -75.505,
-      "place": "Delaware",
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "5,236 customers out",
+      "affected": "8,872 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/delaware",
-      "updated": "2:05 AM CT"
+      "source": "https://massoutage.com/new-york",
+      "updated": "12:00 PM CT"
+    },
+    {
+      "lat": 43.9336,
+      "lon": -120.5583,
+      "place": "Oregon",
+      "region": "United States",
+      "cause": "",
+      "affected": "5,238 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/oregon",
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 50.45,
