@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 PM CT, Wednesday, December 16, 2026",
+  "as_of": "10:00 PM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "164,624 customers out",
+      "affected": "165,739 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 PM CT",
+      "updated": "10:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Maine",
       "region": "United States",
       "cause": "",
-      "affected": "41,676 customers out",
+      "affected": "50,014 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/maine",
-      "updated": "9:00 PM CT"
+      "updated": "10:00 PM CT"
     },
     {
       "lat": 43.6805,
@@ -32,11 +32,11 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "19,178 customers out",
+      "affected": "17,834 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-hampshire",
-      "updated": "9:00 PM CT"
+      "updated": "10:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -56,23 +56,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "13,411 customers out",
+      "affected": "11,567 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "9:00 PM CT"
+      "updated": "10:00 PM CT"
     },
     {
-      "lat": 44.0687,
-      "lon": -72.6658,
-      "place": "Vermont",
+      "lat": 18.338,
+      "lon": -64.894,
+      "place": "U.S. Virgin Islands",
       "region": "United States",
       "cause": "",
-      "affected": "12,299 customers out",
+      "affected": "8,989 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/vermont",
-      "updated": "9:00 PM CT"
+      "source": "https://poweroutage.us/area/state/virgin%20islands",
+      "updated": "2:06 PM CT"
     },
     {
       "lat": 50.45,
