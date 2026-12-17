@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 PM CT, Wednesday, December 16, 2026",
+  "as_of": "11:58 PM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,23 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "Ukrenergo said on Wed, Dec 16, that on Thu, Dec 17, scheduled outages will run around the clock in most regions, with hourly outage schedules of 1 to 3.5 queues for all categories of consumers and power-limitation schedules for industry, because of the consequences of enemy attacks on the energy system (Ukrenergo). As of the morning of Dec 16, Russian strikes had left part of consumers without power in the Vinnytsia, Volyn, Dnipropetrovsk, Donetsk, Sumy, Kharkiv and Chernihiv regions (Ukrinform). Kyiv's Dec 16 schedules left households without power for 10.5 to 14 hours depending on group (Sudovo-Yurydychna Gazeta via kyiv.news), and 308 apartment buildings in Kyiv's Podilskyi district were left without heating after the attack (Ukrinform). No official nationwide customer count",
+      "affected": "Ukrenergo says hourly outage schedules of 1 to 3.5 queues apply to all consumer categories nationwide on Thu, Dec 17, plus power-limitation schedules for industry; one queue is about four hours without power, so cuts can run 4 to 14 hours a day (UA.NEWS). Kyiv schedules published late Dec 16 show 10.5 to 15.5 hours of cuts across 60 queues (Focus via World Today News). No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://tgch.nl/ukrenergo/post",
-      "updated": "5:55 PM CT, Dec 16, 2026"
+      "source": "https://ua.news/en/ukraine/ukrenergo-prognozuie-do-14-godin-bez-svitla-17-grudnia",
+      "updated": "11:58 PM CT, Dec 16, 2026"
+    },
+    {
+      "lat": 46.482,
+      "lon": 30.723,
+      "place": "Odesa and Odesa region",
+      "region": "Odesa, Ukraine",
+      "cause": "Russian strikes damaged transmission lines feeding Odesa; Ukrenergo-ordered limits (DTEK Odesa Electric Grids)",
+      "affected": "DTEK published twelve queue schedules for Thu, Dec 17, with 4 to 14 hours of outages a day depending on queue (queues 1.1 and 1.2 face 14 hours); no official customer count (Focus via World Today News).",
+      "start": "",
+      "etr": "",
+      "source": "https://www.world-today-news.com/odesa-faces-up-to-14-hour-power-cuts-on-dec-17-as-russian-strikes-force-hourly-outage-schedules/",
+      "updated": "11:58 PM CT, Dec 16, 2026"
     },
     {
       "lat": 48.45,
@@ -104,11 +116,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "As of the morning of Wed, Dec 16, Ukrenergo listed the Kharkiv region among seven regions where part of consumers were without power after new Russian strikes (Ukrinform). Kharkivoblenergo's hourly schedule runs all day Wed, Dec 16, because of the grid situation caused by Russian shelling, with subqueues off for up to about 12 hours in total by the published hours; industry and business are on power-limitation schedules from 00:00 to 24:00 (Dumka, 9:04 AM Kyiv time / 1:04 AM CT)",
+      "affected": "Ukrenergo's updated Dec 17 data show Kharkiv city queues 1.2 and 6.1 set for 15 and 14.5 hours of cuts, and Kharkiv region queues 1.1, 1.2 and 5.1 for 15 hours each (Focus via World Today News). On Wed, Dec 16, Ukrenergo listed the Kharkiv region among seven regions where part of consumers were without power after new Russian strikes (Ukrinform).",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
-      "source": "https://dumka.media/ukr/suspilstvo/1797404688-koli-na-harkivshchini-vimikatimut-svitlo-16-grudnya-grafik-vidklyuchen",
-      "updated": "5:51 AM CT, Dec 16, 2026"
+      "source": "https://www.world-today-news.com/odesa-faces-up-to-14-hour-power-cuts-on-dec-17-as-russian-strikes-force-hourly-outage-schedules/",
+      "updated": "11:58 PM CT, Dec 16, 2026"
     },
     {
       "lat": 46.635,
@@ -224,11 +236,11 @@
       "place": "Nationwide (Lagos, Abuja and all distribution zones)",
       "region": "Nigeria",
       "cause": "National grid collapse after the Ughelli–Benin and Ughelli–Sapele 330kV lines and Okpai–Onitsha lines 1 and 2 tripped, removing 838.8 MW from the Delta and Okpai complexes and triggering further unit and line trips (NISO)",
-      "affected": "NISO confirmed a major grid outage at 1:05 PM WAT (6:05 AM CT) on Wed, Dec 16, after losing over 838.8 MW from a grid generation capacity of about 5,000 MW; allocation to the 11 distribution companies fell to 35 MW at 2:09 PM WAT from 3,014 MW earlier in the day. By 4:41 PM WAT (9:41 AM CT), five DisCos (Abuja 75 MW, Benin 30 MW, Eko 30 MW, Ibadan 90 MW, Ikeja 75 MW) were receiving a combined 300 MW as restoration got under way (BusinessDay). NISO grid data still showed several DisCos at zero allocation as of 8:48 PM WAT (1:48 PM CT) (Channels Television). Full restoration not yet confirmed. No customer count",
+      "affected": "NISO confirmed a major grid outage at 1:05 PM WAT (6:05 AM CT) on Wed, Dec 16, after losing over 838.8 MW from a grid generation capacity of about 5,000 MW; allocation to the 11 distribution companies fell to 35 MW at 2:09 PM WAT from 3,014 MW earlier. By 4:41 PM WAT (9:41 AM CT) five DisCos (Abuja, Benin, Eko, Ibadan, Ikeja) were receiving a combined 300 MW as restoration continued (BusinessDay). No full-restoration time stated.",
       "start": "6:05 AM CT, Dec 16, 2026",
       "etr": "",
-      "source": "https://www.channelstv.com/2026/12/16/national-grid-collapses-again-as-power-generation-drops/",
-      "updated": "5:55 PM CT, Dec 16, 2026"
+      "source": "https://businessday.ng/energy/article/niso-traces-grid-collapse-to-loss-of-839mw-from-delta-okpai-plants/",
+      "updated": "11:58 PM CT, Dec 16, 2026"
     },
     {
       "lat": 19.616,
