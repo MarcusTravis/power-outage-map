@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 PM CT, Wednesday, December 16, 2026",
+  "as_of": "9:00 PM CT, Wednesday, December 16, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,36 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "97,691 customers out",
+      "affected": "164,624 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "3:00 PM CT",
+      "updated": "9:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
+      "region": "United States",
+      "cause": "",
+      "affected": "41,676 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/maine",
+      "updated": "9:00 PM CT"
+    },
+    {
+      "lat": 43.6805,
+      "lon": -71.5811,
+      "place": "New Hampshire",
+      "region": "United States",
+      "cause": "",
+      "affected": "19,178 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-hampshire",
+      "updated": "9:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -27,52 +51,28 @@
       "updated": "2:06 PM CT"
     },
     {
-      "lat": 47.4501,
-      "lon": -100.4659,
-      "place": "North Dakota",
-      "region": "United States",
-      "cause": "",
-      "affected": "11,631 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/north-dakota",
-      "updated": "3:00 PM CT"
-    },
-    {
-      "lat": 18.338,
-      "lon": -64.894,
-      "place": "U.S. Virgin Islands",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,989 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/virgin%20islands",
-      "updated": "2:06 PM CT"
-    },
-    {
       "lat": 42.9538,
       "lon": -75.5268,
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,506 customers out",
+      "affected": "13,411 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "3:00 PM CT"
+      "updated": "9:00 PM CT"
     },
     {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
+      "lat": 44.0687,
+      "lon": -72.6658,
+      "place": "Vermont",
       "region": "United States",
       "cause": "",
-      "affected": "8,193 customers out",
+      "affected": "12,299 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/pennsylvania",
-      "updated": "2:06 PM CT"
+      "source": "https://massoutage.com/vermont",
+      "updated": "9:00 PM CT"
     },
     {
       "lat": 50.45,
