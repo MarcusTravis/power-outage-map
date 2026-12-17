@@ -1,5 +1,5 @@
 {
-  "as_of": "4:55 AM CT, Thursday, December 17, 2026",
+  "as_of": "5:49 AM CT, Thursday, December 17, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "Ukrenergo says hourly outage schedules of 1 to 3.5 queues apply to all consumer categories nationwide on Thu, Dec 17, plus power-limitation schedules for industry; one queue is about four hours without power, so cuts can run 4 to 14 hours a day (UA.NEWS). Kyiv schedules published late Dec 16 show 10.5 to 15.5 hours of cuts across 60 queues (Focus via World Today News). No official customer count.",
+      "affected": "Ukrenergo says hourly outage schedules of 1 to 3.5 queues apply around the clock to all consumer categories in most regions on Thu, Dec 17, plus power-limitation schedules for industry, due to the consequences of Russian attacks on the energy system (Ukrinform, 7:11 AM Kyiv time). As of the morning of Dec 16, consumers in seven regions were without power after new strikes. Kyiv schedules published late Dec 16 show 10.5 to 15.5 hours of cuts across 60 queues (Focus via World Today News). No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://ua.news/en/ukraine/ukrenergo-prognozuie-do-14-godin-bez-svitla-17-grudnia",
-      "updated": "11:58 PM CT, Dec 16, 2026"
+      "source": "https://www.ukrinform.ua/rubric-economy/4196061-grafiki-vidklucen-u-cetver-diatimut-u-bilsosti-oblastej.html",
+      "updated": "5:49 AM CT, Dec 17, 2026"
     },
     {
       "lat": 46.482,
@@ -176,11 +176,11 @@
       "place": "Asunción and Central department",
       "region": "Paraguay",
       "cause": "Severe storm with wind gusts of 100–120 km/h on the night of Tue, Dec 8; fallen trees and signs on power lines (ANDE)",
-      "affected": "About 10,000 ANDE customers were still without power on Wed, Dec 16, eight days after last week's storm, with 540,000 reconnected; major line repairs continue in Tacumbú (Fope), Loma Pytã (Puerto Botánico), Barrio Santa Ana (Bañado Sur) and the UNA campus in San Lorenzo, and Lambaré was the hardest-hit city (ANDE president Félix Sosa via La Nación, 12:16 PM local / 9:16 AM CT). ITAIPU added crews to help replace damaged transformers",
+      "affected": "ANDE says 540,000 of the 550,000 customers affected by the Dec 8 storm have been reconnected, leaving about 10,000 without power in Asunción and the Central department, mostly from low-voltage network and branch-line faults; about 170 crews are working in places including Tacumbú (FOPE), the UNA campus in San Lorenzo, Loma Pytã and Barrio Santa Ana (ANDE president Félix Sosa via RCC, Dec 16).",
       "start": "Night of Dec 8, 2026 (local time); medium-voltage lines went out between 7:33 PM and 10:42 PM local",
-      "etr": "Thu, Dec 17, 2026 (ANDE expects all customers restored if weather holds)",
-      "source": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica/",
-      "updated": "11:55 AM CT, Dec 16, 2026"
+      "etr": "Thu, Dec 17 to Fri, Dec 18, 2026 (ANDE expects 100% restored if good weather holds)",
+      "source": "https://rcc.com.py/nacionales/ande-promete-restablecer-el-100-del-servicio-electrico-entre-este-jueves-y-viernes/",
+      "updated": "5:49 AM CT, Dec 17, 2026"
     },
     {
       "lat": 23.113,
@@ -188,11 +188,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "Unión Eléctrica's Dec 16 report: at 6:00 AM Cuba time (5:00 AM CT) availability was 1,065 MW against demand of 1,980 MW, with 916 MW affected; for the evening peak UNE forecast 1,065 MW available against 2,750 MW demand, a deficit of 1,685 MW and an affectation of 1,715 MW. Maximum affectation on Dec 15 was 1,679 MW at 6:50 PM. Units 8 of Mariel, 1 of Santa Cruz, 2 of Felton and 6 of Renté are broken down (CiberCuba, citing UNE, 7:51 AM Cuba time / 6:51 AM CT). Nationwide rolling blackouts; no customer count",
+      "affected": "Unión Eléctrica's Dec 16 report: at 6:00 AM Cuba time (5:00 AM CT) availability was 1,065 MW against demand of 1,980 MW, with 916 MW affected; for the evening peak UNE forecast 1,065 MW available against 2,750 MW demand, a deficit of 1,685 MW and an affectation of 1,715 MW. Maximum affectation on Dec 15 was 1,679 MW at 6:50 PM. Units 8 of Mariel, 1 of Santa Cruz, 2 of Felton and 6 of Renté are broken down (CiberCuba, citing UNE, 7:51 AM Cuba time / 6:51 AM CT). Nationwide rolling blackouts; no customer count On Thu, Dec 17, the Havana electric company reported 70 distribution circuits affected, 183 MW, by the generation deficit at 3:13 AM Cuba time (2:13 AM CT) (CiberCuba).",
       "start": "",
       "etr": "",
       "source": "https://www.cibercuba.com/apagones/sen/partes/2026/12/16/",
-      "updated": "11:55 AM CT, Dec 16, 2026"
+      "updated": "5:49 AM CT, Dec 17, 2026"
     },
     {
       "lat": 35.689,
@@ -236,11 +236,11 @@
       "place": "Nationwide (Lagos, Abuja and all distribution zones)",
       "region": "Nigeria",
       "cause": "National grid collapse after the Ughelli–Benin and Ughelli–Sapele 330kV lines and Okpai–Onitsha lines 1 and 2 tripped, removing 838.8 MW from the Delta and Okpai complexes and triggering further unit and line trips (NISO)",
-      "affected": "NISO confirmed a major grid outage at 1:05 PM WAT (6:05 AM CT) on Wed, Dec 16, after losing over 838.8 MW from a grid generation capacity of about 5,000 MW; allocation to the 11 distribution companies fell to 35 MW at 2:09 PM WAT from 3,014 MW earlier. By 4:41 PM WAT (9:41 AM CT) five DisCos (Abuja, Benin, Eko, Ibadan, Ikeja) were receiving a combined 300 MW as restoration continued (BusinessDay). No full-restoration time stated.",
+      "affected": "NISO confirmed a major grid outage at 1:05 PM WAT (6:05 AM CT) on Wed, Dec 16, after the Ughelli–Benin, Ughelli–Sapele and Okpai–Onitsha lines tripped, removing 838.8 MW from a grid generation capacity of about 5,000 MW; allocation to the 11 distribution companies fell to 95 MW at 2:57 PM WAT from 3,014 MW earlier (TheCable/The Times Nigeria). Restoration is under way: NISO's dashboard showed 1,010 MW allocated at 9:45 PM WAT Dec 16 and 2,687 MW across all 11 DisCos at 6:07 AM WAT (11:07 PM CT Dec 16) on Thu, Dec 17, with the grid still recovering (Okay News). No full-restoration time stated.",
       "start": "6:05 AM CT, Dec 16, 2026",
       "etr": "",
-      "source": "https://businessday.ng/energy/article/niso-traces-grid-collapse-to-loss-of-839mw-from-delta-okpai-plants/",
-      "updated": "11:58 PM CT, Dec 16, 2026"
+      "source": "https://www.okaynews.com/okay-news-daily-briefing-december-17-grid-outage-revenue-abuja-gas/",
+      "updated": "5:49 AM CT, Dec 17, 2026"
     },
     {
       "lat": 19.616,
