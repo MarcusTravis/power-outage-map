@@ -1,5 +1,5 @@
 {
-  "as_of": "6:20 PM CT, Thursday, December 17, 2026",
+  "as_of": "7:00 PM CT, Thursday, December 17, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "116,257 customers out",
+      "affected": "122,992 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:20 PM CT",
+      "updated": "7:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,6 +39,18 @@
       "updated": "2:00 PM CT"
     },
     {
+      "lat": 37.4316,
+      "lon": -78.6569,
+      "place": "Virginia",
+      "region": "United States",
+      "cause": "",
+      "affected": "9,223 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/virginia",
+      "updated": "7:00 PM CT"
+    },
+    {
       "lat": 18.338,
       "lon": -64.894,
       "place": "U.S. Virgin Islands",
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/new%20york",
-      "updated": "2:00 PM CT"
-    },
-    {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
-      "region": "United States",
-      "cause": "",
-      "affected": "6,957 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
       "updated": "2:00 PM CT"
     },
     {
