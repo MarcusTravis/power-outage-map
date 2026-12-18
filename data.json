@@ -1,5 +1,5 @@
 {
-  "as_of": "11:00 AM CT, Friday, December 18, 2026",
+  "as_of": "11:54 AM CT, Friday, December 18, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "Ukrenergo said on the evening of Thu, Dec 17, that round-the-clock scheduled outages would be in force in most regions on Fri, Dec 18: power-limitation schedules for industry and hourly outage schedules of 1 to 3.5 queues for all consumer categories, caused by the consequences of Russian attacks on the energy system. On Fri, Dec 18, the Energy Ministry said that after continued Russian attacks on energy infrastructure over the previous day, part of consumers remained without power as of the morning in the Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Poltava, Rivne, Kharkiv and Kherson regions, and that repeat attacks and constant air-raid alerts complicate repair work and prolong restoration (Energy Ministry via UNIAN, 11:22 AM Kyiv time). OBOZ.UA reported the same morning that hourly outages were in force in most regions, with emergency outages reported only in part of Vinnytsia, and that hourly schedules run from 00:00 to 23:59 in most regions with limits planned at 1 to 3.5 queues, the same as the day before (OBOZ.UA, updated 12:11 PM Kyiv time). No official customer count.",
+      "affected": "Ukrenergo said on the evening of Thu, Dec 17, that round-the-clock scheduled outages would be in force in most regions on Fri, Dec 18: power-limitation schedules for industry and hourly outage schedules of 1 to 3.5 queues for all consumer categories, caused by the consequences of Russian attacks on the energy system. On Fri, Dec 18, the Energy Ministry said that after continued Russian attacks on energy infrastructure over the previous day, part of consumers remained without power as of the morning in the Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Poltava, Rivne, Kharkiv and Kherson regions, and that repeat attacks and constant air-raid alerts complicate repair work and prolong restoration (Energy Ministry via UNIAN, 11:22 AM Kyiv time); Ukrenergo's own morning statement listed the same seven regions (Ukrinform, 11:01 AM Kyiv time). OBOZ.UA reported on Dec 18 that hourly outages were in force in most regions, with emergency outages reported only in part of Vinnytsia, and that hourly schedules run from 00:00 to 23:59 in most regions with limits planned at 1 to 3.5 queues, the same as the day before (OBOZ.UA, updated 4:41 PM Kyiv time). In the evening of Dec 18, Ukrenergo said that tomorrow, Sat, Dec 19, round-the-clock planned outages will again be in force in most regions: power-limitation schedules for industry and hourly outage schedules of 1 to 3.5 queues for all consumer categories, because of the consequences of hostile attacks on the energy system (Ukrenergo Telegram, 7:42 PM Kyiv time). At 7:51 PM Kyiv time (11:51 AM CT) on Dec 18, the gpv-ua tracker showed 134 of 306 queues without power in 17 regions, with emergency outages in one more region. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-oblenerho-rozkryly-hrafiky-vidklyuchen-svitla-v-ukrayini-yaka-sytuatsiya-v-enerhetytsi-18-hrudnya-18-12-2026.html",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "source": "https://t.me/s/Ukrenergo",
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 49.233,
@@ -92,11 +92,11 @@
       "place": "Vinnytsia region",
       "region": "Vinnytsia, Ukraine",
       "cause": "Massive overnight Russian attack on energy infrastructure (Vinnytsia regional military administration)",
-      "affected": "Regional head Natalia Zabolotna said the enemy launched a massive attack on energy facilities in the region overnight into Thu, Dec 17, and services are working to restore electricity (Ukrinform). On Fri, Dec 18, OBOZ.UA reported that because of equipment damage, hourly outage schedules are not in force in part of Vinnytsia, where emergency outage schedules apply instead, with roughly 2 hours with power and 6 hours without (OBOZ.UA, updated 12:11 PM Kyiv time). As of 12:29 PM Kyiv time on Dec 18, Alerts Energy listed hourly outage schedules in force in the Vinnytsia region, with queues scheduled for about 8 to 11.5 hours without power over the day, plus local emergency outages. No official customer count.",
+      "affected": "Regional head Natalia Zabolotna said the enemy launched a massive attack on energy facilities in the region overnight into Thu, Dec 17, and services are working to restore electricity (Ukrinform). On Fri, Dec 18, OBOZ.UA reported that because of equipment damage, hourly outage schedules are not in force in part of Vinnytsia, where emergency outage schedules apply instead, with roughly 2 hours with power and 6 hours without; Vinnytsiaoblenergo said the emergency schedules would apply until the damage is repaired (OBOZ.UA, updated 4:41 PM Kyiv time; Novyny Vinnytsi, Dec 18). As of about 7:50 PM Kyiv time on Dec 18, Alerts Energy listed hourly outage schedules in force in the Vinnytsia region (latest operator update 6:46 PM Kyiv time), and the gpv-ua tracker showed Vinnytsiaoblenergo's Dec 18 schedules giving queues about 6 to 10.5 hours without power over the day, with 4 of 12 queues off at that time. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/vinnytska-oblast/vinnytsiaoblenergo",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 46.482,
@@ -104,11 +104,11 @@
       "place": "Odesa and Odesa region",
       "region": "Odesa, Ukraine",
       "cause": "Russian strikes damaged transmission lines feeding Odesa; Ukrenergo-ordered limits (DTEK Odesa Electric Grids)",
-      "affected": "Stabilization (scheduled hourly) outages are in force in Odesa and the Odesa region on Fri, Dec 18, covering all 12 groups. DTEK Odesa Electric Grids' schedule, updated 8:11 AM Kyiv time on Dec 18, sets outages of 3.5 hours (group 5.1) to 13 hours (group 1.2) per group (grad.ua). Later on Dec 18, OBOZ.UA, citing unofficial services because DTEK did not publish a general schedule, listed group totals of about 8 to 12 hours (OBOZ.UA, updated 12:11 PM Kyiv time). No official customer count.",
+      "affected": "Stabilization (scheduled hourly) outages are in force in Odesa and the Odesa region on Fri, Dec 18, covering all 12 groups. DTEK Odesa Electric Grids' schedule, updated 8:11 AM Kyiv time on Dec 18, set outages of 3.5 hours (group 5.1) to 13 hours (group 1.2) per group (grad.ua). Later on Dec 18, OBOZ.UA, citing unofficial services because DTEK did not publish a general schedule, listed group totals of about 8 to 12 hours (OBOZ.UA, updated 4:41 PM Kyiv time). As of 7:50 PM Kyiv time on Dec 18, the gpv-ua tracker, using DTEK Odesa Electric Grids data (schedule changed 6:50 PM Kyiv time), showed outages of 6.5 hours (group 5.1) to 13 hours (groups 1.1 and 1.2) per group for the day, with 4 of 12 groups without power at that time. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://grad.ua/blackout/106418-vidkljuchennja-svitla-18-grudnja-grafik-dlja-odesi-ta-oblasti-za-grupami.html",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 48.45,
@@ -116,11 +116,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Emergency in the power system on the evening of Dec 10; damage from Russian attacks on energy equipment (DTEK, Ukrenergo)",
-      "affected": "On Fri, Dec 18, OBOZ.UA reported stabilization outages by schedule in the Dnipropetrovsk region, with no general schedule by group because each building has its own schedule published by DTEK (OBOZ.UA, updated 12:11 PM Kyiv time). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Dnipropetrovsk region, among seven regions, after continued Russian attacks on energy infrastructure (UNIAN, 11:22 AM Kyiv time). For Fri, Dec 18, Focus reported schedules covering all 12 queues with about 15.5 to 17 hours of outages a day, the longest 17 hours for queues 3.1, 3.2, 4.1 and 4.2 (Focus, 11:04 PM Kyiv time Dec 17). No official customer count.",
+      "affected": "On Fri, Dec 18, OBOZ.UA reported stabilization outages by schedule in the Dnipropetrovsk region, with no general schedule by group because each building has its own schedule published by DTEK (OBOZ.UA, updated 4:41 PM Kyiv time). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Dnipropetrovsk region, among seven regions, after continued Russian attacks on energy infrastructure (UNIAN, 11:22 AM Kyiv time). As of 7:51 PM Kyiv time on Dec 18, the gpv-ua tracker showed DTEK Dnipro Electric Networks' Dec 18 schedules (changed 2:51 PM Kyiv time) giving queues about 10 to 17.5 hours without power over the day, with 11 of 18 queues off at that time. For Fri, Dec 18, Focus reported schedules covering all 12 queues with about 15.5 to 17 hours of outages a day, the longest 17 hours for queues 3.1, 3.2, 4.1 and 4.2 (Focus, 11:04 PM Kyiv time Dec 17). No official customer count.",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
       "source": "https://focus.ua/uk/economics/778707-vidklyuchennya-svitla-18-grudnya-zyavilisya-grafiki-dtek-ta-inshi-novini-ukrayini",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 49.993,
@@ -128,11 +128,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; emergency outages ordered by Ukrenergo",
-      "affected": "Kharkivoblenergo said hourly outage schedules will be in force across the Kharkiv region around the clock on Fri, Dec 18, on Ukrenergo's orders because of the difficult situation in the power system caused by Russian strikes, with power-limitation schedules for industry and business (Suspilne Kharkiv, 9:35 PM Kyiv time Dec 17). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Kharkiv region, among seven regions (UNIAN, 11:22 AM Kyiv time). The Kharkiv region schedule published on Dec 18 runs from 7 hours (queues 5.1, 5.2 and 6.1) to 17 hours (queue 1.1) of cuts a day (OBOZ.UA, updated 12:11 PM Kyiv time). No official customer count.",
+      "affected": "Kharkivoblenergo said hourly outage schedules will be in force across the Kharkiv region around the clock on Fri, Dec 18, on Ukrenergo's orders because of the difficult situation in the power system caused by Russian strikes, with power-limitation schedules for industry and business (Suspilne Kharkiv, 9:35 PM Kyiv time Dec 17). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Kharkiv region, among seven regions (UNIAN, 11:22 AM Kyiv time). The Kharkiv region schedule published on Dec 18 runs from 7 hours (queues 5.1, 5.2 and 6.1) to 17 hours (queue 1.1) of cuts a day (OBOZ.UA, updated 4:41 PM Kyiv time). As of 7:46 PM Kyiv time on Dec 18, the gpv-ua tracker showed the same range of 7 to 17 hours per queue, with 7 of 12 queues without power at that time. No official customer count.",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
       "source": "https://suspilne.media/kharkiv/1466961-grafik-vidklucen-svitla-u-harkivskij-oblasti-na-18-grudna-rozklad-po-cergah/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 46.635,
@@ -140,11 +140,11 @@
       "place": "Kherson city",
       "region": "Kherson, Ukraine",
       "cause": "Damage to energy infrastructure from Russian attacks; Kherson CHP plant knocked out for the winter (city military administration; UNIAN)",
-      "affected": "On Fri, Dec 18, the Kherson city military administration said that because of damage to power networks, power in Kherson may be cut outside the emergency outage schedules, and that resilience points are open for residents (Kherson Online, 18.12.2026). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Kherson region, among seven regions, after continued Russian attacks on energy infrastructure (UNIAN, 11:22 AM Kyiv time). On the afternoon of Thu, Dec 17, the city military administration said part of the Kherson community was left without power because of damage to power networks, with supply to be restored no earlier than the morning of Fri, Dec 18; emergency outages also continued in the city on Dec 17, with queues cut about three hours at a time (Suspilne). No restoration confirmation for the affected part of the city had been found as of midday Dec 18 (Kyiv time). No official customer count.",
+      "affected": "On Fri, Dec 18, the Kherson city military administration said that because of damage to power networks, power in Kherson may be cut outside the emergency outage schedules, and that resilience points are open for residents (Kherson Online, 18.12.2026). The Energy Ministry said that as of the morning of Dec 18, part of consumers remained without power in the Kherson region, among seven regions, after continued Russian attacks on energy infrastructure (UNIAN, 11:22 AM Kyiv time). On the afternoon of Thu, Dec 17, the city military administration said part of the Kherson community was left without power because of damage to power networks, with supply to be restored no earlier than the morning of Fri, Dec 18; emergency outages also continued in the city on Dec 17, with queues cut about three hours at a time (Suspilne). No restoration confirmation for the affected part of the city had been found as of the evening of Dec 18 (Kyiv time). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://khersonline.net/ofitsiyno/zhyteliv-khersona-poperedyly-pro-mozhlyvi-vidklyuchennya-svitla-poza/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 44.952,
@@ -152,11 +152,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "Power deficit and system-operator consumption restrictions (Krymenergo, per Russian media)",
-      "affected": "On Fri, Dec 18, power-consumption restrictions remained in force across Crimea on the orders of Russia's federal System Operator, with outages lasting an estimated three to nine hours (Krymenergo via RIA Novosti Crimea, 8:42 AM Moscow time). In Sevastopol, Sevastopolenergo again imposed temporary supply restrictions from the morning of Dec 18, supplying power on a '2 on, 6 off' schedule until further notice (RIA Novosti Crimea). The occupation administration of Crimea's Chornomorske district said on Dec 18 that a temporary outage schedule of 3 hours off and 6 hours on was in effect, with limits or increases in supply changing hourly (crimea-news.com, 10:18 AM). Krymenergo did not give a customer count.",
+      "affected": "On Fri, Dec 18, power-consumption restrictions remained in force across Crimea on the orders of Russia's federal System Operator, with outages lasting an estimated three to six hours (Krymenergoinform via AiF Crimea, 12:18 PM Moscow time); an earlier morning report had put the estimated duration at three to nine hours (Krymenergo via RIA Novosti Crimea, 8:42 AM Moscow time). The occupation head of Crimea's government, Yuri Gotsanyuk, said on Dec 18 that an emergency on the power grids linked to 'external influences' had shifted outage schedules, so that periods without electricity in municipalities from 11:00 to 20:00 were extended beyond plan (AiF Crimea, 12:18 PM Moscow time). In Sevastopol, Sevastopolenergo again imposed temporary supply restrictions from the morning of Dec 18, supplying power on a '2 on, 6 off' schedule until further notice (RIA Novosti Crimea, 7:24 AM). The occupation administration of Crimea's Chornomorske district said on Dec 18 that a temporary outage schedule of 3 hours off and 6 hours on was in effect, with limits or increases in supply changing hourly (crimea-news.com, 10:18 AM). Krymenergo did not give a customer count.",
       "start": "Nov 25, 2026 (restriction regime, per occupation officials)",
       "etr": "End of the heating season (occupation head Sergei Aksyonov, Dec 7); no date given",
       "source": "https://crimea-news.com/society/2026/12/18/2157918.html",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 48.948,
@@ -164,11 +164,11 @@
       "place": "Kreminna, Sievierodonetsk, Lysychansk, Starobilsk and other districts",
       "region": "Russian-occupied Luhansk region, Ukraine",
       "cause": "Attack on energy infrastructure (occupation head Leonid Pasechnik)",
-      "affected": "On Mon, Dec 14, occupation head Leonid Pasechnik said energy infrastructure in the occupied Luhansk region had been attacked, with power outages in Sievierodonetsk and Lysychansk and in the Starobilsk, Bilovodsk and Novopskov municipal districts (Novosti Donbassa). On Wed, Dec 16, occupied Kreminna was without power for a second day, and residents of some Kreminna district settlements had been without power for more than a week (Realna Gazeta). On Thu, Dec 17, power cuts continued in occupied Kreminna, and occupation 'people's council' representative Yuriy Yurov said he hoped supply in the Kreminna area could be restored in the coming days, mentioning the New Year as a reference point but giving no date (Realna Gazeta, 12:38 PM Kyiv time). No official customer count. No newer restoration update found as of the early morning of Fri, Dec 18 (Kyiv time).",
+      "affected": "On Mon, Dec 14, occupation head Leonid Pasechnik said energy infrastructure in the occupied Luhansk region had been attacked, with power outages in Sievierodonetsk and Lysychansk and in the Starobilsk, Bilovodsk and Novopskov municipal districts (Novosti Donbassa). On Wed, Dec 16, occupied Kreminna was without power for a second day, and residents of some Kreminna district settlements had been without power for more than a week (Realna Gazeta). On Thu, Dec 17, power cuts continued in occupied Kreminna, and occupation 'people's council' representative Yuriy Yurov said he hoped supply in the Kreminna area could be restored in the coming days, mentioning the New Year as a reference point but giving no date (Realna Gazeta, 12:38 PM Kyiv time). No official customer count. No newer restoration update found as of the evening of Fri, Dec 18 (Kyiv time).",
       "start": "Dec 14, 2026, afternoon (local time)",
       "etr": "",
       "source": "https://novosti.dn.ua/ru/news-ru/412136-pasechnyk-zayavyl-ob-udare-po-energetyke-na-okkupyrovannoj-luganshhyne-bez-sveta-zhytely-severskodoneczka-y-lysychanska/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 23.113,
@@ -176,11 +176,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation-capacity deficit; thermal units out for breakdowns and maintenance (Unión Eléctrica)",
-      "affected": "Unión Eléctrica's Dec 17 report, still the latest national figures available: at 6:00 AM Cuba time (5:00 AM CT) availability was 1,085 MW against demand of 2,110 MW; for the evening peak UNE forecast 1,085 MW available against 2,720 MW demand, a deficit of 1,635 MW and expected affectation of 1,665 MW. The maximum affectation on Dec 16 was 1,614 MW at 6:00 PM. As of 6:13 AM Cuba time on Fri, Dec 18, CiberCuba said UNE's Dec 18 report did not yet contain enough figures. Electric companies reported deficit-related outages on circuits in Havana and Camagüey from the early morning of Dec 18, including Havana circuits from 3:33 AM and 5:00 AM and Camagüey circuits from 5:27 AM; Villa Clara's utility reported 180 MW affected in that province, and Camagüey reported 64 MW affected by the generation-capacity deficit (CiberCuba). No official customer count.",
+      "affected": "Unión Eléctrica's Dec 18 report: at 6:00 AM Cuba time (5:00 AM CT) availability was 1,090 MW against demand of 2,093 MW, with 1,073 MW affected; for the midday hours UNE estimated an affectation of 1,100 MW, and for the evening peak it forecast 1,130 MW available against 2,760 MW demand, a deficit of 1,630 MW and expected affectation of 1,660 MW (UNE via Cubadebate and CiberCuba, Dec 18). The maximum affectation on Dec 17 was 1,715 MW at 6:50 PM, and service was affected by the capacity deficit during all 24 hours of Dec 17, including the early morning. Thermal generation limitations total 473 MW, with units at Renté, Nuevitas and Cienfuegos in maintenance and units at Santa Cruz, Felton and Renté broken down; UNE expected Renté unit 3 (40 MW) to come online on Dec 18. Havana's electric company reported local outages linked to the generation deficit on several circuits, including A1440, SR830 and MB920, and restorations on various Havana and Camagüey circuits through the morning; Guantánamo's electric company reported a provincial affectation of 35 MW with 19 MW served (CiberCuba, Dec 18). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.cibercuba.com/apagones/2026/12/18/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 35.689,
@@ -192,7 +192,7 @@
       "start": "Nov 22, 2026 (per Tavanir announcement)",
       "etr": "",
       "source": "https://tehrantelegraph.com/iran-gas-shortage-industrial-parks-power-cuts/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 36.191,
@@ -204,7 +204,7 @@
       "start": "Night of Nov 8, 2026 (local time)",
       "etr": "By January 2027 (Runaki); no exact date",
       "source": "https://thenewregion.com/posts/7393",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 10.067,
@@ -216,7 +216,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.lanacion.com.ar/agencias/desesperados-por-electricidad-venezolanos-esperan-que-barcazas-alivien-cortes-de-energia-nid14122026/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 19.616,
@@ -228,7 +228,7 @@
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": -26.2,
@@ -240,7 +240,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.eskom.co.za/eskoms-sustained-generation-recovery-strengthens-south-africas-energy-security-eaf-at-a-six-year-high-of-67-87-7-879mw-surplus-capacity-94-reduction-in-load-reduction-and-improved/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 9.076,
@@ -248,11 +248,11 @@
       "place": "Nationwide",
       "region": "Nigeria",
       "cause": "National grid disturbance after a sudden loss of generation; NISO says sabotage or external interference cannot be ruled out",
-      "affected": "Nigeria's national grid suffered a system disturbance at 1:26 PM local time (6:26 AM CT) on Thu, Dec 17, the second collapse in less than 24 hours, causing widespread disruption of electricity supply (Nigerian Independent System Operator). Generation fell from 3,516.57 MW at 1:00 PM to 254.80 MW at 2:00 PM and 15.60 MW at 3:00 PM, and stood at 15.80 MW at 4:00 PM; the distribution load profile at 4:05 PM showed the 11 distribution companies receiving a combined 85 MW (Guardian Nigeria, citing NISO data). In a statement issued at 5:02 PM on Dec 17, NISO said supply had been restored to parts of Abuja, Lagos, Benin, Onitsha and Lokoja, with efforts ongoing to fully restore supply elsewhere. No statement confirming full restoration had been found as of the morning of Fri, Dec 18 (CT). No official customer count.",
+      "affected": "Nigeria's national grid suffered a system disturbance at 1:26 PM local time (6:26 AM CT) on Thu, Dec 17, the second collapse in less than 24 hours, causing widespread disruption of electricity supply (Nigerian Independent System Operator). Generation fell from 3,516.57 MW at 1:00 PM to 254.80 MW at 2:00 PM and 15.60 MW at 3:00 PM, and stood at 15.80 MW at 4:00 PM; the distribution load profile at 4:05 PM showed the 11 distribution companies receiving a combined 85 MW (Guardian Nigeria, citing NISO data). In a statement issued at 5:02 PM on Dec 17, NISO said supply had been restored to parts of Abuja, Lagos, Benin, Onitsha and Lokoja, with efforts ongoing to fully restore supply elsewhere. Reports published on Fri, Dec 18, including Vanguard's 'NISO promises full restoration after fresh disturbance', still described restoration as ongoing, and no statement confirming full restoration had been found as of midday Fri, Dec 18 (CT). No official customer count.",
       "start": "1:26 PM local time, Dec 17, 2026 (6:26 AM CT)",
       "etr": "",
       "source": "https://dailytrust.com/outages-as-grid-collapses-twice-in-24-hours/",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
     },
     {
       "lat": 4.279,
@@ -264,7 +264,19 @@
       "start": "Dec 15, 2026",
       "etr": "About 12 days of repairs (SNEL, Dec 17); no exact date",
       "source": "https://www.radiookapi.net/2026/12/17/actualite/societe/gbadolite-privee-delectricite-la-suite-dune-panne-la-centrale-de-mobayi",
-      "updated": "5:55 AM CT, Dec 18, 2026"
+      "updated": "11:54 AM CT, Dec 18, 2026"
+    },
+    {
+      "lat": -4.183,
+      "lon": 39.467,
+      "place": "Likoni, Diani, Kwale, Msambweni and Lungalunga",
+      "region": "Mombasa and Kwale counties, Kenya",
+      "cause": "Collapse of another transmission tower on the Rabai-Galu 132kV line, weakened by earlier vandalism, during reinforcement works (Kenya Power)",
+      "affected": "Kenya Power said that after the vandalism of the KETRACO-owned Rabai-Galu 132kV transmission line on Dec 14, 2026, another tower collapsed at 6:00 PM local time on Thu, Dec 17, during ongoing reinforcement works, again disrupting electricity supply to Likoni and environs (including Shelly Beach, Ngombeni, Dongo Kundu and Mtongwe), Diani and environs, Kwale Town and environs, Msambweni and environs, and Lungalunga and environs, in Mombasa and Kwale counties; it said KETRACO and Kenya Power teams were working around the clock to restore supply (Kenya Power statement, Dec 17). Reports on the morning of Fri, Dec 18, described the outage as prolonged, and authorities had not given a firm timeline for full restoration (Pulse Kenya, 9:34 AM EAT). No official customer count.",
+      "start": "About 6:00 PM local time, Dec 17, 2026 (9:00 AM CT)",
+      "etr": "",
+      "source": "https://www.pulse.co.ke/story/kenya-power-lists-coastal-towns-facing-prolonged-blackout-2026121806340751533",
+      "updated": "11:54 AM CT, Dec 18, 2026"
     }
   ]
 }
