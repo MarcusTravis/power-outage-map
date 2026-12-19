@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 PM CT, Saturday, December 19, 2026",
+  "as_of": "12:40 PM CT, Saturday, December 19, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "46,662 customers out",
+      "affected": "45,888 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:00 PM CT",
+      "updated": "12:40 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,325 customers out",
+      "affected": "8,326 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "12:00 PM CT"
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 37.1661,
@@ -44,23 +44,11 @@
       "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "4,225 customers out",
+      "affected": "4,724 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:06 AM CT"
-    },
-    {
-      "lat": 31.1761,
-      "lon": -99.3453,
-      "place": "Texas",
-      "region": "United States",
-      "cause": "",
-      "affected": "3,448 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/texas",
-      "updated": "12:00 PM CT"
+      "source": "https://massoutage.com/california",
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 45.3695,
@@ -73,6 +61,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/maine",
       "updated": "2:06 AM CT"
+    },
+    {
+      "lat": 40.9133,
+      "lon": -77.8467,
+      "place": "Pennsylvania",
+      "region": "United States",
+      "cause": "",
+      "affected": "2,630 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/pennsylvania",
+      "updated": "12:40 PM CT"
     },
     {
       "lat": 50.45,
