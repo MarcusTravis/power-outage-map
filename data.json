@@ -1,5 +1,5 @@
 {
-  "as_of": "8:55 AM CT, Saturday, December 19, 2026",
+  "as_of": "9:40 AM CT, Saturday, December 19, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "48,381 customers out",
+      "affected": "46,813 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:55 AM CT",
+      "updated": "9:40 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,23 +32,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,324 customers out",
+      "affected": "8,348 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "8:55 AM CT"
-    },
-    {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
-      "region": "United States",
-      "cause": "",
-      "affected": "4,307 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/maine",
-      "updated": "8:55 AM CT"
+      "updated": "9:40 AM CT"
     },
     {
       "lat": 37.1661,
@@ -63,16 +51,28 @@
       "updated": "2:06 AM CT"
     },
     {
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
+      "region": "United States",
+      "cause": "",
+      "affected": "3,891 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/maine",
+      "updated": "9:40 AM CT"
+    },
+    {
       "lat": 47.3826,
       "lon": -120.4472,
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "3,705 customers out",
+      "affected": "3,737 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/washington",
-      "updated": "8:55 AM CT"
+      "updated": "9:40 AM CT"
     },
     {
       "lat": 50.45,
