@@ -1,5 +1,5 @@
 {
-  "as_of": "11:55 AM CT, Sunday, December 20, 2026",
+  "as_of": "3:00 PM CT, Sunday, December 20, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,12 +7,36 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "46,945 customers out",
+      "affected": "85,287 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 AM CT",
+      "updated": "3:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
+    },
+    {
+      "lat": 47.3826,
+      "lon": -120.4472,
+      "place": "Washington",
+      "region": "United States",
+      "cause": "",
+      "affected": "20,237 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/washington",
+      "updated": "3:00 PM CT"
+    },
+    {
+      "lat": 43.9336,
+      "lon": -120.5583,
+      "place": "Oregon",
+      "region": "United States",
+      "cause": "",
+      "affected": "19,764 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/oregon",
+      "updated": "3:00 PM CT"
     },
     {
       "lat": 18.338,
@@ -24,7 +48,7 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
-      "updated": "2:02 AM CT"
+      "updated": "2:06 PM CT"
     },
     {
       "lat": 42.9538,
@@ -32,23 +56,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,342 customers out",
+      "affected": "8,433 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "10:00 AM CT"
-    },
-    {
-      "lat": 28.6305,
-      "lon": -82.4497,
-      "place": "Florida",
-      "region": "United States",
-      "cause": "",
-      "affected": "7,083 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/florida",
-      "updated": "10:00 AM CT"
+      "updated": "3:00 PM CT"
     },
     {
       "lat": 37.1661,
@@ -56,23 +68,11 @@
       "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "3,073 customers out",
+      "affected": "4,684 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/california",
-      "updated": "10:00 AM CT"
-    },
-    {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
-      "region": "United States",
-      "cause": "",
-      "affected": "2,595 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/pennsylvania",
-      "updated": "10:00 AM CT"
+      "source": "https://poweroutage.us/area/state/california",
+      "updated": "2:06 PM CT"
     },
     {
       "lat": 50.45,
