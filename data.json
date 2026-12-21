@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 AM CT, Monday, December 21, 2026",
+  "as_of": "10:00 AM CT, Monday, December 21, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "615,536 customers out",
+      "affected": "627,804 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 AM CT",
+      "updated": "10:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -51,6 +51,18 @@
       "updated": "2:09 AM CT"
     },
     {
+      "lat": 44.6243,
+      "lon": -89.9941,
+      "place": "Wisconsin",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,894 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/wisconsin",
+      "updated": "10:00 AM CT"
+    },
+    {
       "lat": 18.338,
       "lon": -64.894,
       "place": "U.S. Virgin Islands",
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/virgin%20islands",
       "updated": "2:09 AM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,440 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "9:00 AM CT"
     },
     {
       "lat": 50.45,
