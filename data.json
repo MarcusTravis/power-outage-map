@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 PM CT, Tuesday, December 22, 2026",
+  "as_of": "12:50 PM CT, Tuesday, December 22, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "249,788 customers out",
+      "affected": "250,177 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:00 PM CT",
+      "updated": "12:50 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -56,23 +56,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,357 customers out",
+      "affected": "8,437 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "12:00 PM CT"
+      "updated": "12:50 PM CT"
     },
     {
-      "lat": 40.9133,
-      "lon": -77.8467,
-      "place": "Pennsylvania",
+      "lat": 31.1761,
+      "lon": -99.3453,
+      "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "2,730 customers out",
+      "affected": "3,831 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/pennsylvania",
-      "updated": "12:00 PM CT"
+      "source": "https://massoutage.com/texas",
+      "updated": "12:50 PM CT"
     },
     {
       "lat": 50.45,
