@@ -1,5 +1,5 @@
 {
-  "as_of": "12:50 PM CT, Tuesday, December 22, 2026",
+  "as_of": "2:00 PM CT, Tuesday, December 22, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "250,177 customers out",
+      "affected": "184,070 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:50 PM CT",
+      "updated": "2:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,23 +20,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "171,220 customers out",
+      "affected": "122,295 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
-      "updated": "2:00 AM CT"
-    },
-    {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
-      "region": "United States",
-      "cause": "",
-      "affected": "22,499 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:00 AM CT"
+      "updated": "2:04 PM CT"
     },
     {
       "lat": 43.9336,
@@ -44,23 +32,11 @@
       "place": "Oregon",
       "region": "United States",
       "cause": "",
-      "affected": "21,649 customers out",
+      "affected": "11,383 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/oregon",
-      "updated": "2:00 AM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,437 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "12:50 PM CT"
+      "updated": "2:04 PM CT"
     },
     {
       "lat": 31.1761,
@@ -68,11 +44,35 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "3,831 customers out",
+      "affected": "10,876 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/texas",
-      "updated": "12:50 PM CT"
+      "source": "https://poweroutage.us/area/state/texas",
+      "updated": "2:04 PM CT"
+    },
+    {
+      "lat": 37.1661,
+      "lon": -119.4494,
+      "place": "California",
+      "region": "United States",
+      "cause": "",
+      "affected": "10,788 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/california",
+      "updated": "2:04 PM CT"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "8,425 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 50.45,
