@@ -1,5 +1,5 @@
 {
-  "as_of": "2:00 PM CT, Tuesday, December 22, 2026",
+  "as_of": "3:00 PM CT, Tuesday, December 22, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "184,463 customers out",
+      "affected": "199,710 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "2:00 PM CT",
+      "updated": "3:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -25,6 +25,18 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
       "updated": "2:04 PM CT"
+    },
+    {
+      "lat": 31.0689,
+      "lon": -91.9968,
+      "place": "Louisiana",
+      "region": "United States",
+      "cause": "",
+      "affected": "16,146 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/louisiana",
+      "updated": "3:00 PM CT"
     },
     {
       "lat": 43.9336,
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/california",
       "updated": "2:04 PM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,425 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "2:00 PM CT"
     },
     {
       "lat": 50.45,
