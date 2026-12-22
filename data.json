@@ -1,5 +1,5 @@
 {
-  "as_of": "10:40 PM CT, Monday, December 21, 2026",
+  "as_of": "11:51 PM CT, Monday, December 21, 2026",
   "outages": [
     {
       "lat": null,
@@ -76,27 +76,27 @@
     },
     {
       "lat": 50.45,
-      "lon": 30.524,
+      "lon": 30.52,
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Consequences of Russian missile and drone attacks on the energy system (Ukrenergo)",
-      "affected": "On Mon, Dec 21, Ukraine's Ministry of Energy and Ukrenergo reported that new Russian attacks on energy infrastructure and hostilities left consumers without power in seven oblasts: Dnipropetrovsk, Donetsk, Poltava, Zaporizhzhia, Ternopil, Sumy, and Kharkiv (Ukrainska Pravda, Dec 21). In its evening update on Dec 21, Ukrenergo announced that around-the-clock hourly outage schedules of 0.5 to 3.5 queues for all consumer categories and power-limitation schedules for industry will continue across most regions through Tue, Dec 22, noting a difficult situation with large-scale outages in Sumy and Ternopil oblasts (Ukrenergo / Gazeta MIG, Dec 21). No official nationwide customer count.",
+      "affected": "On Mon, Dec 21, Ukraine's Ministry of Energy and Ukrenergo reported that new Russian attacks on energy infrastructure and hostilities left consumers without power in seven oblasts: Dnipropetrovsk, Donetsk, Poltava, Zaporizhzhia, Ternopil, Sumy, and Kharkiv (Ukrainska Pravda, Dec 21). Ukrenergo confirmed around-the-clock hourly outage schedules of 0.5 to 3.5 queues for all consumer categories and power-limitation schedules for industry across most regions on Tue, Dec 22, noting large-scale outages in Sumy and Ternopil oblasts (Ukrenergo / Ukrinform, Dec 21–22). No official nationwide customer count.",
       "start": "",
       "etr": "",
-      "source": "https://mig.com.ua/ukrenerho-oholosylo-rezhym-vidkliuchen-svitla-hrafiky-na-22-hrudnia/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "source": "https://www.ukrinform.ua/rubric-economy/4197645-vid-05-do-35-cerg-grafiki-vidklucenna-svitla-u-vivtorok-diatimut-u-bilsosti-oblastej.html",
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
-      "lat": 51.498,
-      "lon": 31.289,
+      "lat": 51.048,
+      "lon": 31.887,
       "place": "Nizhyn, Pryluky and Chernihiv region",
       "region": "Chernihiv, Ukraine",
       "cause": "Russian drone attack on an electricity facility (Chernihivoblenergo)",
-      "affected": "Chernihivoblenergo reported that a Russian attack on an electricity facility on Sunday evening, Dec 20 left about 124,000 customers without power in the Nizhyn and Pryluky districts (Kyiv Post, Dec 21). The utility said emergency repairs will begin as soon as the security situation allows and did not give an estimated restoration time. No full restoration confirmation had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "Chernihivoblenergo reported that a Russian attack on an electricity facility on Sunday evening, Dec 20 left about 124,000 customers without power in the Nizhyn and Pryluky districts (Kyiv Post, Dec 21). The utility said emergency repairs will begin as soon as the security situation allows and did not give an estimated restoration time. No full restoration confirmation had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "Evening of Dec 20, 2026 (local time)",
       "etr": "",
       "source": "https://www.kyivpost.com/post/93530",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 49.233,
@@ -104,11 +104,11 @@
       "place": "Vinnytsia region",
       "region": "Vinnytsia, Ukraine",
       "cause": "Massive Russian attack on energy infrastructure (Vinnytsia regional military administration)",
-      "affected": "Following a massive Russian attack on regional energy facilities on Dec 17, hourly outage schedules remain in force in the Vinnytsia region under Ukrenergo's nationwide limitations (Vinnytsiaoblenergo). No newer regional restoration bulletin had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "Following a massive Russian attack on regional energy facilities on Dec 17, hourly outage schedules remain in force in the Vinnytsia region under Ukrenergo's nationwide limitations (Vinnytsiaoblenergo). No newer regional restoration bulletin had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/vinnytska-oblast/vinnytsiaoblenergo",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 46.482,
@@ -116,11 +116,11 @@
       "place": "Odesa and Odesa region",
       "region": "Odesa, Ukraine",
       "cause": "Russian strikes damaged transmission lines feeding Odesa; Ukrenergo-ordered limits (DTEK Odesa Electric Grids)",
-      "affected": "Scheduled hourly stabilization outages remain in force across Odesa and the Odesa region on Mon, Dec 21, following Russian attacks on transmission lines and an earlier equipment accident in Odesa's Kyivskyi district (DTEK Odesa Electric Grids; local media, Dec 21). No official current customer count.",
+      "affected": "Scheduled hourly stabilization outages remain in force across Odesa and the Odesa region on Tue, Dec 22, following Russian attacks on transmission lines and an earlier equipment accident in Odesa's Kyivskyi district (DTEK Odesa Electric Grids; local media, Dec 21–22). No official current customer count.",
       "start": "",
       "etr": "",
-      "source": "https://suspilne.media/odesa/1467550-361-tisaci-rodin-dosi-bez-svitla-naslidki-avarii-v-odesi/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "source": "https://grad.ua/blackout/106468-vidkljuchennja-svitla-22-grudnja-grafik-dlja-odesi-ta-oblasti-za-grupami.html",
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 48.45,
@@ -128,11 +128,11 @@
       "place": "Dnipro and Dnipropetrovsk region",
       "region": "Dnipropetrovsk, Ukraine",
       "cause": "Damage from Russian attacks on energy equipment (DTEK, Ukrenergo)",
-      "affected": "Ukraine's Ministry of Energy and Ukrenergo listed Dnipropetrovsk Oblast among seven regions with new consumer power outages on Mon, Dec 21 following Russian attacks, while scheduled hourly outage queues remain in force across the region (Suspilne Dnipro; Ukrainska Pravda, Dec 21). No official current customer count.",
+      "affected": "Ukraine's Ministry of Energy and Ukrenergo listed Dnipropetrovsk Oblast among seven regions with new consumer power outages on Mon, Dec 21 following Russian attacks, and scheduled hourly outage queues (up to 3.5 queues) continue across the region on Tue, Dec 22 (Ukrainska Pravda; local media, Dec 21–22). No official current customer count.",
       "start": "Dec 8, 2026 (citywide blackout)",
       "etr": "",
-      "source": "https://suspilne.media/dnipro/1467940-na-dnipropetrovsini-21-grudna-diut-pogodinni-grafiki-vidklucen-svitla/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "source": "https://dnpr.com.ua/ua/post/svitlo-vimikatimut-cilodobovo-yakimi-budut-grafiki-vidklyuchennya-22-grudnya",
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 49.993,
@@ -140,11 +140,11 @@
       "place": "Kharkiv region",
       "region": "Kharkiv, Ukraine",
       "cause": "Equipment damage from Russian attacks on energy infrastructure; outages ordered by Ukrenergo",
-      "affected": "Ukraine's Ministry of Energy and Ukrenergo listed Kharkiv Oblast among seven regions with new consumer power outages on Mon, Dec 21 following Russian attacks, with hourly outage schedules continuing across the region (Ukrainska Pravda, Dec 21). No official current customer count.",
+      "affected": "Ukraine's Ministry of Energy and Ukrenergo listed Kharkiv Oblast among seven regions with new consumer power outages on Mon, Dec 21 following Russian attacks, with hourly outage schedules continuing across the region on Tue, Dec 22 (Ukrainska Pravda; local media, Dec 21–22). No official current customer count.",
       "start": "Morning of Dec 7, 2026 (local time)",
       "etr": "",
       "source": "https://www.pravda.com.ua/eng/news/2026/12/21/8068713/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 46.635,
@@ -152,11 +152,11 @@
       "place": "Kherson city",
       "region": "Kherson, Ukraine",
       "cause": "Emergency grid restrictions to prevent system failure amid Russian shelling",
-      "affected": "Emergency power outages continue in Kherson city on Mon, Dec 21 to prevent an emergency situation in the power grid (Khersonline / Suspilne Kherson, Dec 21). No official customer count.",
+      "affected": "Emergency power outages continue in Kherson city to prevent an emergency situation in the power grid amid Russian shelling (Suspilne Kherson, Dec 21). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://suspilne.media/kherson/1467920-ekstreni-vidklucenna-elektroenergii-u-hersoni-grafiki-j-onovlenna-situacii-na-21-grudna/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 45.3,
@@ -164,11 +164,11 @@
       "place": "Crimea (peninsula-wide)",
       "region": "Russian-occupied Crimea, Ukraine",
       "cause": "System-wide grid accident on Dec 20; ongoing emergency repairs and federal system-operator limits",
-      "affected": "Following the Dec 20 peninsula-wide blackout in Russian-occupied Crimea, emergency repair work and rolling power restrictions continue on Mon, Dec 21, with cuts of up to six hours across the peninsula and Sevastopolenergo operating a '2 hours on, 6 hours off' rotation schedule in Sevastopol (Suspilne Crimea; Crimea News, Dec 21). No official customer count.",
+      "affected": "Following the Dec 20 peninsula-wide blackout in Russian-occupied Crimea, emergency repair work and rolling power restrictions of up to six hours continue, with additional outages scheduled across Simferopol, Yevpatoria, Alushta, Yalta, and Kerch on Tue, Dec 22 (Suspilne Crimea; KP Crimea, Dec 21–22). No official current customer count.",
       "start": "Dec 20, 2026 (4:04 AM CT / 12:04 PM Kyiv time)",
       "etr": "",
       "source": "https://suspilne.media/crimea/1467998-u-krimu-pisla-blekautu-zaprovadili-vidklucenna-svitla-do-sesti-godin/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 48.948,
@@ -176,11 +176,11 @@
       "place": "Sievierodonetsk, Rubizhne, Lysychansk, Kreminna district and other districts",
       "region": "Russian-occupied Luhansk region, Ukraine",
       "cause": "Strikes on energy infrastructure",
-      "affected": "About 40,000 subscribers remained without electricity across five districts in the Russian-occupied Luhansk region following repeat strikes on Dec 20, down from over 100,000 earlier (Russian media, Dec 20). No full restoration confirmation had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "About 40,000 subscribers remained without electricity across five districts in the Russian-occupied Luhansk region following repeat strikes on Dec 20, down from over 100,000 earlier (Russian media, Dec 20). No full restoration confirmation had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "Dec 19, 2026",
       "etr": "",
       "source": "https://www.rbc.ru/rbcfreenews/6b26678c3258c62e0fccedaf",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 46.175,
@@ -188,11 +188,11 @@
       "place": "Occupied part of Kherson region",
       "region": "Russian-occupied Kherson region, Ukraine",
       "cause": "Damage to energy facilities outside the region (occupation authorities)",
-      "affected": "Russian-installed regional authorities reported widespread power outages on Dec 20 due to damage to energy facilities outside the region, with hospitals, water supply and municipal services switched to backup power (RIA Novosti; AiF, Dec 20). No full restoration confirmation had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "Russian-installed regional authorities reported widespread power outages on Dec 20 due to damage to energy facilities outside the region, with hospitals, water supply and municipal services switched to backup power (RIA Novosti, Dec 20). No full restoration confirmation had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "Dec 20, 2026",
       "etr": "",
       "source": "https://ria.ru/20261220/avariya-2139855057.html",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 46.849,
@@ -200,11 +200,11 @@
       "place": "Melitopol and occupied districts",
       "region": "Russian-occupied Zaporizhzhia region, Ukraine",
       "cause": "Regional blackout on Dec 20",
-      "affected": "Part of Melitopol and occupied districts of the Zaporizhzhia region remained without electricity, water and gas following a large-scale blackout on Dec 20 (RIA-Melitopol, Dec 20). No full restoration confirmation had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "Part of Melitopol and occupied districts of the Zaporizhzhia region remained without electricity, water and gas following a large-scale blackout on Dec 20 (RIA-Melitopol, Dec 20). No full restoration confirmation had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "Dec 20, 2026",
       "etr": "",
       "source": "https://ria-m.tv/news/420849/v-melitopole-s-utra-strelba-a-posle-masshtabnogo-blekauta-chast-goroda-ostaetsya-bez-sveta-vodyi-i-gaza.html",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 47.5615,
@@ -212,23 +212,11 @@
       "place": "Newfoundland and Labrador",
       "region": "Canada",
       "cause": "Winter storm with blizzard conditions and damaging winds (100–140 km/h gusts)",
-      "affected": "53,455 customers out as of 5:40 PM CT (PowerOutage.com/ca). Newfoundland Power reported about 49,000 customers without power as of 5:00 PM NT (2:30 PM CT), while N.L. Hydro reported multiple outages in central Newfoundland as blizzard conditions and high winds battered the Avalon Peninsula and central/western Newfoundland (CBC News, Dec 21).",
+      "affected": "32,397 customers out as of 11:40 PM CT (PowerOutage.com/ca), down from 53,455 at 5:40 PM CT. CBC News reported nearly 50,000 Newfoundland Power customers remained out as of 10:00 PM NT (7:30 PM CT), while N.L. Hydro said deteriorating weather and impassable roads forced crews to pause overnight restoration in Fogo, Nippers Harbour, Sop's Arm, Pollard's Point, Fleur de Lys, Coachmen's Cove, and La Scie until morning.",
       "start": "Dec 21, 2026",
       "etr": "",
       "source": "https://poweroutage.com/ca/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
-    },
-    {
-      "lat": 45.682,
-      "lon": -63.1005,
-      "place": "Nova Scotia",
-      "region": "Canada",
-      "cause": "Winter snowstorm across Cape Breton and eastern Nova Scotia",
-      "affected": "6,035 customers out as of 5:40 PM CT (PowerOutage.com/ca), down from 10,493 at 11:41 AM CT as Nova Scotia Power crews restore service following a heavy snowstorm across Cape Breton (CBC News, Dec 21).",
-      "start": "Dec 21, 2026",
-      "etr": "",
-      "source": "https://poweroutage.com/ca/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 23.1136,
@@ -236,23 +224,23 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Ongoing fuel shortages and thermal power plant breakdowns (Unión Eléctrica / UNE)",
-      "affected": "Unión Eléctrica (UNE) reported 24-hour capacity-deficit blackouts continuing on Mon, Dec 21, forecasting a peak-hour deficit of 1,620 MW for Monday evening after a 1,495 MW deficit was recorded Sunday evening at 6:50 PM local time (Directorio Cubano / UNE, Dec 21). No official customer count.",
+      "affected": "Unión Eléctrica (UNE) reported 24-hour capacity-deficit blackouts continuing on Mon, Dec 21, forecasting a peak-hour deficit of 1,620 MW for Monday evening after a 1,495 MW deficit was recorded Sunday evening (Directorio Cubano / CiberCuba / UNE, Dec 21). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.directoriocubano.info/noticias/apagones-cuba-21-diciembre-2026-actualizacion-20261221/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 35.6892,
       "lon": 51.389,
       "place": "Tehran and other provinces",
       "region": "Iran",
-      "cause": "Winter natural-gas shortages for power plants; Tavanir electricity rationing",
-      "affected": "Ongoing daily power cuts of at least 2 hours in Tehran and up to 4 hours per day in some other Iranian cities continue amid severe winter fuel shortages (The Guardian, Dec 21). Iran's Cabinet ordered all government offices and state-owned institutions closed nationwide on Tue, Dec 22 to conserve gas and electricity (Tehran Telegraph; The National, Dec 21). No official customer count.",
+      "cause": "Winter natural-gas shortages (~130 million cubic metres daily shortfall); Tavanir electricity rationing",
+      "affected": "Ongoing daily power cuts of at least 2 hours in Tehran and up to 4 hours per day in some other Iranian cities continue amid severe winter natural-gas shortages (The Guardian, Dec 21). Iran ordered a third nationwide shutdown of government offices and schools for Tue, Dec 22 to conserve fuel and electricity (The National, Dec 21). No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "source": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/",
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 36.1911,
@@ -260,11 +248,11 @@
       "place": "Kurdistan Region (Erbil, Sulaymaniyah, Duhok)",
       "region": "Iraq",
       "cause": "Nov 8 drone attack halted the Khor Mor gas field; gas production resumed Dec 7 and supplies reached power plants (Shafaq)",
-      "affected": "The regional government provides about 20 hours of grid electricity a day, up from about six hours after the attack, and the Runaki round-the-clock power project said 24-hour supply is expected to return by January (The New Region, Dec 14). No official customer count. No newer update had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "The regional government provides about 20 hours of grid electricity a day, up from about six hours after the attack, and the Runaki round-the-clock power project said 24-hour supply is expected to return by January (The New Region, Dec 14). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://thenewregion.com/posts/7393",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 10.6427,
@@ -272,23 +260,23 @@
       "place": "Zulia, Mérida, Táchira, Barinas and other states",
       "region": "Venezuela",
       "cause": "Generation deficit and Corpoelec load-management rationing",
-      "affected": "Ongoing Corpoelec load-management rationing and prolonged daily cuts continue across western states including Zulia, Mérida, Táchira, Barinas and Lara, with five daily rationing slots reported in Lara and multi-hour outages reported in several sectors (El Nacional; El Informador, Dec 18). No official customer count. No newer update had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "Ongoing Corpoelec load-management rationing and prolonged daily cuts continue across western states including Zulia, Mérida, Táchira, Barinas and Lara; the citizen observatory Activos por la Luz reported 129 power failures totaling 659 hours without electricity across 30 communities in Lara between Dec 14 and Dec 20 (El Informador; La Nación, Dec 21). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.lanacion.com.ar/agencias/desesperados-por-electricidad-venezolanos-esperan-que-barcazas-alivien-cortes-de-energia-nid14122026/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 19.6158,
       "lon": 37.2164,
       "place": "Port Sudan, Khartoum and other areas",
       "region": "Sudan",
-      "cause": "Heavy fuel oil shortage for Port Sudan's floating power plant; drone damage to Khartoum substations",
-      "affected": "Port Sudan outages of up to 20 hours a day; no official customer count. No newer update had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "cause": "Heavy fuel oil shortage for Port Sudan's floating power plant; war damage to electricity infrastructure",
+      "affected": "Port Sudan outages of up to 20 hours a day continue; on Dec 21 Sudan's energy minister said about 60% of the country's electricity infrastructure has been destroyed in the conflict (The Sudan Times; Al Bayan, Dec 21). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://thesudantimes.com/sudan/port-sudan-plunged-into-20-hour-blackouts-as-power-projects-falter/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": -26.2041,
@@ -300,7 +288,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.eskom.co.za/eskom-enters-festive-season-with-strengthened-energy-security-eaf-at-a-six-year-high-of-67-90-7-334mw-of-surplus-capacity-a-94-reduction-in-load-reduction-and-improved-particulate-emissions-perform/",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     },
     {
       "lat": 4.279,
@@ -308,11 +296,11 @@
       "place": "Gbadolite",
       "region": "Nord-Ubangi, DR Congo",
       "cause": "Failure of an alternator coil at the Mobayi-Mbongo hydroelectric plant (SNEL)",
-      "affected": "The city of Gbadolite has been without electricity since Mon, Dec 15, after a breakdown at the Mobayi-Mbongo hydroelectric plant; SNEL said repairs could take about twelve days (Radio Okapi, Dec 17). No official customer count. No restoration confirmation had been found as of 5:50 PM CT on Mon, Dec 21.",
+      "affected": "The city of Gbadolite has been without electricity since Mon, Dec 15, after a breakdown at the Mobayi-Mbongo hydroelectric plant; SNEL said repairs could take about twelve days (Radio Okapi, Dec 17). No official customer count. No restoration confirmation had been found as of 11:51 PM CT, Dec 21, 2026.",
       "start": "Dec 15, 2026",
       "etr": "",
       "source": "https://www.radiookapi.net/2026/12/17/actualite/societe/gbadolite-privee-delectricite-la-suite-dune-panne-la-centrale-de-mobayi",
-      "updated": "5:50 PM CT, Dec 21, 2026"
+      "updated": "11:51 PM CT, Dec 21, 2026"
     }
   ]
 }
