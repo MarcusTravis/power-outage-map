@@ -1,5 +1,5 @@
 {
-  "as_of": "11:53 AM CT, Wednesday, December 23, 2026",
+  "as_of": "12:00 PM CT, Wednesday, December 23, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "156,563 customers out",
+      "affected": "158,680 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:55 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -25,18 +25,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
       "updated": "2:05 AM CT"
-    },
-    {
-      "lat": 32.6469,
-      "lon": -83.4426,
-      "place": "Georgia",
-      "region": "United States",
-      "cause": "",
-      "affected": "9,190 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/georgia",
-      "updated": "10:55 AM CT"
     },
     {
       "lat": 18.338,
@@ -60,7 +48,19 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "10:55 AM CT"
+      "updated": "12:00 PM CT"
+    },
+    {
+      "lat": 32.6469,
+      "lon": -83.4426,
+      "place": "Georgia",
+      "region": "United States",
+      "cause": "",
+      "affected": "8,301 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/georgia",
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 31.1761,
@@ -68,11 +68,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "6,488 customers out",
+      "affected": "6,610 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "10:55 AM CT"
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 50.45,
