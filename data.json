@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 AM CT, Wednesday, December 23, 2026",
+  "as_of": "4:00 AM CT, Wednesday, December 23, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "204,263 customers out",
+      "affected": "160,669 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 AM CT",
+      "updated": "4:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,23 +20,35 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "122,295 customers out",
+      "affected": "61,531 customers out",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/washington",
-      "updated": "2:04 PM CT"
+      "updated": "2:05 AM CT"
     },
     {
-      "lat": 43.9336,
-      "lon": -120.5583,
-      "place": "Oregon",
+      "lat": 42.0751,
+      "lon": -93.496,
+      "place": "Iowa",
       "region": "United States",
       "cause": "",
-      "affected": "11,383 customers out",
+      "affected": "15,002 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/oregon",
-      "updated": "2:04 PM CT"
+      "source": "https://massoutage.com/iowa",
+      "updated": "4:00 AM CT"
+    },
+    {
+      "lat": 38.4937,
+      "lon": -98.3804,
+      "place": "Kansas",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,416 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/kansas",
+      "updated": "4:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -44,35 +56,23 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "10,876 customers out",
+      "affected": "9,991 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/texas",
-      "updated": "2:04 PM CT"
+      "source": "https://massoutage.com/texas",
+      "updated": "4:00 AM CT"
     },
     {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
+      "lat": 18.338,
+      "lon": -64.894,
+      "place": "U.S. Virgin Islands",
       "region": "United States",
       "cause": "",
-      "affected": "10,788 customers out",
+      "affected": "8,989 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:04 PM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,369 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "1:00 AM CT"
+      "source": "https://poweroutage.us/area/state/virgin%20islands",
+      "updated": "2:05 AM CT"
     },
     {
       "lat": 50.45,
