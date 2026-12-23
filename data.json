@@ -7,7 +7,7 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "151,824 customers out",
+      "affected": "152,326 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
@@ -20,11 +20,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "42,625 customers out",
+      "affected": "42,937 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/washington",
-      "updated": "2:06 PM CT"
+      "source": "https://massoutage.com/washington",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 31.1761,
