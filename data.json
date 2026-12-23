@@ -1,5 +1,5 @@
 {
-  "as_of": "4:00 AM CT, Wednesday, December 23, 2026",
+  "as_of": "5:00 AM CT, Wednesday, December 23, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "160,669 customers out",
+      "affected": "179,610 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:00 AM CT",
+      "updated": "5:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -27,28 +27,28 @@
       "updated": "2:05 AM CT"
     },
     {
-      "lat": 42.0751,
-      "lon": -93.496,
-      "place": "Iowa",
-      "region": "United States",
-      "cause": "",
-      "affected": "15,002 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/iowa",
-      "updated": "4:00 AM CT"
-    },
-    {
       "lat": 38.4937,
       "lon": -98.3804,
       "place": "Kansas",
       "region": "United States",
       "cause": "",
-      "affected": "11,416 customers out",
+      "affected": "18,759 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/kansas",
-      "updated": "4:00 AM CT"
+      "updated": "5:00 AM CT"
+    },
+    {
+      "lat": 42.0751,
+      "lon": -93.496,
+      "place": "Iowa",
+      "region": "United States",
+      "cause": "",
+      "affected": "17,319 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/iowa",
+      "updated": "5:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -56,11 +56,11 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "9,991 customers out",
+      "affected": "13,345 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "4:00 AM CT"
+      "updated": "5:00 AM CT"
     },
     {
       "lat": 18.338,
