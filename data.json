@@ -1,5 +1,5 @@
 {
-  "as_of": "8:00 AM CT, Wednesday, December 23, 2026",
+  "as_of": "9:00 AM CT, Wednesday, December 23, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "156,212 customers out",
+      "affected": "152,482 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:00 AM CT",
+      "updated": "9:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -27,18 +27,6 @@
       "updated": "2:05 AM CT"
     },
     {
-      "lat": 38.4937,
-      "lon": -98.3804,
-      "place": "Kansas",
-      "region": "United States",
-      "cause": "",
-      "affected": "10,657 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/kansas",
-      "updated": "8:00 AM CT"
-    },
-    {
       "lat": 18.338,
       "lon": -64.894,
       "place": "U.S. Virgin Islands",
@@ -51,16 +39,16 @@
       "updated": "2:05 AM CT"
     },
     {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
+      "lat": 38.4937,
+      "lon": -98.3804,
+      "place": "Kansas",
       "region": "United States",
       "cause": "",
-      "affected": "8,320 customers out",
+      "affected": "8,969 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "8:00 AM CT"
+      "source": "https://massoutage.com/kansas",
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 31.1761,
@@ -68,11 +56,23 @@
       "place": "Texas",
       "region": "United States",
       "cause": "",
-      "affected": "7,752 customers out",
+      "affected": "8,483 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/texas",
-      "updated": "8:00 AM CT"
+      "updated": "9:00 AM CT"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "8,328 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 50.45,
