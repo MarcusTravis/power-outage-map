@@ -1,5 +1,5 @@
 {
-  "as_of": "8:00 AM CT, Thursday, December 24, 2026",
+  "as_of": "9:00 AM CT, Thursday, December 24, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "154,634 customers out",
+      "affected": "162,045 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:00 AM CT",
+      "updated": "9:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -44,23 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "17,876 customers out",
+      "affected": "18,456 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "8:00 AM CT"
-    },
-    {
-      "lat": 44.3467,
-      "lon": -85.4102,
-      "place": "Michigan",
-      "region": "United States",
-      "cause": "",
-      "affected": "13,379 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/michigan",
-      "updated": "8:00 AM CT"
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 44.0687,
@@ -68,11 +56,23 @@
       "place": "Vermont",
       "region": "United States",
       "cause": "",
-      "affected": "10,824 customers out",
+      "affected": "13,504 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/vermont",
-      "updated": "8:00 AM CT"
+      "updated": "9:00 AM CT"
+    },
+    {
+      "lat": 44.3467,
+      "lon": -85.4102,
+      "place": "Michigan",
+      "region": "United States",
+      "cause": "",
+      "affected": "12,099 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/michigan",
+      "updated": "9:00 AM CT"
     },
     {
       "lat": 50.45,
