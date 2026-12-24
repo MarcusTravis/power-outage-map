@@ -1,5 +1,5 @@
 {
-  "as_of": "6:51 AM CT, Thursday, December 24, 2026",
+  "as_of": "8:00 AM CT, Thursday, December 24, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "148,771 customers out",
+      "affected": "154,634 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:51 AM CT",
+      "updated": "8:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "25,052 customers out",
+      "affected": "22,259 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/washington",
-      "updated": "6:51 AM CT"
+      "source": "https://poweroutage.us/area/state/washington",
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 40.9133,
@@ -44,11 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "18,000 customers out",
+      "affected": "17,876 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "6:51 AM CT"
+      "updated": "8:00 AM CT"
     },
     {
       "lat": 44.3467,
@@ -56,23 +56,23 @@
       "place": "Michigan",
       "region": "United States",
       "cause": "",
-      "affected": "11,051 customers out",
+      "affected": "13,379 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/michigan",
-      "updated": "2:01 AM CT"
+      "source": "https://massoutage.com/michigan",
+      "updated": "8:00 AM CT"
     },
     {
-      "lat": 40.1907,
-      "lon": -74.6728,
-      "place": "New Jersey",
+      "lat": 44.0687,
+      "lon": -72.6658,
+      "place": "Vermont",
       "region": "United States",
       "cause": "",
-      "affected": "10,292 customers out",
+      "affected": "10,824 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/new%20jersey",
-      "updated": "2:01 AM CT"
+      "source": "https://massoutage.com/vermont",
+      "updated": "8:00 AM CT"
     },
     {
       "lat": 50.45,
