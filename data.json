@@ -1,5 +1,5 @@
 {
-  "as_of": "4:01 AM CT, Thursday, December 24, 2026",
+  "as_of": "4:50 AM CT, Thursday, December 24, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "139,961 customers out",
+      "affected": "147,228 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:01 AM CT",
+      "updated": "4:50 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,23 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "22,259 customers out",
+      "affected": "25,792 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/washington",
-      "updated": "2:01 AM CT"
+      "source": "https://massoutage.com/washington",
+      "updated": "4:50 AM CT"
+    },
+    {
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
+      "region": "United States",
+      "cause": "",
+      "affected": "19,199 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/new-york",
+      "updated": "4:50 AM CT"
     },
     {
       "lat": 40.9133,
@@ -37,18 +49,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/pennsylvania",
       "updated": "2:01 AM CT"
-    },
-    {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "15,353 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "4:01 AM CT"
     },
     {
       "lat": 44.3467,
