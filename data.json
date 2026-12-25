@@ -1,5 +1,5 @@
 {
-  "as_of": "9:00 PM CT, Thursday, December 24, 2026",
+  "as_of": "10:00 PM CT, Thursday, December 24, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "301,857 customers out",
+      "affected": "272,699 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "9:00 PM CT",
+      "updated": "10:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
-      "region": "United States",
-      "cause": "",
-      "affected": "56,242 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/maine",
-      "updated": "9:00 PM CT"
     },
     {
       "lat": 41.6219,
@@ -51,16 +39,28 @@
       "updated": "2:05 PM CT"
     },
     {
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
+      "region": "United States",
+      "cause": "",
+      "affected": "28,123 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutage.us/area/state/maine",
+      "updated": "2:05 PM CT"
+    },
+    {
       "lat": 42.2596,
       "lon": -71.8083,
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "24,627 customers out",
+      "affected": "25,138 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/massachusetts",
-      "updated": "9:00 PM CT"
+      "updated": "10:00 PM CT"
     },
     {
       "lat": 44.3467,
