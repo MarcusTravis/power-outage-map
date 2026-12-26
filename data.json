@@ -1,5 +1,5 @@
 {
-  "as_of": "12:00 AM CT, Saturday, December 26, 2026",
+  "as_of": "1:00 AM CT, Saturday, December 26, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "182,975 customers out",
+      "affected": "185,437 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:00 AM CT",
+      "updated": "1:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -48,7 +48,7 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "12:00 AM CT"
+      "updated": "1:00 AM CT"
     },
     {
       "lat": 42.2596,
@@ -63,16 +63,16 @@
       "updated": "2:02 PM CT"
     },
     {
-      "lat": 40.2862,
-      "lon": -82.7937,
-      "place": "Ohio",
+      "lat": 28.6305,
+      "lon": -82.4497,
+      "place": "Florida",
       "region": "United States",
       "cause": "",
-      "affected": "4,202 customers out",
+      "affected": "4,214 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/ohio",
-      "updated": "2:02 PM CT"
+      "source": "https://massoutage.com/florida",
+      "updated": "1:00 AM CT"
     },
     {
       "lat": 50.45,
