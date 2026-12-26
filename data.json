@@ -1,5 +1,5 @@
 {
-  "as_of": "11:54 AM CT, Saturday, December 26, 2026",
+  "as_of": "12:00 PM CT, Saturday, December 26, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "158,034 customers out",
+      "affected": "161,957 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Washington",
       "region": "United States",
       "cause": "",
-      "affected": "58,164 customers out",
+      "affected": "58,300 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/washington",
-      "updated": "11:00 AM CT"
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 45.3695,
@@ -39,16 +39,28 @@
       "updated": "2:00 AM CT"
     },
     {
+      "lat": 43.9336,
+      "lon": -120.5583,
+      "place": "Oregon",
+      "region": "United States",
+      "cause": "",
+      "affected": "10,465 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/oregon",
+      "updated": "12:00 PM CT"
+    },
+    {
       "lat": 42.9538,
       "lon": -75.5268,
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,340 customers out",
+      "affected": "8,341 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:00 AM CT"
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 41.6219,
@@ -61,18 +73,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/connecticut",
       "updated": "2:00 AM CT"
-    },
-    {
-      "lat": 43.9336,
-      "lon": -120.5583,
-      "place": "Oregon",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,606 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/oregon",
-      "updated": "11:00 AM CT"
     },
     {
       "lat": 50.45,
