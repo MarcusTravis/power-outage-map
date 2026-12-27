@@ -1,5 +1,5 @@
 {
-  "as_of": "5:52 PM CT, Saturday, December 26, 2026",
+  "as_of": "6:20 PM CT, Saturday, December 26, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "130,772 customers out",
+      "affected": "137,593 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:00 PM CT",
+      "updated": "6:20 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,16 +39,28 @@
       "updated": "2:03 PM CT"
     },
     {
+      "lat": 43.9336,
+      "lon": -120.5583,
+      "place": "Oregon",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,188 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/oregon",
+      "updated": "6:20 PM CT"
+    },
+    {
       "lat": 42.9538,
       "lon": -75.5268,
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,330 customers out",
+      "affected": "8,324 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "5:00 PM CT"
+      "updated": "6:20 PM CT"
     },
     {
       "lat": 37.1661,
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:03 PM CT"
-    },
-    {
-      "lat": 43.9336,
-      "lon": -120.5583,
-      "place": "Oregon",
-      "region": "United States",
-      "cause": "",
-      "affected": "4,050 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/oregon",
       "updated": "2:03 PM CT"
     },
     {
