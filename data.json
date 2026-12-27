@@ -1,5 +1,5 @@
 {
-  "as_of": "4:00 AM CT, Sunday, December 27, 2026",
+  "as_of": "5:00 AM CT, Sunday, December 27, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "67,010 customers out",
+      "affected": "67,303 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "4:00 AM CT",
+      "updated": "5:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -36,7 +36,7 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "4:00 AM CT"
+      "updated": "5:00 AM CT"
     },
     {
       "lat": 47.3826,
@@ -68,11 +68,11 @@
       "place": "Oregon",
       "region": "United States",
       "cause": "",
-      "affected": "5,164 customers out",
+      "affected": "5,177 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/oregon",
-      "updated": "4:00 AM CT"
+      "updated": "5:00 AM CT"
     },
     {
       "lat": 50.45,
