@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 AM CT, Monday, December 28, 2026",
+  "as_of": "6:00 AM CT, Monday, December 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "245,598 customers out",
+      "affected": "248,068 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:00 AM CT",
+      "updated": "6:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -44,23 +44,23 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,320 customers out",
+      "affected": "8,399 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "5:00 AM CT"
+      "updated": "6:00 AM CT"
     },
     {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
+      "lat": 39.055,
+      "lon": -76.7909,
+      "place": "Maryland",
       "region": "United States",
       "cause": "",
-      "affected": "5,795 customers out",
+      "affected": "6,790 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/maine",
-      "updated": "5:00 AM CT"
+      "source": "https://massoutage.com/maryland",
+      "updated": "6:00 AM CT"
     },
     {
       "lat": 32.7794,
@@ -68,11 +68,11 @@
       "place": "Alabama",
       "region": "United States",
       "cause": "",
-      "affected": "5,331 customers out",
+      "affected": "5,335 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/alabama",
-      "updated": "5:00 AM CT"
+      "updated": "6:00 AM CT"
     },
     {
       "lat": 50.45,
