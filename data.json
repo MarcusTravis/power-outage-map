@@ -1,5 +1,5 @@
 {
-  "as_of": "6:00 AM CT, Monday, December 28, 2026",
+  "as_of": "8:55 AM CT, Monday, December 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "248,068 customers out",
+      "affected": "271,407 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "6:00 AM CT",
+      "updated": "8:55 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -39,40 +39,40 @@
       "updated": "2:01 AM CT"
     },
     {
-      "lat": 42.9538,
-      "lon": -75.5268,
-      "place": "New York",
-      "region": "United States",
-      "cause": "",
-      "affected": "8,399 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/new-york",
-      "updated": "6:00 AM CT"
-    },
-    {
       "lat": 39.055,
       "lon": -76.7909,
       "place": "Maryland",
       "region": "United States",
       "cause": "",
-      "affected": "6,790 customers out",
+      "affected": "17,555 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/maryland",
-      "updated": "6:00 AM CT"
+      "updated": "8:55 AM CT"
     },
     {
-      "lat": 32.7794,
-      "lon": -86.8287,
-      "place": "Alabama",
+      "lat": 42.9538,
+      "lon": -75.5268,
+      "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "5,335 customers out",
+      "affected": "11,969 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/alabama",
-      "updated": "6:00 AM CT"
+      "source": "https://massoutage.com/new-york",
+      "updated": "8:55 AM CT"
+    },
+    {
+      "lat": 64.0685,
+      "lon": -152.2782,
+      "place": "Alaska",
+      "region": "United States",
+      "cause": "",
+      "affected": "11,350 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/alaska",
+      "updated": "8:55 AM CT"
     },
     {
       "lat": 50.45,
