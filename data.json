@@ -1,5 +1,5 @@
 {
-  "as_of": "1:00 AM CT, Monday, December 28, 2026",
+  "as_of": "4:00 AM CT, Monday, December 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "80,118 customers out",
+      "affected": "245,689 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "1:00 AM CT",
+      "updated": "4:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,23 +20,23 @@
       "place": "Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "21,452 customers out",
+      "affected": "148,987 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/virginia",
-      "updated": "1:00 AM CT"
+      "source": "https://poweroutage.us/area/state/virginia",
+      "updated": "2:01 AM CT"
     },
     {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
+      "lat": 38.6409,
+      "lon": -80.6227,
+      "place": "West Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "9,838 customers out",
+      "affected": "47,097 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/maine",
-      "updated": "2:02 PM CT"
+      "source": "https://poweroutage.us/area/state/west%20virginia",
+      "updated": "2:01 AM CT"
     },
     {
       "lat": 42.9538,
@@ -48,31 +48,31 @@
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "1:00 AM CT"
+      "updated": "4:00 AM CT"
     },
     {
-      "lat": 32.6469,
-      "lon": -83.4426,
-      "place": "Georgia",
+      "lat": 32.7794,
+      "lon": -86.8287,
+      "place": "Alabama",
       "region": "United States",
       "cause": "",
-      "affected": "5,425 customers out",
+      "affected": "6,747 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/georgia",
-      "updated": "2:02 PM CT"
+      "source": "https://massoutage.com/alabama",
+      "updated": "4:00 AM CT"
     },
     {
-      "lat": 37.1661,
-      "lon": -119.4494,
-      "place": "California",
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
       "region": "United States",
       "cause": "",
-      "affected": "5,250 customers out",
+      "affected": "6,082 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/california",
-      "updated": "2:02 PM CT"
+      "source": "https://massoutage.com/maine",
+      "updated": "4:00 AM CT"
     },
     {
       "lat": 50.45,
