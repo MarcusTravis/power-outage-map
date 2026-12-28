@@ -1,301 +1,313 @@
 {
-  "as_of": "2026-12-28T02:01:52-06:00",
+  "as_of": "2026-12-28T14:05:49-06:00",
   "source": "poweroutage.us",
   "places": [
     {
       "name": "Virginia",
-      "customers_out": 148987,
+      "customers_out": 296432,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "West Virginia",
-      "customers_out": 47097,
+      "customers_out": 100140,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Maine",
-      "customers_out": 5296,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "South Carolina",
-      "customers_out": 4644,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "California",
-      "customers_out": 3476,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "North Carolina",
-      "customers_out": 2095,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Oklahoma",
-      "customers_out": 1199,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Texas",
-      "customers_out": 854,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "New Jersey",
-      "customers_out": 609,
+      "customers_out": 68194,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Alabama",
-      "customers_out": 462,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Iowa",
-      "customers_out": 351,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Louisiana",
-      "customers_out": 296,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Georgia",
-      "customers_out": 277,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Washington",
-      "customers_out": 277,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Mississippi",
-      "customers_out": 212,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Florida",
-      "customers_out": 185,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Missouri",
-      "customers_out": 178,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Oregon",
-      "customers_out": 174,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Indiana",
-      "customers_out": 165,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "New York",
-      "customers_out": 142,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Kentucky",
-      "customers_out": 127,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Maryland",
-      "customers_out": 124,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "Pennsylvania",
-      "customers_out": 96,
+      "customers_out": 56307,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
-      "name": "Tennessee",
-      "customers_out": 87,
+      "name": "Maryland",
+      "customers_out": 42348,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
-      "name": "Colorado",
-      "customers_out": 52,
+      "name": "California",
+      "customers_out": 26216,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
-      "name": "Delaware",
-      "customers_out": 43,
+      "name": "New York",
+      "customers_out": 24583,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "New Mexico",
-      "customers_out": 42,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Alaska",
-      "customers_out": 40,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Hawaii",
-      "customers_out": 31,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Kansas",
-      "customers_out": 26,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Michigan",
-      "customers_out": 22,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Illinois",
-      "customers_out": 21,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Montana",
-      "customers_out": 21,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "Massachusetts",
-      "customers_out": 15,
+      "customers_out": 18976,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Ohio",
-      "customers_out": 15,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Arkansas",
-      "customers_out": 12,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Minnesota",
-      "customers_out": 10,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Nebraska",
-      "customers_out": 10,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "New Hampshire",
-      "customers_out": 10,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Utah",
-      "customers_out": 10,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Arizona",
-      "customers_out": 9,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "Connecticut",
-      "customers_out": 5,
+      "customers_out": 9733,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
-      "name": "Wyoming",
-      "customers_out": 5,
+      "name": "North Carolina",
+      "customers_out": 5914,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Maine",
+      "customers_out": 5434,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Iowa",
+      "customers_out": 4424,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Texas",
+      "customers_out": 2319,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Delaware",
+      "customers_out": 1470,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Washington",
+      "customers_out": 1213,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "South Carolina",
+      "customers_out": 1178,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "New Hampshire",
+      "customers_out": 1030,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Florida",
+      "customers_out": 983,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Mississippi",
+      "customers_out": 915,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "Idaho",
-      "customers_out": 2,
+      "customers_out": 908,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Rhode Island",
-      "customers_out": 2,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
-    },
-    {
-      "name": "Wisconsin",
-      "customers_out": 2,
-      "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "District of Columbia",
-      "customers_out": 1,
+      "customers_out": 824,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Georgia",
+      "customers_out": 782,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Rhode Island",
+      "customers_out": 754,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Alabama",
+      "customers_out": 552,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Colorado",
+      "customers_out": 413,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "Nevada",
-      "customers_out": 1,
+      "customers_out": 387,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Kansas",
+      "customers_out": 373,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Oregon",
+      "customers_out": 352,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Ohio",
+      "customers_out": 345,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Indiana",
+      "customers_out": 322,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Kentucky",
+      "customers_out": 314,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Illinois",
+      "customers_out": 287,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Utah",
+      "customers_out": 260,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Missouri",
+      "customers_out": 230,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Louisiana",
+      "customers_out": 227,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Arkansas",
+      "customers_out": 226,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Michigan",
+      "customers_out": 178,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Tennessee",
+      "customers_out": 173,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Wyoming",
+      "customers_out": 130,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Arizona",
+      "customers_out": 95,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "New Mexico",
+      "customers_out": 93,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Oklahoma",
+      "customers_out": 76,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Vermont",
+      "customers_out": 58,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Wisconsin",
+      "customers_out": 54,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Hawaii",
+      "customers_out": 45,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Minnesota",
+      "customers_out": 43,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Nebraska",
+      "customers_out": 34,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Montana",
+      "customers_out": 29,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "South Dakota",
+      "customers_out": 26,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
+    },
+    {
+      "name": "Alaska",
+      "customers_out": 21,
+      "source": "poweroutage.us",
+      "as_of": "2026-12-28T14:05:49-06:00"
     },
     {
       "name": "North Dakota",
       "customers_out": 1,
       "source": "poweroutage.us",
-      "as_of": "2026-12-28T02:01:52-06:00"
+      "as_of": "2026-12-28T14:05:49-06:00"
     }
   ],
-  "national_total": 217818
+  "national_total": 676421
 }
