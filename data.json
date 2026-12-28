@@ -1,5 +1,5 @@
 {
-  "as_of": "11:55 PM CT, Sunday, December 27, 2026",
+  "as_of": "12:20 AM CT, Monday, December 28, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "74,357 customers out",
+      "affected": "78,503 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 PM CT",
+      "updated": "12:20 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "16,216 customers out",
+      "affected": "19,844 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/virginia",
-      "updated": "11:00 PM CT"
+      "updated": "12:20 AM CT"
     },
     {
       "lat": 45.3695,
@@ -44,11 +44,11 @@
       "place": "New York",
       "region": "United States",
       "cause": "",
-      "affected": "8,320 customers out",
+      "affected": "8,334 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-york",
-      "updated": "11:00 PM CT"
+      "updated": "12:20 AM CT"
     },
     {
       "lat": 32.6469,
