@@ -1,5 +1,5 @@
 {
-  "as_of": "11:59 PM CT, Monday, December 28, 2026",
+  "as_of": "12:00 AM CT, Tuesday, December 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "954,695 customers out",
+      "affected": "958,367 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:15 PM CT",
+      "updated": "12:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,23 @@
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "146,440 customers out",
+      "affected": "136,173 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/massachusetts",
-      "updated": "11:15 PM CT"
+      "updated": "12:00 AM CT"
+    },
+    {
+      "lat": 45.3695,
+      "lon": -69.2428,
+      "place": "Maine",
+      "region": "United States",
+      "cause": "",
+      "affected": "111,541 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/maine",
+      "updated": "12:00 AM CT"
     },
     {
       "lat": 38.6409,
@@ -49,18 +61,6 @@
       "etr": "",
       "source": "https://poweroutage.us/area/state/west%20virginia",
       "updated": "2:05 PM CT"
-    },
-    {
-      "lat": 45.3695,
-      "lon": -69.2428,
-      "place": "Maine",
-      "region": "United States",
-      "cause": "",
-      "affected": "98,560 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://massoutage.com/maine",
-      "updated": "11:15 PM CT"
     },
     {
       "lat": 40.1907,
