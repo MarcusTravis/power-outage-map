@@ -1,5 +1,5 @@
 {
-  "as_of": "10:00 PM CT, Tuesday, December 29, 2026",
+  "as_of": "11:00 PM CT, Tuesday, December 29, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "572,983 customers out",
+      "affected": "568,571 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 PM CT",
+      "updated": "11:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "163,581 customers out",
+      "affected": "163,196 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/massachusetts",
-      "updated": "10:00 PM CT"
+      "updated": "11:00 PM CT"
     },
     {
       "lat": 37.4316,
