@@ -1,5 +1,5 @@
 {
-  "as_of": "4:50 AM CT, Wednesday, December 30, 2026",
+  "as_of": "5:56 AM CT, Wednesday, December 30, 2026",
   "outages": [
     {
       "lat": null,
@@ -80,11 +80,11 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Russian attacks on energy infrastructure, a system-wide failure in Ukraine's grid, emergency outages and scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed 17 regions with scheduled outages and 6 with emergency restrictions. Region-wide emergency outages were listed for the city of Kyiv and the Kyiv, Kharkiv and Kirovohrad regions; the Dnipropetrovsk and Sumy regions had scheduled and local emergency outages. Le Monde, citing AFP, reported that a system-wide failure in Ukraine's unified energy system occurred during a Russian attack, cutting power in the Kirovohrad region, leaving Kryvyi Rih in a complete blackout and causing a total outage in Kharkiv city and region. Earlier, Kyiv Mayor Vitali Klitschko had reported power supply problems in the capital (UNN). No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed 17 regions with scheduled outages and 12 with emergency restrictions. Region-wide emergency outages were listed for the city of Kyiv and the Dnipropetrovsk, Zaporizhzhia, Kyiv, Kirovohrad, Mykolaiv, Odesa, Poltava, Sumy and Kharkiv regions. Vinnytsia and Zhytomyr regions had scheduled and local emergency outages. President Volodymyr Zelensky said more than 420,000 families in various regions remained without electricity after the overnight Russian attack, and that energy workers had fully restored electricity in Odesa city and region (Ekonomichna Pravda, 4:17 AM CT on Dec 30). The Energy Ministry said some consumers in 12 regions were without power as of the morning and that nuclear power plants had been forced to reduce generation (Apostrophe).",
       "start": "",
       "etr": "",
-      "source": "https://alerts.energy/en",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "source": "https://epravda.com.ua/biznes/u-bilshosti-regioniv-pochalisya-vidnovlyuvalni-roboti-pislya-masovanogo-udaru-rf-zelenskiy-829241/",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 51.4982,
@@ -92,11 +92,11 @@
       "place": "Chernihiv region",
       "region": "Chernihiv, Ukraine",
       "cause": "Hourly outage schedules after Russian attacks on energy infrastructure",
-      "affected": "As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled outages in the Chernihiv region. No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed scheduled outages in the Chernihiv region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 49.9935,
@@ -104,23 +104,23 @@
       "place": "Kharkiv, Poltava and Sumy regions",
       "region": "Eastern and Northeastern Ukraine",
       "cause": "Russian attacks on energy infrastructure, emergency outages and hourly outage schedules",
-      "affected": "Kharkiv city council reported a total power outage in Kharkiv and the surrounding region, which it attributed to strikes on nearby critical infrastructure (Le Monde with AFP, published morning of Wed, Dec 30 Kyiv time). As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed region-wide emergency outages in the Kharkiv region, scheduled and local emergency outages in the Sumy region, and scheduled outages in the Poltava region. No official customer count.",
+      "affected": "Kharkiv city council reported earlier on Wed, Dec 30 that power had been cut across Kharkiv and the surrounding region after Russian strikes on critical infrastructure. By 12:28 AM CT on Dec 30 (08:28 Kyiv time), restoration had begun in parts of the Kharkiv region: electricity and water had been restored in the Zlatopil community, partial restoration had begun in the Izium and Balakliia communities, and an emergency outage continued in the Lozova community (Dumka). As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed region-wide emergency outages in the Kharkiv, Poltava and Sumy regions. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 48.4647,
       "lon": 35.0462,
       "place": "Dnipropetrovsk region, including Kryvyi Rih",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; complete blackout in Kryvyi Rih, with scheduled and local emergency outages",
-      "affected": "Oleksandr Vilkul, head of the Kryvyi Rih Defense Council, said Russian strikes on Ukraine's energy system had left Kryvyi Rih in a complete blackout, with systems switching to backup power where possible. He said 223 miners were left underground without power and a rescue operation had begun (Le Monde with AFP). As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled and local emergency outages in the Dnipropetrovsk region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; widespread blackout, followed by restoration efforts and emergency outages",
+      "affected": "The Russian attacks left Kryvyi Rih in a complete blackout, and DTEK also described the Dnipropetrovsk region as being in a total blackout (CNN). All 223 Kryvyi Rih miners who were underground during the blackout were brought to the surface, local authorities said (CNN, updated 4:45 AM CT on Dec 30). Power began returning in Kryvyi Rih in stages earlier on Dec 30. As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed region-wide emergency outages in the Dnipropetrovsk region. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "source": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 48.5079,
@@ -128,47 +128,47 @@
       "place": "Kirovohrad region",
       "region": "Kirovohrad, Ukraine",
       "cause": "System-wide failure in Ukraine's unified energy system during a Russian attack",
-      "affected": "A system-wide failure in Ukraine's unified energy system at 2:55 AM Kyiv time on Wed, Dec 30 (6:55 PM CT on Tue, Dec 29) completely cut off power to consumers, including those in the Kirovohrad region. It was not known when power would be restored (Le Monde with AFP; UNN). As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed region-wide emergency outages in the Kirovohrad region. No official customer count.",
+      "affected": "A system-wide failure in Ukraine's unified energy system at 2:55 AM Kyiv time on Wed, Dec 30 (6:55 PM CT on Tue, Dec 29) completely cut off power to consumers, including those in the Kirovohrad region. Kirovohradoblenergo spokesperson Olena Danylchenko said electricians were working to restore supply and power critical infrastructure; the utility said the restoration time was unknown (Suspilne, 1:19 AM CT on Dec 30). As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed region-wide emergency outages in the Kirovohrad region. No official customer count.",
       "start": "6:55 PM CT, Dec 29, 2026",
       "etr": "",
       "source": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 47.8388,
       "lon": 35.1396,
       "place": "Zaporizhzhia region",
       "region": "Zaporizhzhia, Ukraine",
-      "cause": "Russian attacks on energy infrastructure and hourly outage schedules (Ministry of Energy)",
-      "affected": "As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled outages in the Zaporizhzhia region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; emergency outages",
+      "affected": "More than 390,000 consumers in the Zaporizhzhia region lost electricity after overnight Russian attacks. Mykhailo Semikin, head of the Zaporizhzhia Regional Military Administration, said power engineers had restored electricity to 92% of those consumers and that repair crews were continuing their work (Interfax-Ukraine, 1:18 AM CT on Dec 30 / 09:18 Kyiv time). As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed region-wide emergency outages in the Zaporizhzhia region.",
       "start": "",
       "etr": "",
-      "source": "https://alerts.energy/en",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "source": "https://en.interfax.com.ua/news/general/1259658.html",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 46.482,
       "lon": 30.723,
       "place": "Odesa and Odesa region",
       "region": "Odesa, Ukraine",
-      "cause": "Russian attacks on Odesa; earlier widespread power cuts and scheduled outages",
-      "affected": "Serhii Lysak, head of the Odesa City Military Administration, said that Russian attacks overnight had left most of Odesa without electricity, heating and water supply, and that energy workers and municipal services were working to restore electricity and critical infrastructure (Interfax-Ukraine, 07:12 Kyiv time on Wed, Dec 30 / 11:12 PM CT on Tue, Dec 29). Earlier on the evening of Dec 29, the head of the Odesa Regional Military Administration reported widespread power cuts across Odesa and the region during an air raid alert (Ukrinform). As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled outages in the Odesa region. No official customer count.",
+      "cause": "Russian attacks on Odesa; widespread power cuts and emergency outages",
+      "affected": "President Volodymyr Zelensky said energy workers had fully restored electricity in Odesa city and region (Ekonomichna Pravda, 4:17 AM CT on Dec 30 / 12:17 Kyiv time). However, as of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site still listed region-wide emergency outages in the Odesa region. Earlier on Dec 30, the head of the Odesa City Military Administration had said most of Odesa was without electricity, heating and water after overnight Russian attacks (Interfax-Ukraine). No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://interfax.com.ua/news/general/1259586.html",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "source": "https://epravda.com.ua/biznes/u-bilshosti-regioniv-pochalisya-vidnovlyuvalni-roboti-pislya-masovanogo-udaru-rf-zelenskiy-829241/",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 46.975,
       "lon": 31.995,
       "place": "Mykolaiv region",
       "region": "Mykolaiv, Ukraine",
-      "cause": "Russian attacks on energy infrastructure and hourly outage schedules (Ministry of Energy)",
-      "affected": "As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled outages in the Mykolaiv region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; emergency outages",
+      "affected": "As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed region-wide emergency outages in the Mykolaiv region. Ukraine's Energy Ministry said emergency outages had been applied in the Mykolaiv region and several other regions after the overnight Russian attack (Apostrophe, 3:33 AM CT on Dec 30). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 49.4444,
@@ -176,11 +176,11 @@
       "place": "Cherkasy region",
       "region": "Cherkasy, Ukraine",
       "cause": "Hourly outage schedules after earlier emergency outages following Russian missile and drone attacks",
-      "affected": "As of alerts.energy's latest data update at 11:46 PM CT on Tue, Dec 29 (07:46 Kyiv time, Wed, Dec 30), the site listed scheduled outages in the Cherkasy region. No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:37 AM CT on Wed, Dec 30 (13:37 Kyiv time), the site listed scheduled outages in the Cherkasy region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 23.1136,
@@ -188,11 +188,11 @@
       "place": "Cuba",
       "region": "National electric system (SEN)",
       "cause": "Generation capacity deficit (Unión Eléctrica / provincial electricity companies)",
-      "affected": "CiberCuba listed local outage reports caused by a generation deficit overnight. Empresa Eléctrica Sancti Spíritus reported an outage on circuit 82 in Cabaiguán at 00:03 Cuba time on Wed, Dec 30 (10:03 PM CT on Tue, Dec 29). Empresa Eléctrica Camagüey reported outages on circuit Y-287, from 23:37 Cuba time on Dec 29 (9:37 PM CT), and in Imías on circuit Y545, listed at 23:36 Cuba time (9:36 PM CT). CiberCuba said these local reports did not establish a national picture for Dec 30. Its latest national figures were for 6:00 AM Cuba time (4:00 AM CT) on Dec 29, when available generation was 1,230 MW against demand of 1,725 MW; 1,335 MW of outages had been forecast for that day's peak. CiberCuba said there was no active total collapse recorded for the national electric system, which does not mean all consumers have service. No official customer count.",
+      "affected": "CiberCuba reported new local outages on Wed, Dec 30 caused by a generation deficit. Empresa Eléctrica Sancti Spíritus reported outages in circuits in Jatibonico, Cabaiguán, Taguasco and Fomento, including circuit 41 in Jatibonico from 05:55 Cuba time (3:55 AM CT) and circuits 42, 47 and 72 reported at 05:48 Cuba time (3:48 AM CT). The company also reported restorations on other circuits, and the Camagüey provincial company reported service restored on several circuits. CiberCuba said these local reports did not establish a national picture. Its latest national figures were for 6:00 AM Cuba time (4:00 AM CT) on Dec 29, when available generation was 1,230 MW against demand of 1,725 MW; 1,335 MW of outages had been forecast for that day's peak. CiberCuba said there was no active total collapse recorded for the national electric system, which does not mean all consumers have service. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.cibercuba.com/apagones/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 35.6892,
@@ -204,19 +204,19 @@
       "start": "",
       "etr": "",
       "source": "https://khabarjoo24.com/343754/news/society/power-outage-iran-1405-10-09/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": -26.2041,
       "lon": 28.0473,
-      "place": "Gauteng and KwaZulu-Natal",
+      "place": "Gauteng, KwaZulu-Natal and Free State",
       "region": "South Africa",
-      "cause": "Localized utility and municipal outages, including a transmission line trip, cable faults and cable theft (no national load shedding)",
-      "affected": "EskomSePush's homepage showed 593 days since load shedding. Although the page headed its listing as outages in 85 areas in 16 municipalities, that listing also included water and internet outages. Its municipal breakdown showed power off in 20 areas of Tshwane, 18 areas of Johannesburg, 10 areas of Ekurhuleni, 8 areas of eThekwini and 4 areas of Mangaung. In Tshwane, an outage affecting The Reeds and nearby areas began at 23:59 South African time on Tue, Dec 29 (3:59 PM CT) and covered 11 areas. Another Tshwane outage after a line trip continued to affect Erasmia, Claudius, Laudium and two other areas. In Johannesburg, City Power reported cable theft affecting parts of the Honeydew Ridge area. The earlier Bellair substation explosion in eThekwini was now marked by the site as power that may be back. No overall customer count was shown.",
+      "cause": "Localized utility and municipal outages, including transformer and line trips and cable faults (no national load shedding)",
+      "affected": "EskomSePush's homepage showed 593 days since national load shedding. It showed power off in 24 areas of Johannesburg, 24 of Tshwane, 16 of Mangaung, 15 of Ekurhuleni and 9 of eThekwini. In Mangaung, an outage after a Harvard substation trip began at 10:36 South African time on Wed, Dec 30 (2:36 AM CT) and affected 10 areas, including Bayswater, Bloemfontein and Dan Pienaar; another outage affecting Langenhoven Park and 15 other areas had continued since Dec 29. In Tshwane, the City of Tshwane said an outage continued in The Reeds, Amberfield Ridge, Heuweloord and nearby areas, and transformer trips kept power off in Erasmia, Claudius, Laudium and other areas. In Johannesburg, City Power reported that a cable fault still left five load centres without power around Parkview and Westcliff. No overall customer count was shown.",
       "start": "",
       "etr": "",
       "source": "https://esp.info/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": -30.0346,
@@ -228,7 +228,7 @@
       "start": "",
       "etr": "",
       "source": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/leite-ve-possibilidade-de-cassacao-da-concessao-da-ceee-equatorial-apos-falhas-no-fornecimento-de-energia-cmy9jlpbf00s7015rolifc98a.html",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": -22.9068,
@@ -236,11 +236,11 @@
       "place": "Rio de Janeiro state",
       "region": "Rio de Janeiro, Brazil",
       "cause": "Heat wave causing increased electricity consumption, grid overload and equipment damage (Light)",
-      "affected": "PowerOutageMap.live listed 61,882 customers without electricity in Rio de Janeiro state, with its feed updated at 10:26 PM CT on Tue, Dec 29: 42,695 Light customers and 19,187 Enel Rio customers. Its municipal breakdown listed 36,865 customers without power in the city of Rio de Janeiro, followed by Angra dos Reis (5,391) and Paraty (2,157). Earlier, Light's emergency map at 23:08 local time (8:08 PM CT) on Dec 29 showed more than 33,400 properties without power in its service area, 627 of them for more than 48 hours (UOL).",
+      "affected": "PowerOutageMap.live listed 37,806 customers without electricity in Rio de Janeiro state, with its feed updated at 4:36 AM CT on Wed, Dec 30: 28,406 Light customers and 9,400 Enel Rio customers. Its municipal breakdown, which listed 37,784 customers across 60 places, showed the largest totals in the city of Rio de Janeiro (23,780), Nova Iguaçu (1,679), Angra dos Reis (1,269), Cabo Frio (1,054) and Macaé (1,024). Earlier, Light's emergency map at 11:08 PM local time (8:08 PM CT) on Dec 29 showed more than 33,400 properties without power in its service area, 627 of them for more than 48 hours (UOL).",
       "start": "",
       "etr": "",
       "source": "https://poweroutagemap.live/outages/brazil/rio-de-janeiro",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": -24.89,
@@ -248,11 +248,11 @@
       "place": "Paraná",
       "region": "Paraná, Brazil",
       "cause": "In Foz do Iguaçu, the largest concentration, a storm brought down trees and damaged the power grid",
-      "affected": "PowerOutageMap.live listed 29,509 Copel customers without electricity in Paraná, with its feed updated at 10:26 PM CT on Tue, Dec 29. The largest municipal totals in a separate place-based breakdown, which listed 29,066 customers across 60 places, were in Foz do Iguaçu (10,966), Marialva (3,871), Sarandi (3,057), Apucarana (2,137) and Jandaia do Sul (1,834). Portal da Cidade reported that about 10,000 consumers in Foz do Iguaçu remained without power at 22:30 local time (7:30 PM CT) on Dec 29 after a late-afternoon storm, with Copel crews working overnight.",
+      "affected": "PowerOutageMap.live listed 18,268 Copel customers without electricity in Paraná, with its feed updated at 4:36 AM CT on Wed, Dec 30. The largest municipal totals in a separate place-based breakdown, which listed 17,788 customers across 60 places, were in Foz do Iguaçu (5,676), Apucarana (2,332), Jandaia do Sul (1,837), Novo Itacolomi (1,496) and Marialva (960). Portal da Cidade reported earlier that about 10,000 consumers in Foz do Iguaçu remained without power at 10:30 PM local time (7:30 PM CT) on Dec 29 after a late-afternoon storm.",
       "start": "",
       "etr": "",
       "source": "https://poweroutagemap.live/outages/brazil/parana",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 34.3,
@@ -260,11 +260,11 @@
       "place": "Kashmir (remaining affected areas)",
       "region": "Jammu and Kashmir, India",
       "cause": "Heavy snowfall and winter weather damaging electricity lines and receiving stations (KPDCL)",
-      "affected": "As of 8:55 AM India time on Wed, Dec 30 (9:25 PM CT on Tue, Dec 29), 1,174 of Kashmir's 1,325 11 kV feeders (88.60%) were operational, according to the Kashmir Power Distribution Corporation Limited (KPDCL). In addition, 130 of 135 33 kV lines and 328 of 351 receiving stations were operational. KPDCL said field teams continued to work in the remaining affected areas despite challenging winter conditions. Greater Kashmir reported that most of north Kashmir's Kupwara district had continued without electricity on Dec 29 because of uprooted trees, snapped lines and heavy snow; an official said the 132 kV transmission line supplying the district was restored late Tuesday evening. No official customer count.",
+      "affected": "As of 12:45 PM India time on Wed, Dec 30 (1:15 AM CT), 1,181 of Kashmir's 1,325 11 kV feeders (89.13%) were operational, according to the Kashmir Power Distribution Corporation Limited (KPDCL). In addition, 130 of 135 33 kV lines and 328 of 351 receiving stations were operational. KPDCL said field teams continued restoration work in the remaining affected areas. Greater Kashmir reported that most of north Kashmir's Kupwara district had continued without electricity on Dec 29 because of uprooted trees, snapped lines and heavy snow; an official said the 132 kV transmission line supplying the district was restored late Tuesday evening. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://x.com/kpdcloffice/status/2138121052811108544",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "source": "https://x.com/kpdcloffice/status/2138173697382867310",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 32.2,
@@ -276,7 +276,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.aninews.in/news/national/general-news/rain-snowfall-block-326-roads-in-himachal-961-power-transformers-disrupted20261230080556/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 46.8,
@@ -284,11 +284,11 @@
       "place": "Quebec",
       "region": "Quebec, Canada",
       "cause": "Winter storm with snow and strong wind gusts (The Canadian Press)",
-      "affected": "PowerOutage.com listed 36,041 Hydro-Québec customers without power in Quebec, with data last updated at 11:40 PM CT on Tue, Dec 29. Earlier on Dec 29, the winter storm had cut power to more than 100,000 customers at its peak, mainly in Montérégie, Mauricie and Chaudière-Appalaches (Montreal Gazette).",
+      "affected": "PowerOutage.com listed 25,081 Hydro-Québec customers without power in Quebec, with data last updated at 5:50 AM CT on Wed, Dec 30. Earlier on Dec 29, the winter storm had cut power to more than 100,000 customers at its peak, mainly in Montérégie, Mauricie and Chaudière-Appalaches (Montreal Gazette).",
       "start": "",
       "etr": "",
       "source": "https://poweroutage.com/ca/province/quebec",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 34.5553,
@@ -300,7 +300,7 @@
       "start": "",
       "etr": "",
       "source": "https://8am.media/eng/kabul-power-cuts-leave-families-in-the-dark-disrupt-work-and-life/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
     },
     {
       "lat": 30.1798,
@@ -312,7 +312,43 @@
       "start": "",
       "etr": "",
       "source": "https://www.dailyindependent.com.pk/2026/12/29/qesco-under-fire-over-prolonged-power-outages-in-quetta/",
-      "updated": "11:49 PM CT, Dec 29, 2026"
+      "updated": "5:56 AM CT, Dec 30, 2026"
+    },
+    {
+      "lat": 36.5021,
+      "lon": 40.7477,
+      "place": "Hasakah Governorate",
+      "region": "Hasakah, Syria",
+      "cause": "Emergency fault on the 230 kV Tabqa–Al-Abwab high-voltage transmission line",
+      "affected": "Electricity supply was cut to all areas of Hasakah Governorate on Wed, Dec 30, according to SANA, the Syrian state news agency, in a report published at 11:26 AM Damascus time (2:26 AM CT). The director general of the Hasakah Electricity Company said technical crews had begun inspecting the line to locate and repair the fault. SANA described the line as the governorate's current main source of electricity. The outage also stopped water pumping at the Alouk station. No official customer count.",
+      "start": "",
+      "etr": "",
+      "source": "https://sana.sy/governorates/2678585/",
+      "updated": "5:56 AM CT, Dec 30, 2026"
+    },
+    {
+      "lat": -27.2,
+      "lon": 152.7,
+      "place": "Queensland",
+      "region": "Queensland, Australia",
+      "cause": "Grid or supply issue reported as the primary driver by PowerOutageMap.live",
+      "affected": "PowerOutageMap.live listed 11,745 customers without electricity in Queensland across 34 places and 36 active outages, with its feed updated at 4:36 AM CT on Wed, Dec 30: 8,390 Ergon Energy Network customers and 3,355 Energex customers. The largest totals listed were in Abbeywood (6,502), Burleigh Heads (2,406) and Charlestown (979).",
+      "start": "",
+      "etr": "",
+      "source": "https://poweroutagemap.live/outages/australia/queensland",
+      "updated": "5:56 AM CT, Dec 30, 2026"
+    },
+    {
+      "lat": -31.4201,
+      "lon": -64.1888,
+      "place": "Córdoba",
+      "region": "Córdoba, Argentina",
+      "cause": "Storm with strong winds, heavy rain and lightning; high temperatures and strong winds affecting power lines (EPEC)",
+      "affected": "A storm on the night of Tue, Dec 29 disrupted electricity in various parts of the city of Córdoba. EPEC spokesperson Alfredo Camponovo said 57 of the city's 420 medium-voltage distribution lines were affected at the peak of the storm, and 13 still had problems at the start of the morning on Wed, Dec 30. The utility expected to fully normalize service during the day (La Voz, 5:00 AM CT on Dec 30). No official customer count.",
+      "start": "",
+      "etr": "During the day on Wed, Dec 30, 2026 (no specific time given)",
+      "source": "https://www.lavoz.com.ar/ciudadanos/epec-reclamos-falta-luz-tormenta-sistema-situacion-normal_0_xF3xoTxFSQ.html",
+      "updated": "5:56 AM CT, Dec 30, 2026"
     }
   ]
 }
