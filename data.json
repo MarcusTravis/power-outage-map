@@ -1,5 +1,5 @@
 {
-  "as_of": "8:51 AM CT, Thursday, December 31, 2026",
+  "as_of": "10:00 AM CT, Thursday, December 31, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "150,881 customers out",
+      "affected": "153,381 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:51 AM CT",
+      "updated": "10:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -56,11 +56,11 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "10,808 customers out",
+      "affected": "11,863 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-hampshire",
-      "updated": "8:51 AM CT"
+      "updated": "10:00 AM CT"
     },
     {
       "lat": 42.2596,
