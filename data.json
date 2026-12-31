@@ -1,5 +1,5 @@
 {
-  "as_of": "11:53 PM CT, Wednesday, December 30, 2026",
+  "as_of": "12:00 AM CT, Thursday, December 31, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "289,566 customers out",
+      "affected": "290,088 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:55 PM CT",
+      "updated": "12:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
