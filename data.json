@@ -1,5 +1,5 @@
 {
-  "as_of": "12:55 PM CT, Thursday, December 31, 2026",
+  "as_of": "2:00 PM CT, Thursday, December 31, 2026",
   "outages": [
     {
       "lat": null,
@@ -7,24 +7,12 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "149,644 customers out",
+      "affected": "122,060 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "12:55 PM CT",
+      "updated": "2:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
-    },
-    {
-      "lat": 37.4316,
-      "lon": -78.6569,
-      "place": "Virginia",
-      "region": "United States",
-      "cause": "",
-      "affected": "36,987 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/virginia",
-      "updated": "2:00 AM CT"
     },
     {
       "lat": 37.1661,
@@ -32,11 +20,23 @@
       "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "35,517 customers out",
+      "affected": "37,241 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/california",
-      "updated": "12:55 PM CT"
+      "updated": "2:00 PM CT"
+    },
+    {
+      "lat": 37.4316,
+      "lon": -78.6569,
+      "place": "Virginia",
+      "region": "United States",
+      "cause": "",
+      "affected": "25,309 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/virginia",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 38.6409,
@@ -44,11 +44,11 @@
       "place": "West Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "27,072 customers out",
+      "affected": "22,339 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/west%20virginia",
-      "updated": "2:00 AM CT"
+      "source": "https://massoutage.com/west-virginia",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 43.6805,
@@ -56,11 +56,11 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "10,396 customers out",
+      "affected": "9,304 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/new%20hampshire",
-      "updated": "2:00 AM CT"
+      "source": "https://massoutage.com/new-hampshire",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 42.2596,
@@ -68,11 +68,11 @@
       "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "9,976 customers out",
+      "affected": "6,427 customers out",
       "start": "",
       "etr": "",
-      "source": "https://poweroutage.us/area/state/massachusetts",
-      "updated": "2:00 AM CT"
+      "source": "https://massoutage.com/massachusetts",
+      "updated": "2:00 PM CT"
     },
     {
       "lat": 50.45,
