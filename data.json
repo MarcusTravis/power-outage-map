@@ -1,5 +1,5 @@
 {
-  "as_of": "11:49 PM CT, Thursday, December 31, 2026",
+  "as_of": "12:00 AM CT, Friday, January 1, 2027",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "121,366 customers out",
+      "affected": "126,157 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "11:00 PM CT",
+      "updated": "12:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -56,11 +56,11 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "9,440 customers out",
+      "affected": "9,345 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/new-hampshire",
-      "updated": "11:00 PM CT"
+      "updated": "12:00 AM CT"
     },
     {
       "lat": 42.2596,
