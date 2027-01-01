@@ -1,5 +1,5 @@
 {
-  "as_of": "11:57 AM CT, Friday, January 1, 2027",
+  "as_of": "12:00 PM CT, Friday, January 1, 2027",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "130,745 customers out",
+      "affected": "118,290 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "10:00 AM CT",
+      "updated": "12:00 PM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -20,11 +20,11 @@
       "place": "California",
       "region": "United States",
       "cause": "",
-      "affected": "57,123 customers out",
+      "affected": "56,322 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/california",
-      "updated": "10:00 AM CT"
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 37.4316,
@@ -32,11 +32,11 @@
       "place": "Virginia",
       "region": "United States",
       "cause": "",
-      "affected": "15,448 customers out",
+      "affected": "14,748 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/virginia",
-      "updated": "10:00 AM CT"
+      "source": "https://poweroutage.us/area/state/virginia",
+      "updated": "2:00 AM CT"
     },
     {
       "lat": 38.6409,
@@ -56,23 +56,23 @@
       "place": "New Hampshire",
       "region": "United States",
       "cause": "",
-      "affected": "10,177 customers out",
+      "affected": "7,321 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/new-hampshire",
-      "updated": "10:00 AM CT"
+      "source": "https://poweroutage.us/area/state/new%20hampshire",
+      "updated": "2:00 AM CT"
     },
     {
-      "lat": 31.1761,
-      "lon": -99.3453,
-      "place": "Texas",
+      "lat": 42.2596,
+      "lon": -71.8083,
+      "place": "Massachusetts",
       "region": "United States",
       "cause": "",
-      "affected": "5,039 customers out",
+      "affected": "2,151 customers out",
       "start": "",
       "etr": "",
-      "source": "https://massoutage.com/texas",
-      "updated": "10:00 AM CT"
+      "source": "https://massoutage.com/massachusetts",
+      "updated": "12:00 PM CT"
     },
     {
       "lat": 50.45,
