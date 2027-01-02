@@ -1,5 +1,5 @@
 {
-  "as_of": "8:00 AM CT, Saturday, January 2, 2027",
+  "as_of": "8:55 AM CT, Saturday, January 2, 2027",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "86,157 customers out",
+      "affected": "87,216 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "8:00 AM CT",
+      "updated": "8:55 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,23 @@
       "place": "Utah",
       "region": "United States",
       "cause": "",
-      "affected": "10,400 customers out",
+      "affected": "10,199 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/utah",
-      "updated": "8:00 AM CT"
+      "updated": "8:55 AM CT"
+    },
+    {
+      "lat": 37.4316,
+      "lon": -78.6569,
+      "place": "Virginia",
+      "region": "United States",
+      "cause": "",
+      "affected": "7,419 customers out",
+      "start": "",
+      "etr": "",
+      "source": "https://massoutage.com/virginia",
+      "updated": "8:55 AM CT"
     },
     {
       "lat": 18.338,
@@ -60,18 +72,6 @@
       "start": "",
       "etr": "",
       "source": "https://poweroutage.us/area/state/arizona",
-      "updated": "2:07 AM CT"
-    },
-    {
-      "lat": 38.6409,
-      "lon": -80.6227,
-      "place": "West Virginia",
-      "region": "United States",
-      "cause": "",
-      "affected": "5,924 customers out",
-      "start": "",
-      "etr": "",
-      "source": "https://poweroutage.us/area/state/west%20virginia",
       "updated": "2:07 AM CT"
     },
     {
