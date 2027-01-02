@@ -2,7 +2,7 @@
 
 > Free, ad-free, unofficial live map and table of significant power outages and blackouts worldwide. Each outage lists the place, country, cause, customers affected (or MW shortfall), start time, estimated restoration time when published, a source link, and when it was last checked.
 
-Latest snapshot: 5:00 AM CT, Saturday, January 2, 2027. Times on the site are US Central Time (CT).
+Latest snapshot: 5:55 AM CT, Saturday, January 2, 2027. Times on the site are US Central Time (CT).
 
 ## What the site shows
 
@@ -32,6 +32,7 @@ Latest snapshot: 5:00 AM CT, Saturday, January 2, 2027. Times on the site are US
 - [Venezuela Power Outage Today](https://blackoutsmap.com/venezuela/): current outages in Venezuela
 - [South Africa Power Outage Today](https://blackoutsmap.com/south-africa/): current outages in South Africa
 - [Iran Power Outage Today](https://blackoutsmap.com/iran/): current outages in Iran
+- [Iraq Power Outage Today](https://blackoutsmap.com/iraq/): current outages in Iraq
 - [Brazil Power Outage Today](https://blackoutsmap.com/brazil/): current outages in Brazil
 - [Nigeria Power Outage Today](https://blackoutsmap.com/nigeria/): current outages in Nigeria
 - [US Virgin Islands Power Outage Today](https://blackoutsmap.com/us-virgin-islands/): current outages in the U.S. Virgin Islands

@@ -1,5 +1,5 @@
 {
-  "as_of": "5:00 AM CT, Saturday, January 2, 2027",
+  "as_of": "5:55 AM CT, Saturday, January 2, 2027",
   "outages": [
     {
       "lat": null,
@@ -80,23 +80,23 @@
       "place": "Kyiv and nationwide",
       "region": "Ukraine",
       "cause": "Russian attacks on energy infrastructure, emergency outages and scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed 16 regions with scheduled outages and no regions with emergency restrictions. The city of Kyiv and the Kyiv region were listed under scheduled outages. On the morning of Jan 1, Ukrenergo said all regions had returned to scheduled restrictions, that some regions would have hourly outage schedules of up to four groups, and that energy workers were continuing to restore equipment damaged by Russian attacks (UNN). Separately, Ukraine's energy ministry said bad weather had left more than 230 settlements in the Sumy and Kyiv regions without electricity as of the morning of Jan 1, with repair crews working to restore service (Ukrinform). Ukrenergo said on the afternoon of Jan 1 that hourly outages would continue on Sat, Jan 2, affecting 0.5 to 3 groups depending on the region and time of day (UNN).",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed 16 regions with scheduled outages and seven areas with emergency restrictions. The city of Kyiv and the Kyiv region were both listed under region-wide emergency outages. UNN reported on Jan 2, citing Ukrenergo, that Russian attacks on energy infrastructure had caused large-scale power outages in seven regions: Sumy, Poltava, Kharkiv, Kirovohrad, Dnipropetrovsk, Donetsk and Zaporizhzhia. DTEK said emergency outages covered the entire Kyiv region and that outage schedules do not apply during emergency outages. Ukrenergo said restoring power to critical infrastructure was the top priority, followed by gradually restoring electricity to all consumers.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 51.4982,
       "lon": 31.2893,
       "place": "Chernihiv region",
       "region": "Chernihiv, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; earlier region-wide blackout, now scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Chernihiv region. At 12:34 PM CT on Dec 30, Ukraine's energy ministry included the Chernihiv region among the areas with large-scale power outages following Russian attacks on energy infrastructure. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; region-wide emergency outages",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed region-wide emergency outages in the Chernihiv region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 49.9935,
@@ -104,47 +104,47 @@
       "place": "Kharkiv, Poltava and Sumy regions",
       "region": "Eastern and Northeastern Ukraine",
       "cause": "Russian attacks on energy infrastructure, emergency outages and hourly outage schedules",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Kharkiv, Poltava and Sumy regions. Separately, bad weather left more than 230 settlements in the Sumy and Kyiv regions combined without electricity as of the morning of Jan 1, according to Ukraine's energy ministry (24 Kanal). No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled and local emergency outages in the Sumy region, and scheduled outages in the Kharkiv and Poltava regions. On Jan 2, Ukrenergo included all three regions among the seven regions where Russian attacks on energy infrastructure left consumers without electricity (UNN). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 48.4647,
       "lon": 35.0462,
       "place": "Dnipropetrovsk region, including Kryvyi Rih",
       "region": "Dnipropetrovsk, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; earlier widespread blackout, followed by restoration efforts and scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Dnipropetrovsk region. No official customer count.",
+      "cause": "Russian attack on energy infrastructure caused a large-scale grid failure",
+      "affected": "On Jan 2, 2027, UNN reported, citing Ukrenergo and DTEK, that the Dnipropetrovsk region was completely without power, including critical infrastructure, after a large-scale failure caused by an attack. DTEK said energy workers would first restore power to critical facilities such as boiler houses and water utilities, while also restoring electricity to residents' homes. As of alerts.energy's 5:26 AM CT update on Jan 2, that tracker separately listed the region under scheduled and local emergency outages. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://unn.ua/en/news/widespread-power-outages-in-seven-regions-an-incident-in-the-dnipropetrovsk-region-due-to-russian-attacks",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 48.5079,
       "lon": 32.2623,
       "place": "Kirovohrad region",
       "region": "Kirovohrad, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; earlier system-wide grid failure, now scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Kirovohrad region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; scheduled outages",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled outages in the Kirovohrad region. On Jan 2, Ukrenergo included the Kirovohrad region among the seven regions where Russian attacks on energy infrastructure left consumers without electricity (UNN). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 47.8388,
       "lon": 35.1396,
       "place": "Zaporizhzhia region",
       "region": "Zaporizhzhia, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; earlier widespread blackout, now scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Zaporizhzhia region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; scheduled and local emergency outages",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled and local emergency outages in the Zaporizhzhia region. On Jan 2, Ukrenergo included the Zaporizhzhia region among the seven regions where Russian attacks on energy infrastructure left consumers without electricity (UNN). No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 46.482,
@@ -152,23 +152,23 @@
       "place": "Odesa and Odesa region",
       "region": "Odesa, Ukraine",
       "cause": "Russian attacks on Odesa; earlier emergency outages, now scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Odesa region. No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled outages in the Odesa region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 46.975,
       "lon": 31.995,
       "place": "Mykolaiv region",
       "region": "Mykolaiv, Ukraine",
-      "cause": "Russian attacks on energy infrastructure; earlier emergency outages, now scheduled outages",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Mykolaiv region. No official customer count.",
+      "cause": "Russian attacks on energy infrastructure; scheduled and local emergency outages",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled and local emergency outages in the Mykolaiv region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 49.4444,
@@ -176,23 +176,23 @@
       "place": "Cherkasy region",
       "region": "Cherkasy, Ukraine",
       "cause": "Scheduled outages after Russian attacks on energy infrastructure",
-      "affected": "As of alerts.energy's latest data update at 11:44 PM CT on Fri, Jan 1, 2027 (07:44 Kyiv time on Sat, Jan 2), the site listed scheduled outages in the Cherkasy region. No official customer count.",
+      "affected": "As of alerts.energy's latest data update at 5:26 AM CT on Sat, Jan 2, 2027 (13:26 Kyiv time), the site listed scheduled outages in the Cherkasy region. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://alerts.energy/en",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 23.1136,
       "lon": -82.3666,
       "place": "Cuba",
       "region": "National electric system (SEN)",
-      "cause": "Generation capacity deficit (Unión Eléctrica / provincial electricity companies)",
-      "affected": "For Fri, Jan 1, 2027, Cuba's Unión Eléctrica forecast outages equivalent to 550 MW at midday (10:00 AM CT) and 1,320 MW during the peak period; there had been no generation-related outages at 6:00 AM Cuba time (4:00 AM CT) (Cuba Status, CiberCuba). During the peak, the forecast available supply was 1,410 MW against projected demand of 2,700 MW. On the evening of Jan 1, CiberCuba recorded reports from provincial electricity companies of outages caused by the generation deficit in Camagüey and Sancti Spíritus, followed by restoration on several circuits later that night. At 19:20 Cuba time (5:20 PM CT), a report listed 43 MW of affected demand in Guantánamo. At 23:46 Cuba time (9:46 PM CT), Sancti Spíritus's electricity company reported that Line 1815 Topes de Collantes was faulty and that the causes were being checked. CiberCuba's tracker for Sat, Jan 2, said the national grid was interconnected and no total collapse was active. Havana's electricity company had included circuits in nine Havana municipalities in planned rotating outages from Jan 1 to Jan 8, 2027 (CiberCuba). No official customer count.",
+      "cause": "Generation capacity deficit, including fuel shortages (provincial electricity companies)",
+      "affected": "At 06:00 Cuba time (4:00 AM CT) on Sat, Jan 2, 2027, reported available generation for Cuba's national electric system was 1,346 MW, 64 MW less than at the same time the previous day, CiberCuba reported, citing Holguín's electricity company. The same company reported that the shortfall caused by lack of fuel exceeded 1,100 MW at 06:00. CiberCuba said local reports described outages and restorations in Villa Clara, Sancti Spíritus, Havana and Holguín. At 01:24 Cuba time (11:24 PM CT on Jan 1), Sancti Spíritus's electricity company reported that circuits 41 and 99 in Jatibonico were affected by an unidentified fault. CiberCuba said the national grid was interconnected and no total collapse was active. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://www.cibercuba.com/apagones/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 10.6666,
@@ -200,23 +200,23 @@
       "place": "Zulia and other parts of Venezuela (except Caracas)",
       "region": "Venezuela",
       "cause": "Electricity rationing amid power shortages and deteriorating electricity infrastructure",
-      "affected": "As of 1:46 AM Venezuela time on Sat, Jan 2, 2027 (11:46 PM CT on Fri, Jan 1), the collaborative tracker GeoBlackout said user reports of Corpoelec outages were above their usual level. On Jan 1, El Nacional reported that users in Apure, Barinas, Carabobo, Táchira and Zulia said they had spent several hours without electricity over the New Year, and that residents had protested the outages in several states on the night of Dec 31. El Pitazo reported on Dec 29 that six-hour power cuts continued across most of Venezuela except Caracas. In late December, Delcy Rodríguez said a floating power plant brought to Zulia was expected to be connected to the grid on Jan 8, 2027 (El Pitazo). No official customer count.",
+      "affected": "As of 7:52 AM Venezuela time on Sat, Jan 2, 2027 (5:52 AM CT), the collaborative tracker GeoBlackout said user reports of Corpoelec outages were well above their usual level, indicating a probable outage. It identified Zulia as the most affected area over the previous three hours. Several users reported losing power at around 2:00 to 2:30 AM Venezuela time. On Jan 1, El Nacional reported that users in Apure, Barinas, Carabobo, Táchira and Zulia said they had spent several hours without electricity over the New Year, and that residents had protested the outages in several states on the night of Dec 31. GeoBlackout is based on user reports. No official customer count.",
       "start": "",
       "etr": "",
       "source": "https://geoblackout.com/ve/report/corte-de-luz/corpoelec",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 35.6892,
       "lon": 51.389,
       "place": "Tehran and other provinces",
       "region": "Iran",
-      "cause": "Winter fuel shortages at power plants; planned household electricity rationing",
-      "affected": "Power cuts across Iran were averaging two hours, Iranian Mehr news agency reported on Wed, Dec 30, according to Turkish Minute. Deputy Energy Minister Mostafa Rajabi Mashhadi said Iran plans to import 450 MW of electricity from Turkey to power petrochemical plants, that the cuts could end once supplies of natural gas and other fuels to power plants return to normal, and urged households to reduce electricity consumption by 15 to 20 percent. Electricity industry spokesperson Ehsan Zabihzadeh had announced nationwide scheduled household power cuts of two hours daily from Saturday through Thursday, exempting Fridays and official public holidays (Arab Times, Dec 24). No official customer count. It is now early Saturday, Jan 2, in Iran, when the announced schedule resumes planned cuts.",
+      "cause": "Electricity and gas shortages; repeated scheduled and unscheduled power cuts",
+      "affected": "In a report published on Sat, Jan 2, 2027, The Independent said residents, workers and business owners in several Iranian provinces described widespread damage from repeated electricity and gas outages. A restaurant owner in central Tehran said power was cut twice a day for two hours at a time. A bakery owner in Shiraz reported unscheduled cuts, including a six-hour blackout that week, and a resident of Sari said power went out for two to four hours every day. Power cuts across Iran were averaging two hours, Iranian Mehr news agency reported on Dec 30, according to Turkish Minute. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://www.turkishminute.com/2026/12/30/iran-plans-to-import-electricity-from-turkey-as-blackouts-persist/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://www.independent.co.uk/news/world/middle-east/iran-blackout-gas-shortage-economy-b3108157.html",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": -26.2041,
@@ -224,23 +224,11 @@
       "place": "Gauteng and KwaZulu-Natal",
       "region": "South Africa",
       "cause": "Localized utility and municipal outages (no national load shedding)",
-      "affected": "As of its update at 07:48 South African time on Sat, Jan 2, 2027 (11:48 PM CT on Fri, Jan 1), EskomSePush showed 596 days since national load shedding and outages in 83 areas across 19 municipalities in its power, water and internet categories. Its list showed power off in 15 areas of Ekurhuleni, 14 of Tshwane, 8 of Johannesburg and 1 of eThekwini. It listed power off in Menlo Park, Brooklyn, Hazelwood and Lynnwood in Tshwane since 15:18 South African time on Jan 1 (7:18 AM CT). A separate outage after a suspected substation trip affected La Montagne, Murrayfield and Willow Park Manor in Tshwane since 23:31 South African time (3:31 PM CT). An official City Power notice said the Austin View outage in Johannesburg remained under investigation, with investigations to resume once technicians were on site and no restoration estimate available. That outage, covering President Park Farms, Austin View Farms and Glen Austin AH SP1, had been listed since 06:04 South African time on Jan 1 (10:04 PM CT on Dec 31). The site is based on reports from residents as well as official notices. It showed no overall customer count.",
+      "affected": "As of its update at 13:51 South African time on Sat, Jan 2, 2027 (5:51 AM CT), EskomSePush showed 596 days since national load shedding and outages in 129 areas across 26 municipalities in its power, water and internet categories. It listed power off in 24 areas of Johannesburg, 22 of Ekurhuleni, 17 of Tshwane and 5 of eThekwini. Power had been off in Menlo Park, Brooklyn, Hazelwood and Lynnwood in Tshwane since 15:18 South African time on Jan 1 (7:18 AM CT). Another outage covering 11 areas, including Daveyton and Benoni in Ekurhuleni, had been listed since 15:59 South African time on Jan 1 (7:59 AM CT). The site is based on reports from residents as well as official notices. It showed no overall customer count.",
       "start": "",
       "etr": "",
       "source": "https://esp.info/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
-    },
-    {
-      "lat": -33.85,
-      "lon": 18.6,
-      "place": "Cape Town, including Kraaifontein and Durbanville",
-      "region": "Western Cape, South Africa",
-      "cause": "",
-      "affected": "As of its update at 07:48 South African time on Sat, Jan 2, 2027 (11:48 PM CT on Fri, Jan 1), EskomSePush listed power off in 15 areas of Cape Town, down from the 55 areas it listed in its 5:53 PM CT update on Jan 1. Current affected areas included Belmont Park, Cape Gate, D'urbanvale, Kraaifontein East 2, Langeberg Hoogte, Peerless Park and Windsor Park Estate, mostly since shortly after 01:21 South African time on Jan 2 (5:21 PM CT on Jan 1). The site is based on reports from residents as well as official notices. It showed no customer count or cause.",
-      "start": "",
-      "etr": "",
-      "source": "https://esp.info/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": -30.0346,
@@ -248,11 +236,11 @@
       "place": "Rio Grande do Sul",
       "region": "Brazil",
       "cause": "New storms from an extratropical cyclone on Wed, Dec 30, with strong winds causing severe damage to the power grid (CEEE Equatorial)",
-      "affected": "Rio Grande do Sul had 98,700 connection points without electricity on the evening of Fri, Jan 1, 2027, according to official updates from the utilities reported by GZH. CEEE Equatorial's bulletin at 22:01 local time (7:01 PM CT) counted 69,300 points without electricity, including 16,900 affected customers in Porto Alegre, followed by 9,700 affected in Viamão, 5,500 in Alvorada and 312 points in Rio Grande. CEEE Equatorial had 359 teams in the field. CPFL RGE counted 29,300 customers still having problems with their electricity supply. GZH said the storm on Wed, Dec 30 had at its peak affected 1.2 million points. CPFL RGE expected full restoration in its service area by the end of Sunday, Jan 3, while CEEE Equatorial said it still could not predict when its supply would be fully restored.",
+      "affected": "Citing utility data from the morning of Sat, Jan 2, 2027, GZH reported that more than 69,000 customers remained without electricity in Rio Grande do Sul. CEEE Equatorial's dashboard showed 43,760 customers without electricity at around 7:45 local time (4:45 AM CT), including 9,753 in Porto Alegre, 6,000 in Viamão and 3,089 in Alvorada. CEEE Equatorial had 332 teams working. RGE reported 26,044 customers without electricity in its service area at around 6:50 local time (3:50 AM CT), with the Serra, metropolitan, Vale do Taquari, Planalto and Central regions among those most affected by the storm on Wed, Dec 30. Some repairs were being carried out with Civil Defense and firefighters.",
       "start": "",
       "etr": "",
-      "source": "https://gauchazh.clicrbs.com.br/geral/noticia/2027/01/98-mil-pontos-seguem-com-falta-de-energia-no-rs-dois-dias-apos-temporal-cmyde5sn101jh015rq1de3s36.html",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://gauchazh.clicrbs.com.br/geral/noticia/2027/01/mais-de-69-mil-clientes-seguem-sem-energia-eletrica-neste-sabado-no-rs-cmyearztf01n2015r2klwxnso.html",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": -22.9068,
@@ -260,11 +248,11 @@
       "place": "Rio de Janeiro state",
       "region": "Rio de Janeiro, Brazil",
       "cause": "Heat wave causing increased electricity consumption, grid overload and equipment damage (Light); some Copacabana areas switched off for underground grid repairs",
-      "affected": "At around 21:30 local time (6:30 PM CT) on Fri, Jan 1, 2027, Light's website showed 50,638 people without electricity in Rio de Janeiro state, including 41,107 in the city of Rio de Janeiro, O Dia reported. O Dia said Light's count had fluctuated during the day between about 36,000 and 51,000, and that Copacabana was among the most affected neighborhoods. Earlier, Light's records showed 35,999 consumer units without electricity across the city of Rio de Janeiro at 19:13 local time (4:13 PM CT), including 18,922 in Copacabana; Light had given no estimate for restoring service, G1 reported.",
+      "affected": "In a report published at 8:12 local time (5:12 AM CT) on Sat, Jan 2, 2027, CBN said Light's dashboard showed more than 30,000 addresses without electricity across 144 neighborhoods in the city of Rio de Janeiro. Light said it had restored electricity to about 16,000 customers in Copacabana whose service was interrupted on the morning of Jan 1, and that it was continuing to work on isolated cases. Some of the longest-running outages in Copacabana, the city center, Lapa and Gávea had lasted several days. Light said it had 350 generators and 2,000 workers mobilized.",
       "start": "",
       "etr": "",
-      "source": "https://odia.ig.com.br/rio-de-janeiro/2027/01/7336451-light-tem-ate-placar-para-acompanhar-o-caos-da-falta-de-energia-no-rio.html",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://cbn.globo.com/rio-de-janeiro/noticia/2027/01/02/trinta-mil-enderecos-estao-sem-luz-no-rio-pontos-mais-criticos-estao-ha-mais-de-sete-dias-sem-energia.ghtml",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": -24.89,
@@ -272,11 +260,11 @@
       "place": "Paraná",
       "region": "Paraná, Brazil",
       "cause": "Multiple distribution outages; in Foz do Iguaçu, the largest concentration, a storm brought down trees and damaged the power grid",
-      "affected": "The latest available PowerOutageMap.live Brazil update, from 5:23 PM CT on Fri, Jan 1, 2027, listed 17,310 Copel customers without electricity in Paraná. Copel's panel showed 12,510 consumer units without electricity in Foz do Iguaçu at 19:16 local time (4:16 PM CT) on Jan 1, after Wednesday's storm, 100fronteiras reported. Copel had expected to restore electricity by midnight local time (9:00 PM CT) to at least 90% of the properties disconnected by the storm, and said about 500 workers were continuing the operation. Separately, Jornal Ponta Grossa reported that Ponta Grossa reached 19,731 consumer units without electricity on the evening of Jan 1; a later report from the same newspaper, published at 9:20 PM CT, said Ponta Grossa had 40 units without electricity.",
+      "affected": "The latest available PowerOutageMap.live Brazil update, from 5:23 PM CT on Fri, Jan 1, 2027, listed 17,310 Copel customers without electricity in Paraná. The tracker had not published a newer statewide figure when checked on the morning of Jan 2. Copel's panel showed 12,510 consumer units without electricity in Foz do Iguaçu at 19:16 local time (4:16 PM CT) on Jan 1, after Wednesday's storm, 100fronteiras reported. Copel had expected to restore electricity by midnight local time (9:00 PM CT) to at least 90% of the properties disconnected by the storm; no later report confirming the current statewide total was found.",
       "start": "",
       "etr": "",
       "source": "https://poweroutagemap.live/outages/brazil",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 32.2,
@@ -284,11 +272,11 @@
       "place": "Himachal Pradesh",
       "region": "Himachal Pradesh, India",
       "cause": "Rain and snowfall",
-      "affected": "In its situation report at 6:00 PM India time on Fri, Jan 1, 2027 (6:30 AM CT), Himachal Pradesh's State Emergency Operation Centre recorded 94 disrupted distribution transformers, down from 97 in the morning, ANI reported. Lahaul and Spiti had 42 disrupted transformers, Shimla district had 25 in Dodra Kawar and two in Rampur, and Chamba district had 23, mainly in Pangi and Bhattiyat. The centre also recorded 172 closed roads, including two national highways. No official customer count.",
+      "affected": "In its situation report compiled at 10:00 AM India time on Sat, Jan 2, 2027 (10:30 PM CT on Fri, Jan 1), Himachal Pradesh's State Emergency Operation Centre recorded 79 disrupted distribution transformers, down from 94 on Friday evening, ANI reported via Hindustan Times. Shimla district had 27 disrupted transformers, Mandi had 25, Chamba had 18, Lahaul and Spiti had six, Kinnaur had two and Kullu had one. The centre also recorded 162 closed roads, including two national highways. No official customer count.",
       "start": "",
       "etr": "",
-      "source": "https://www.aninews.in/news/national/general-news/172-roads-including-two-national-highways-remain-closed-across-himachal-after-snowfall-94-transformers-and-22-water-schemes-hit20270101215218/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://www.hindustantimes.com/india-news/162-roads-two-highways-remain-closed-as-snow-disruptions-persist-in-himachal-pradesh-101798871378920.html",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": -13.9626,
@@ -300,7 +288,7 @@
       "start": "",
       "etr": "",
       "source": "https://www.nyasatimes.com/malawi-starts-2027-with-power-cuts-into-new-year/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 48,
@@ -308,11 +296,11 @@
       "place": "Northern France, including Bourgogne-Franche-Comté and Centre-Val de Loire",
       "region": "France",
       "cause": "Strong winds from Storm Eric (Enedis)",
-      "affected": "At 19:00 local time (12:00 PM CT) on Fri, Jan 1, 2027, Enedis counted 550,000 customers without electricity in France because of Storm Eric, which continued to bring violent winds to the east of the country. The outages were mainly in the northern half of France. The most affected regions were Bourgogne-Franche-Comté (118,000), Centre-Val de Loire (67,000), Normandy (66,000), Brittany (63,000) and Grand Est (58,000). Enedis said more than 1,500 technicians from Enedis and its contractors were ready to intervene as soon as conditions allowed, and that reinforcements were heading to the most exposed regions. Enedis described the situation as still changing rapidly.",
+      "affected": "At 12:00 local time (5:00 AM CT) on Sat, Jan 2, 2027, Enedis counted 290,000 customers still without electricity in France after Storm Eric, down from a peak of 550,000 at 19:00 local time (12:00 PM CT) on Fri, Jan 1. The remaining outages were mainly in Bourgogne-Franche-Comté (68,000), Normandy (38,500), Brittany (35,000), Centre-Val de Loire (30,000), Grand Est (29,000) and Auvergne-Rhône-Alpes (27,000). More than 2,000 Enedis and contractor employees were still working on repairs with reinforcements from across France. Enedis said restoration was focused first on the medium-voltage network and was continuing despite fallen trees, snow and heavy rain in some regions.",
       "start": "",
       "etr": "",
-      "source": "https://www.enedis.fr/presse/tempete-eric-point-de-situation-vendredi-1er-janvier-19h",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "source": "https://www.enedis.fr/presse/tempete-eric-point-de-situation-samedi-2-janvier-12h",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     },
     {
       "lat": 7.3775,
@@ -324,7 +312,43 @@
       "start": "",
       "etr": "",
       "source": "https://tribuneonlineng.com/why-residents-in-parts-of-ibadan-are-experiencing-power-outage-ibedc/",
-      "updated": "11:50 PM CT, Jan 1, 2027"
+      "updated": "5:55 AM CT, Jan 2, 2027"
+    },
+    {
+      "lat": 36.19,
+      "lon": 44.01,
+      "place": "Kurdistan Region",
+      "region": "Iraq",
+      "cause": "Dana Gas suspended production, cutting gas supplies to power plants amid renewed regional war (Kurdistan Regional Government)",
+      "affected": "On Sat, Jan 2, 2027, the Kurdistan Regional Government announced that the Kurdistan Region had lost 3,000 MW of electricity after Dana Gas suspended production, Rudaw reported. The regional electricity and natural resources ministries said the resumed war had prompted the suspension. The Khor Mor gas field fuels more than 80 percent of the Kurdistan Region's electricity generation, according to Dana Gas. The ministries did not say when gas production would resume or how many hours of electricity residents would receive. No official customer count.",
+      "source": "https://www.rudaw.net/english/categories/kurdistan/1080884/krg-says-dana-gas-halted-production-amid-renewed-regional-war",
+      "start": "",
+      "etr": "",
+      "updated": "5:55 AM CT, Jan 2, 2027"
+    },
+    {
+      "lat": 5.78,
+      "lon": 0.63,
+      "place": "Tema area, including Ada Foah, Sege and other communities",
+      "region": "Greater Accra, Ghana",
+      "cause": "Distribution network fault (Electricity Company of Ghana)",
+      "affected": "On Sat, Jan 2, 2027, the Electricity Company of Ghana (ECG) announced a power outage affecting more than 15 communities in its Tema Region, YEN reported. Listed communities included Tsopoli, Dawa, Sege, Korluedor, Kasseh, Addo Kope, Big Ada, Ada Foah, Pute, Inglisi, Azizanya, Treasure Island, Totope, Ocanseykope and Aqua Safari, along with neighboring settlements. ECG said engineers were working to correct the problem and restore supply. No customer count or restoration time was given.",
+      "source": "https://yen.com.gh/ghana/318398-dumsor-ecg-announces-january-2-power-outage-parts-ghana-full-list-affected-areas/",
+      "start": "",
+      "etr": "",
+      "updated": "5:55 AM CT, Jan 2, 2027"
+    },
+    {
+      "lat": 32.5149,
+      "lon": -117.0382,
+      "place": "Tijuana and other municipalities of Baja California",
+      "region": "Baja California, Mexico",
+      "cause": "Heavy rain and strong winds from cold front number 16, including fallen poles and damage to electrical infrastructure (CFE)",
+      "affected": "The Baja California state government said it was following up with the Federal Electricity Commission (CFE) on outage reports and restoration work after heavy rain and strong winds affected the state (El Imparcial, Jan 2, 2027). As of 19:00 local time (9:00 PM CT) on Fri, Jan 1, CFE had restored service to 59.7 percent of affected customers in Baja California, Punto Norte reported. CFE deployed 619 electrical workers to Tijuana and other affected municipalities and said it would continue until service was restored to all affected customers. No customer count or restoration time was given.",
+      "source": "https://puntonorte.info/2027/01/01/cfe-despliega-cuadrillas-para-atender-colonias-sin-luz-en-tijuana/",
+      "start": "",
+      "etr": "",
+      "updated": "5:55 AM CT, Jan 2, 2027"
     }
   ]
 }
