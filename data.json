@@ -1,5 +1,5 @@
 {
-  "as_of": "5:55 AM CT, Saturday, January 2, 2027",
+  "as_of": "7:00 AM CT, Saturday, January 2, 2027",
   "outages": [
     {
       "lat": null,
@@ -7,11 +7,11 @@
       "place": "United States",
       "region": "Nationwide",
       "cause": "",
-      "affected": "79,933 customers out",
+      "affected": "84,962 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/",
-      "updated": "5:55 AM CT",
+      "updated": "7:00 AM CT",
       "source_label": "MassOutage + PowerOutage.us"
     },
     {
@@ -32,11 +32,11 @@
       "place": "Utah",
       "region": "United States",
       "cause": "",
-      "affected": "10,983 customers out",
+      "affected": "10,925 customers out",
       "start": "",
       "etr": "",
       "source": "https://massoutage.com/utah",
-      "updated": "5:55 AM CT"
+      "updated": "7:00 AM CT"
     },
     {
       "lat": 18.338,
